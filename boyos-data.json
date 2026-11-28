@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-11-28T16:55:22.737Z",
+  "generated_at": "2026-11-28T17:00:58.293Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 15,
       "transfer_cost": 0,
       "net_gameweek_points": 15,
-      "total_points": 720,
-      "overall_rank": 432681,
+      "total_points": 719,
+      "overall_rank": 439349,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 4,
       "total_points": 642,
-      "overall_rank": 3003902,
+      "overall_rank": 2990362,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 640,
-      "overall_rank": 3107002,
+      "overall_rank": 3093873,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 2,
       "total_points": 628,
-      "overall_rank": 3697966,
+      "overall_rank": 3685103,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -334,8 +334,8 @@
       "gameweek_points": 2,
       "transfer_cost": 0,
       "net_gameweek_points": 2,
-      "total_points": 585,
-      "overall_rank": 5934227,
+      "total_points": 583,
+      "overall_rank": 6023541,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -411,8 +411,8 @@
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
           "minutes": 76,
-          "points": 8,
-          "counted_points": 8
+          "points": 7,
+          "counted_points": 7
         },
         {
           "player": "Rudoni",
@@ -1275,8 +1275,8 @@
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
           "minutes": 76,
-          "points": 8,
-          "counted_points": 16
+          "points": 7,
+          "counted_points": 14
         },
         {
           "player": "N.Williams",
@@ -1508,12 +1508,12 @@
         "value": 53
       },
       {
-        "name": "Joe",
+        "name": "Dave",
         "value": 25
       },
       {
-        "name": "Dave",
-        "value": 25
+        "name": "Joe",
+        "value": 24
       },
       {
         "name": "Manny",
@@ -1583,7 +1583,7 @@
       },
       {
         "name": "Curlo",
-        "value": 46.8
+        "value": 46
       },
       {
         "name": "Joe",
@@ -1601,7 +1601,7 @@
       },
       {
         "name": "Curlo",
-        "value": 67
+        "value": 68
       },
       {
         "name": "Dave",
@@ -1951,8 +1951,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 720,
-      "overall_rank": 432681,
+      "total_points": 719,
+      "overall_rank": 439349,
       "latest_gameweek": 12,
       "gameweek_points": 15,
       "transfer_cost": 0,
@@ -1966,7 +1966,7 @@
       },
       "vice_captain": {
         "player": "Calvert-Lewin",
-        "raw_points": 8,
+        "raw_points": 7,
         "minutes": 76
       },
       "active_chip": null,
@@ -2040,8 +2040,8 @@
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
             "minutes": 76,
-            "points": 8,
-            "counted_points": 8
+            "points": 7,
+            "counted_points": 7
           },
           {
             "player": "Rudoni",
@@ -2199,13 +2199,13 @@
           "chip": null,
           "in": "Calvert-Lewin",
           "in_id": 346,
-          "in_points": 8,
+          "in_points": 7,
           "in_minutes": 76,
           "out": "Barry",
           "out_id": 249,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 8,
+          "gross_pl": 7,
           "time": "2026-11-26T23:47:25.497883Z"
         }
       ],
@@ -2663,13 +2663,13 @@
           "chip": null,
           "in": "Calvert-Lewin",
           "in_id": 346,
-          "in_points": 8,
+          "in_points": 7,
           "in_minutes": 76,
           "out": "Barry",
           "out_id": 249,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 8,
+          "gross_pl": 7,
           "time": "2026-11-26T23:47:25.497883Z"
         }
       ],
@@ -2677,10 +2677,10 @@
         "total_transfers": 33,
         "normal_transfers": 9,
         "hit_cost": 0,
-        "gross_player_points_all": 52,
-        "gross_player_points_normal": 25,
-        "net_pl_all": 52,
-        "net_pl_normal": 25
+        "gross_player_points_all": 51,
+        "gross_player_points_normal": 24,
+        "net_pl_all": 51,
+        "net_pl_normal": 24
       },
       "captain_history": [
         {
@@ -2821,7 +2821,7 @@
           "captain_points": 0,
           "captain_minutes": 0,
           "vice_captain": "Calvert-Lewin",
-          "vice_points": 8,
+          "vice_points": 7,
           "best_starting_player": "Gibbs-White",
           "best_starting_points": 13,
           "captain_points_missed_vs_best_starter": 13,
@@ -3095,9 +3095,9 @@
           "player_id": 346,
           "team": "LEE",
           "position": 10,
-          "raw_points": 8,
+          "raw_points": 7,
           "multiplier": 1,
-          "counted_points": 8,
+          "counted_points": 7,
           "captain": false,
           "vice_captain": true,
           "bench": false,
@@ -3105,7 +3105,7 @@
           "goals": 1,
           "assists": 0,
           "clean_sheets": 1,
-          "bonus": 2
+          "bonus": 1
         },
         {
           "player": "Haaland",
@@ -3330,7 +3330,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 642,
-      "overall_rank": 3003902,
+      "overall_rank": 2990362,
       "latest_gameweek": 12,
       "gameweek_points": 4,
       "transfer_cost": 0,
@@ -4521,7 +4521,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 640,
-      "overall_rank": 3107002,
+      "overall_rank": 3093873,
       "latest_gameweek": 12,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5796,7 +5796,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 628,
-      "overall_rank": 3697966,
+      "overall_rank": 3685103,
       "latest_gameweek": 12,
       "gameweek_points": 2,
       "transfer_cost": 0,
@@ -6841,8 +6841,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 585,
-      "overall_rank": 5934227,
+      "total_points": 583,
+      "overall_rank": 6023541,
       "latest_gameweek": 12,
       "gameweek_points": 2,
       "transfer_cost": 0,
@@ -6850,8 +6850,8 @@
       "points_on_bench": 1,
       "captain": {
         "player": "Calvert-Lewin",
-        "raw_points": 8,
-        "counted_points": 16,
+        "raw_points": 7,
+        "counted_points": 14,
         "minutes": 76
       },
       "vice_captain": {
@@ -6902,8 +6902,8 @@
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
             "minutes": 76,
-            "points": 8,
-            "counted_points": 16
+            "points": 7,
+            "counted_points": 14
           },
           {
             "player": "N.Williams",
@@ -7568,13 +7568,13 @@
         {
           "gameweek": 12,
           "captain": "Calvert-Lewin",
-          "captain_points": 8,
+          "captain_points": 7,
           "captain_minutes": 76,
           "vice_captain": "Rogers",
           "vice_points": 2,
           "best_starting_player": "Muharemović",
           "best_starting_points": 8,
-          "captain_points_missed_vs_best_starter": 0,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": null
         }
       ],
@@ -7595,9 +7595,9 @@
         },
         "total_bench_points": 109,
         "average_bench_points": 9.1,
-        "captain_raw_points": 59,
-        "captain_efficiency_pct_vs_best_starter": 46.8,
-        "captain_points_missed_vs_best_starter": 67,
+        "captain_raw_points": 58,
+        "captain_efficiency_pct_vs_best_starter": 46,
+        "captain_points_missed_vs_best_starter": 68,
         "chips_used": [
           {
             "name": "wildcard",
@@ -7852,9 +7852,9 @@
           "player_id": 346,
           "team": "LEE",
           "position": 11,
-          "raw_points": 8,
+          "raw_points": 7,
           "multiplier": 2,
-          "counted_points": 16,
+          "counted_points": 14,
           "captain": true,
           "vice_captain": false,
           "bench": false,
@@ -7862,7 +7862,7 @@
           "goals": 1,
           "assists": 0,
           "clean_sheets": 1,
-          "bonus": 2
+          "bonus": 1
         },
         {
           "player": "Horníček",
