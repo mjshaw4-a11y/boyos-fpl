@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-11-28T14:55:21.413Z",
+  "generated_at": "2026-11-28T15:00:58.762Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -345,6 +345,20 @@
       "played": [],
       "playing_now": [
         {
+          "player": "Trafford",
+          "team": "LEE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "COV",
+          "home": true,
+          "kickoff_time": "2026-11-28T15:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Gibbs-White",
           "team": "NFO",
           "bench": false,
@@ -359,6 +373,20 @@
           "counted_points": 13
         },
         {
+          "player": "Cunha",
+          "team": "MUN",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "BRE",
+          "home": true,
+          "kickoff_time": "2026-11-28T15:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Rogers",
           "team": "CHE",
           "bench": false,
@@ -371,16 +399,14 @@
           "minutes": 90,
           "points": 2,
           "counted_points": 2
-        }
-      ],
-      "still_to_play": [
+        },
         {
-          "player": "Trafford",
+          "player": "Calvert-Lewin",
           "team": "LEE",
           "bench": false,
           "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
+          "vice_captain": true,
+          "status": "playing",
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
@@ -388,6 +414,22 @@
           "points": 0,
           "counted_points": 0
         },
+        {
+          "player": "Rudoni",
+          "team": "COV",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "LEE",
+          "home": false,
+          "kickoff_time": "2026-11-28T15:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        }
+      ],
+      "still_to_play": [
         {
           "player": "Calafiori",
           "team": "ARS",
@@ -431,20 +473,6 @@
           "counted_points": 0
         },
         {
-          "player": "Cunha",
-          "team": "MUN",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "BRE",
-          "home": true,
-          "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Cherki",
           "team": "MCI",
           "bench": false,
@@ -473,20 +501,6 @@
           "counted_points": 0
         },
         {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": true,
-          "status": "to_play",
-          "opponent": "COV",
-          "home": true,
-          "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Haaland",
           "team": "MCI",
           "bench": false,
@@ -510,20 +524,6 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Rudoni",
-          "team": "COV",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "LEE",
-          "home": false,
-          "kickoff_time": "2026-11-28T15:00:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -561,12 +561,26 @@
       "gameweek_points": 15,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 2,
-      "starters_still_to_play": 9
+      "starters_playing_now": 5,
+      "starters_still_to_play": 6
     },
     "Manny": {
       "played": [],
       "playing_now": [
+        {
+          "player": "Justin",
+          "team": "LEE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "COV",
+          "home": true,
+          "kickoff_time": "2026-11-28T15:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
         {
           "player": "Palmer",
           "team": "CHE",
@@ -621,20 +635,6 @@
           "opponent": "FUL",
           "home": false,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Justin",
-          "team": "LEE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "COV",
-          "home": true,
-          "kickoff_time": "2026-11-28T15:00:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -784,12 +784,27 @@
       "gameweek_points": 4,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 2,
-      "starters_still_to_play": 9
+      "starters_playing_now": 3,
+      "starters_still_to_play": 8
     },
     "Dave": {
       "played": [],
-      "playing_now": [],
+      "playing_now": [
+        {
+          "player": "Muharemović",
+          "team": "LEE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "COV",
+          "home": true,
+          "kickoff_time": "2026-11-28T15:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        }
+      ],
       "still_to_play": [
         {
           "player": "Kinsky",
@@ -829,20 +844,6 @@
           "opponent": "SUN",
           "home": false,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Muharemović",
-          "team": "LEE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "COV",
-          "home": true,
-          "kickoff_time": "2026-11-28T15:00:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -1006,12 +1007,26 @@
       "gameweek_points": 0,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 0,
-      "starters_still_to_play": 11
+      "starters_playing_now": 1,
+      "starters_still_to_play": 10
     },
     "Ben": {
       "played": [],
       "playing_now": [
+        {
+          "player": "Trafford",
+          "team": "LEE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "COV",
+          "home": true,
+          "kickoff_time": "2026-11-28T15:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
         {
           "player": "Rogers",
           "team": "CHE",
@@ -1025,16 +1040,14 @@
           "minutes": 90,
           "points": 2,
           "counted_points": 2
-        }
-      ],
-      "still_to_play": [
+        },
         {
-          "player": "Trafford",
+          "player": "Rodon",
           "team": "LEE",
-          "bench": false,
+          "bench": true,
           "captain": false,
           "vice_captain": false,
-          "status": "to_play",
+          "status": "playing",
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
@@ -1042,6 +1055,22 @@
           "points": 0,
           "counted_points": 0
         },
+        {
+          "player": "Stach",
+          "team": "LEE",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "COV",
+          "home": true,
+          "kickoff_time": "2026-11-28T15:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        }
+      ],
+      "still_to_play": [
         {
           "player": "De Cuyper",
           "team": "BHA",
@@ -1195,46 +1224,32 @@
           "minutes": 0,
           "points": 0,
           "counted_points": 0
-        },
-        {
-          "player": "Rodon",
-          "team": "LEE",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "COV",
-          "home": true,
-          "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Stach",
-          "team": "LEE",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "COV",
-          "home": true,
-          "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
         }
       ],
       "captain": "N.Jackson",
       "gameweek_points": 2,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 1,
-      "starters_still_to_play": 10
+      "starters_playing_now": 2,
+      "starters_still_to_play": 9
     },
     "Curlo": {
       "played": [],
       "playing_now": [
+        {
+          "player": "Muharemović",
+          "team": "LEE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "COV",
+          "home": true,
+          "kickoff_time": "2026-11-28T15:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
         {
           "player": "Rogers",
           "team": "CHE",
@@ -1250,6 +1265,20 @@
           "counted_points": 2
         },
         {
+          "player": "Calvert-Lewin",
+          "team": "LEE",
+          "bench": false,
+          "captain": true,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "COV",
+          "home": true,
+          "kickoff_time": "2026-11-28T15:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "N.Williams",
           "team": "NFO",
           "bench": true,
@@ -1261,6 +1290,20 @@
           "kickoff_time": "2026-11-27T20:00:00Z",
           "minutes": 90,
           "points": 1,
+          "counted_points": 0
+        },
+        {
+          "player": "Stach",
+          "team": "LEE",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "COV",
+          "home": true,
+          "kickoff_time": "2026-11-28T15:00:00Z",
+          "minutes": 0,
+          "points": 0,
           "counted_points": 0
         }
       ],
@@ -1289,20 +1332,6 @@
           "opponent": "MCI",
           "home": true,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Muharemović",
-          "team": "LEE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "COV",
-          "home": true,
-          "kickoff_time": "2026-11-28T15:00:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -1392,20 +1421,6 @@
           "counted_points": 0
         },
         {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "bench": false,
-          "captain": true,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "COV",
-          "home": true,
-          "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Horníček",
           "team": "NEW",
           "bench": true,
@@ -1432,28 +1447,14 @@
           "minutes": 0,
           "points": 0,
           "counted_points": 0
-        },
-        {
-          "player": "Stach",
-          "team": "LEE",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "COV",
-          "home": true,
-          "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
         }
       ],
       "captain": "Calvert-Lewin",
       "gameweek_points": 2,
       "bench_points": 1,
       "starters_played": 0,
-      "starters_playing_now": 1,
-      "starters_still_to_play": 10
+      "starters_playing_now": 3,
+      "starters_still_to_play": 8
     }
   },
   "league_insights": {
@@ -1973,6 +1974,20 @@
         "played": [],
         "playing_now": [
           {
+            "player": "Trafford",
+            "team": "LEE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "COV",
+            "home": true,
+            "kickoff_time": "2026-11-28T15:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Gibbs-White",
             "team": "NFO",
             "bench": false,
@@ -1987,6 +2002,20 @@
             "counted_points": 13
           },
           {
+            "player": "Cunha",
+            "team": "MUN",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "BRE",
+            "home": true,
+            "kickoff_time": "2026-11-28T15:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Rogers",
             "team": "CHE",
             "bench": false,
@@ -1999,16 +2028,14 @@
             "minutes": 90,
             "points": 2,
             "counted_points": 2
-          }
-        ],
-        "still_to_play": [
+          },
           {
-            "player": "Trafford",
+            "player": "Calvert-Lewin",
             "team": "LEE",
             "bench": false,
             "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
+            "vice_captain": true,
+            "status": "playing",
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
@@ -2016,6 +2043,22 @@
             "points": 0,
             "counted_points": 0
           },
+          {
+            "player": "Rudoni",
+            "team": "COV",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "LEE",
+            "home": false,
+            "kickoff_time": "2026-11-28T15:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          }
+        ],
+        "still_to_play": [
           {
             "player": "Calafiori",
             "team": "ARS",
@@ -2059,20 +2102,6 @@
             "counted_points": 0
           },
           {
-            "player": "Cunha",
-            "team": "MUN",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "BRE",
-            "home": true,
-            "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Cherki",
             "team": "MCI",
             "bench": false,
@@ -2101,20 +2130,6 @@
             "counted_points": 0
           },
           {
-            "player": "Calvert-Lewin",
-            "team": "LEE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": true,
-            "status": "to_play",
-            "opponent": "COV",
-            "home": true,
-            "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Haaland",
             "team": "MCI",
             "bench": false,
@@ -2138,20 +2153,6 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Rudoni",
-            "team": "COV",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "LEE",
-            "home": false,
-            "kickoff_time": "2026-11-28T15:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -2189,8 +2190,8 @@
         "gameweek_points": 15,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 2,
-        "starters_still_to_play": 9
+        "starters_playing_now": 5,
+        "starters_still_to_play": 6
       },
       "transfers": [
         {
@@ -3351,6 +3352,20 @@
         "played": [],
         "playing_now": [
           {
+            "player": "Justin",
+            "team": "LEE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "COV",
+            "home": true,
+            "kickoff_time": "2026-11-28T15:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Palmer",
             "team": "CHE",
             "bench": false,
@@ -3404,20 +3419,6 @@
             "opponent": "FUL",
             "home": false,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Justin",
-            "team": "LEE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "COV",
-            "home": true,
-            "kickoff_time": "2026-11-28T15:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -3567,8 +3568,8 @@
         "gameweek_points": 4,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 2,
-        "starters_still_to_play": 9
+        "starters_playing_now": 3,
+        "starters_still_to_play": 8
       },
       "transfers": [
         {
@@ -4540,7 +4541,22 @@
       "active_chip": null,
       "live_summary": {
         "played": [],
-        "playing_now": [],
+        "playing_now": [
+          {
+            "player": "Muharemović",
+            "team": "LEE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "COV",
+            "home": true,
+            "kickoff_time": "2026-11-28T15:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          }
+        ],
         "still_to_play": [
           {
             "player": "Kinsky",
@@ -4580,20 +4596,6 @@
             "opponent": "SUN",
             "home": false,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Muharemović",
-            "team": "LEE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "COV",
-            "home": true,
-            "kickoff_time": "2026-11-28T15:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -4757,8 +4759,8 @@
         "gameweek_points": 0,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 0,
-        "starters_still_to_play": 11
+        "starters_playing_now": 1,
+        "starters_still_to_play": 10
       },
       "transfers": [
         {
@@ -5816,6 +5818,20 @@
         "played": [],
         "playing_now": [
           {
+            "player": "Trafford",
+            "team": "LEE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "COV",
+            "home": true,
+            "kickoff_time": "2026-11-28T15:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Rogers",
             "team": "CHE",
             "bench": false,
@@ -5828,16 +5844,14 @@
             "minutes": 90,
             "points": 2,
             "counted_points": 2
-          }
-        ],
-        "still_to_play": [
+          },
           {
-            "player": "Trafford",
+            "player": "Rodon",
             "team": "LEE",
-            "bench": false,
+            "bench": true,
             "captain": false,
             "vice_captain": false,
-            "status": "to_play",
+            "status": "playing",
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
@@ -5845,6 +5859,22 @@
             "points": 0,
             "counted_points": 0
           },
+          {
+            "player": "Stach",
+            "team": "LEE",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "COV",
+            "home": true,
+            "kickoff_time": "2026-11-28T15:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          }
+        ],
+        "still_to_play": [
           {
             "player": "De Cuyper",
             "team": "BHA",
@@ -5998,42 +6028,14 @@
             "minutes": 0,
             "points": 0,
             "counted_points": 0
-          },
-          {
-            "player": "Rodon",
-            "team": "LEE",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "COV",
-            "home": true,
-            "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Stach",
-            "team": "LEE",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "COV",
-            "home": true,
-            "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
           }
         ],
         "captain": "N.Jackson",
         "gameweek_points": 2,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 1,
-        "starters_still_to_play": 10
+        "starters_playing_now": 2,
+        "starters_still_to_play": 9
       },
       "transfers": [
         {
@@ -6862,6 +6864,20 @@
         "played": [],
         "playing_now": [
           {
+            "player": "Muharemović",
+            "team": "LEE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "COV",
+            "home": true,
+            "kickoff_time": "2026-11-28T15:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Rogers",
             "team": "CHE",
             "bench": false,
@@ -6876,6 +6892,20 @@
             "counted_points": 2
           },
           {
+            "player": "Calvert-Lewin",
+            "team": "LEE",
+            "bench": false,
+            "captain": true,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "COV",
+            "home": true,
+            "kickoff_time": "2026-11-28T15:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "N.Williams",
             "team": "NFO",
             "bench": true,
@@ -6887,6 +6917,20 @@
             "kickoff_time": "2026-11-27T20:00:00Z",
             "minutes": 90,
             "points": 1,
+            "counted_points": 0
+          },
+          {
+            "player": "Stach",
+            "team": "LEE",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "COV",
+            "home": true,
+            "kickoff_time": "2026-11-28T15:00:00Z",
+            "minutes": 0,
+            "points": 0,
             "counted_points": 0
           }
         ],
@@ -6915,20 +6959,6 @@
             "opponent": "MCI",
             "home": true,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Muharemović",
-            "team": "LEE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "COV",
-            "home": true,
-            "kickoff_time": "2026-11-28T15:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -7018,20 +7048,6 @@
             "counted_points": 0
           },
           {
-            "player": "Calvert-Lewin",
-            "team": "LEE",
-            "bench": false,
-            "captain": true,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "COV",
-            "home": true,
-            "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Horníček",
             "team": "NEW",
             "bench": true,
@@ -7058,28 +7074,14 @@
             "minutes": 0,
             "points": 0,
             "counted_points": 0
-          },
-          {
-            "player": "Stach",
-            "team": "LEE",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "COV",
-            "home": true,
-            "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
           }
         ],
         "captain": "Calvert-Lewin",
         "gameweek_points": 2,
         "bench_points": 1,
         "starters_played": 0,
-        "starters_playing_now": 1,
-        "starters_still_to_play": 10
+        "starters_playing_now": 3,
+        "starters_still_to_play": 8
       },
       "transfers": [
         {
