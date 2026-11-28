@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-11-28T18:55:22.705Z",
+  "generated_at": "2026-11-28T19:00:53.562Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 15,
       "total_points": 723,
-      "overall_rank": 431112,
+      "overall_rank": 431351,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 4,
       "total_points": 644,
-      "overall_rank": 3007852,
+      "overall_rank": 3009254,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 644,
-      "overall_rank": 3013948,
+      "overall_rank": 3013985,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 2,
       "total_points": 632,
-      "overall_rank": 3591349,
+      "overall_rank": 3592838,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 2,
       "total_points": 583,
-      "overall_rank": 6097203,
+      "overall_rank": 6098585,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -410,7 +410,7 @@
           "opponent": "IPS",
           "home": false,
           "kickoff_time": "2026-11-28T17:30:00Z",
-          "minutes": 66,
+          "minutes": 71,
           "points": 2,
           "counted_points": 4
         },
@@ -619,7 +619,7 @@
           "opponent": "IPS",
           "home": false,
           "kickoff_time": "2026-11-28T17:30:00Z",
-          "minutes": 66,
+          "minutes": 71,
           "points": 2,
           "counted_points": 2
         },
@@ -633,7 +633,7 @@
           "opponent": "AVL",
           "home": true,
           "kickoff_time": "2026-11-28T17:30:00Z",
-          "minutes": 66,
+          "minutes": 71,
           "points": 1,
           "counted_points": 0
         }
@@ -814,7 +814,7 @@
           "opponent": "IPS",
           "home": false,
           "kickoff_time": "2026-11-28T17:30:00Z",
-          "minutes": 66,
+          "minutes": 71,
           "points": 2,
           "counted_points": 4
         },
@@ -828,8 +828,8 @@
           "opponent": "IPS",
           "home": false,
           "kickoff_time": "2026-11-28T17:30:00Z",
-          "minutes": 66,
-          "points": 8,
+          "minutes": 71,
+          "points": 7,
           "counted_points": 0
         }
       ],
@@ -1051,7 +1051,7 @@
           "opponent": "IPS",
           "home": false,
           "kickoff_time": "2026-11-28T17:30:00Z",
-          "minutes": 66,
+          "minutes": 71,
           "points": 2,
           "counted_points": 4
         },
@@ -1952,7 +1952,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 723,
-      "overall_rank": 431112,
+      "overall_rank": 431351,
       "latest_gameweek": 12,
       "gameweek_points": 15,
       "transfer_cost": 0,
@@ -1962,7 +1962,7 @@
         "player": "N.Jackson",
         "raw_points": 2,
         "counted_points": 4,
-        "minutes": 66
+        "minutes": 71
       },
       "vice_captain": {
         "player": "Calvert-Lewin",
@@ -2039,7 +2039,7 @@
             "opponent": "IPS",
             "home": false,
             "kickoff_time": "2026-11-28T17:30:00Z",
-            "minutes": 66,
+            "minutes": 71,
             "points": 2,
             "counted_points": 4
           },
@@ -2819,7 +2819,7 @@
           "gameweek": 12,
           "captain": "N.Jackson",
           "captain_points": 2,
-          "captain_minutes": 66,
+          "captain_minutes": 71,
           "vice_captain": "Calvert-Lewin",
           "vice_points": 7,
           "best_starting_player": "Gibbs-White",
@@ -3084,7 +3084,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3330,7 +3330,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 644,
-      "overall_rank": 3007852,
+      "overall_rank": 3009254,
       "latest_gameweek": 12,
       "gameweek_points": 4,
       "transfer_cost": 0,
@@ -3403,7 +3403,7 @@
             "opponent": "IPS",
             "home": false,
             "kickoff_time": "2026-11-28T17:30:00Z",
-            "minutes": 66,
+            "minutes": 71,
             "points": 2,
             "counted_points": 2
           },
@@ -3417,7 +3417,7 @@
             "opponent": "AVL",
             "home": true,
             "kickoff_time": "2026-11-28T17:30:00Z",
-            "minutes": 66,
+            "minutes": 71,
             "points": 1,
             "counted_points": 0
           }
@@ -4103,7 +4103,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4292,7 +4292,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4360,7 +4360,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4521,7 +4521,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 644,
-      "overall_rank": 3013948,
+      "overall_rank": 3013985,
       "latest_gameweek": 12,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4531,7 +4531,7 @@
         "player": "N.Jackson",
         "raw_points": 2,
         "counted_points": 4,
-        "minutes": 66
+        "minutes": 71
       },
       "vice_captain": {
         "player": "Isak",
@@ -4566,7 +4566,7 @@
             "opponent": "IPS",
             "home": false,
             "kickoff_time": "2026-11-28T17:30:00Z",
-            "minutes": 66,
+            "minutes": 71,
             "points": 2,
             "counted_points": 4
           },
@@ -4580,8 +4580,8 @@
             "opponent": "IPS",
             "home": false,
             "kickoff_time": "2026-11-28T17:30:00Z",
-            "minutes": 66,
-            "points": 8,
+            "minutes": 71,
+            "points": 7,
             "counted_points": 0
           }
         ],
@@ -5290,7 +5290,7 @@
           "gameweek": 12,
           "captain": "N.Jackson",
           "captain_points": 2,
-          "captain_minutes": 66,
+          "captain_minutes": 71,
           "vice_captain": "Isak",
           "vice_points": 0,
           "best_starting_player": "Muharemović",
@@ -5355,17 +5355,17 @@
           "player_id": 53,
           "team": "AVL",
           "position": 13,
-          "raw_points": 8,
+          "raw_points": 7,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 2
         },
         {
           "player": "Barnes",
@@ -5584,7 +5584,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5612,17 +5612,17 @@
           "player_id": 53,
           "team": "AVL",
           "position": 13,
-          "raw_points": 8,
+          "raw_points": 7,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 2
         },
         {
           "player": "Barnes",
@@ -5796,7 +5796,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 632,
-      "overall_rank": 3591349,
+      "overall_rank": 3592838,
       "latest_gameweek": 12,
       "gameweek_points": 2,
       "transfer_cost": 0,
@@ -5806,7 +5806,7 @@
         "player": "N.Jackson",
         "raw_points": 2,
         "counted_points": 4,
-        "minutes": 66
+        "minutes": 71
       },
       "vice_captain": {
         "player": "Haaland",
@@ -5855,7 +5855,7 @@
             "opponent": "IPS",
             "home": false,
             "kickoff_time": "2026-11-28T17:30:00Z",
-            "minutes": 66,
+            "minutes": 71,
             "points": 2,
             "counted_points": 4
           },
@@ -6357,7 +6357,7 @@
           "gameweek": 12,
           "captain": "N.Jackson",
           "captain_points": 2,
-          "captain_minutes": 66,
+          "captain_minutes": 71,
           "vice_captain": "Haaland",
           "vice_points": 0,
           "best_starting_player": "Trafford",
@@ -6623,7 +6623,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6842,7 +6842,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 583,
-      "overall_rank": 6097203,
+      "overall_rank": 6098585,
       "latest_gameweek": 12,
       "gameweek_points": 2,
       "transfer_cost": 0,
