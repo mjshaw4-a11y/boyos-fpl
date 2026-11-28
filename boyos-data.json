@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-11-28T15:10:26.820Z",
+  "generated_at": "2026-11-28T15:15:30.354Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -354,7 +354,7 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 7,
+          "minutes": 15,
           "points": 1,
           "counted_points": 1
         },
@@ -410,7 +410,7 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 7,
+          "minutes": 15,
           "points": 1,
           "counted_points": 1
         },
@@ -424,7 +424,7 @@
           "opponent": "LEE",
           "home": false,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 7,
+          "minutes": 15,
           "points": 1,
           "counted_points": 0
         }
@@ -577,7 +577,7 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 7,
+          "minutes": 15,
           "points": 1,
           "counted_points": 1
         },
@@ -800,7 +800,7 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 7,
+          "minutes": 15,
           "points": 1,
           "counted_points": 1
         }
@@ -1023,7 +1023,7 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 7,
+          "minutes": 15,
           "points": 1,
           "counted_points": 1
         },
@@ -1246,7 +1246,7 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 7,
+          "minutes": 15,
           "points": 1,
           "counted_points": 1
         },
@@ -1274,7 +1274,7 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 7,
+          "minutes": 15,
           "points": 1,
           "counted_points": 2
         },
@@ -1967,7 +1967,7 @@
       "vice_captain": {
         "player": "Calvert-Lewin",
         "raw_points": 1,
-        "minutes": 7
+        "minutes": 15
       },
       "active_chip": null,
       "live_summary": {
@@ -1983,7 +1983,7 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 7,
+            "minutes": 15,
             "points": 1,
             "counted_points": 1
           },
@@ -2039,7 +2039,7 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 7,
+            "minutes": 15,
             "points": 1,
             "counted_points": 1
           },
@@ -2053,7 +2053,7 @@
             "opponent": "LEE",
             "home": false,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 7,
+            "minutes": 15,
             "points": 1,
             "counted_points": 0
           }
@@ -2200,7 +2200,7 @@
           "in": "Calvert-Lewin",
           "in_id": 346,
           "in_points": 1,
-          "in_minutes": 7,
+          "in_minutes": 15,
           "out": "Barry",
           "out_id": 249,
           "out_points": 0,
@@ -2664,7 +2664,7 @@
           "in": "Calvert-Lewin",
           "in_id": 346,
           "in_points": 1,
-          "in_minutes": 7,
+          "in_minutes": 15,
           "out": "Barry",
           "out_id": 249,
           "out_points": 0,
@@ -2895,7 +2895,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 7,
+          "minutes": 15,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2948,7 +2948,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 7,
+          "minutes": 15,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3101,7 +3101,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 7,
+          "minutes": 15,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3152,7 +3152,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 7,
+          "minutes": 15,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3361,7 +3361,7 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 7,
+            "minutes": 15,
             "points": 1,
             "counted_points": 1
           },
@@ -3582,7 +3582,7 @@
           "out": "M.Sangaré",
           "out_id": 565,
           "out_points": 1,
-          "out_minutes": 8,
+          "out_minutes": 14,
           "gross_pl": -1,
           "time": "2026-11-27T17:29:34.193041Z"
         },
@@ -3592,7 +3592,7 @@
           "in": "Justin",
           "in_id": 332,
           "in_points": 1,
-          "in_minutes": 7,
+          "in_minutes": 15,
           "out": "Gvardiol",
           "out_id": 391,
           "out_points": 0,
@@ -3850,7 +3850,7 @@
           "out": "M.Sangaré",
           "out_id": 565,
           "out_points": 1,
-          "out_minutes": 8,
+          "out_minutes": 14,
           "gross_pl": -1,
           "time": "2026-11-27T17:29:34.193041Z"
         },
@@ -3860,7 +3860,7 @@
           "in": "Justin",
           "in_id": 332,
           "in_points": 1,
-          "in_minutes": 7,
+          "in_minutes": 15,
           "out": "Gvardiol",
           "out_id": 391,
           "out_points": 0,
@@ -4173,7 +4173,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 7,
+          "minutes": 15,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4552,7 +4552,7 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 7,
+            "minutes": 15,
             "points": 1,
             "counted_points": 1
           }
@@ -5465,7 +5465,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 7,
+          "minutes": 15,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5827,7 +5827,7 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 7,
+            "minutes": 15,
             "points": 1,
             "counted_points": 1
           },
@@ -6470,7 +6470,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 7,
+          "minutes": 15,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6852,7 +6852,7 @@
         "player": "Calvert-Lewin",
         "raw_points": 1,
         "counted_points": 2,
-        "minutes": 7
+        "minutes": 15
       },
       "vice_captain": {
         "player": "Rogers",
@@ -6873,7 +6873,7 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 7,
+            "minutes": 15,
             "points": 1,
             "counted_points": 1
           },
@@ -6901,7 +6901,7 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 7,
+            "minutes": 15,
             "points": 1,
             "counted_points": 2
           },
@@ -7569,7 +7569,7 @@
           "gameweek": 12,
           "captain": "Calvert-Lewin",
           "captain_points": 1,
-          "captain_minutes": 7,
+          "captain_minutes": 15,
           "vice_captain": "Rogers",
           "vice_points": 2,
           "best_starting_player": "Rogers",
@@ -7722,7 +7722,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 7,
+          "minutes": 15,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7858,7 +7858,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 7,
+          "minutes": 15,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
