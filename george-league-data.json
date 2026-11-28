@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-11-28T17:40:29.309Z",
+  "generated_at": "2026-11-28T17:42:58.091Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -663,7 +663,7 @@
         "player": "N.Jackson",
         "raw_points": 1,
         "counted_points": 2,
-        "minutes": 8
+        "minutes": 12
       },
       "vice_captain": {
         "player": "Calvert-Lewin",
@@ -1628,7 +1628,7 @@
           "gameweek": 12,
           "captain": "N.Jackson",
           "captain_points": 1,
-          "captain_minutes": 8,
+          "captain_minutes": 12,
           "vice_captain": "Calvert-Lewin",
           "vice_points": 7,
           "vice_minutes": 76,
@@ -1881,7 +1881,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 8,
+          "minutes": 12,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2841,7 +2841,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 8,
+          "minutes": 12,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3019,7 +3019,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 8,
+          "minutes": 12,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3083,7 +3083,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 8,
+          "minutes": 12,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
