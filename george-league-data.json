@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-11-28T15:00:59.216Z",
+  "generated_at": "2026-11-28T15:05:21.146Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 713,
-      "overall_rank": 375876,
+      "total_points": 714,
+      "overall_rank": 381023,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 15,
       "transfer_cost": 0,
       "net_gameweek_points": 15,
-      "total_points": 704,
-      "overall_rank": 537291,
+      "total_points": 706,
+      "overall_rank": 523297,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 2,
       "transfer_cost": 0,
       "net_gameweek_points": 2,
-      "total_points": 561,
-      "overall_rank": 6795478,
+      "total_points": 564,
+      "overall_rank": 6706391,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -346,7 +346,7 @@
     "transfer_pnl_normal": [
       {
         "name": "Joe",
-        "value": 17
+        "value": 18
       },
       {
         "name": "Curlo",
@@ -388,11 +388,11 @@
     "captain_efficiency": [
       {
         "name": "George",
-        "value": 52.2
+        "value": 51.8
       },
       {
         "name": "Curlo",
-        "value": 42.5
+        "value": 43.3
       },
       {
         "name": "Joe",
@@ -406,11 +406,11 @@
       },
       {
         "name": "Curlo",
-        "value": 69
+        "value": 68
       },
       {
         "name": "George",
-        "value": 66
+        "value": 67
       }
     ],
     "weekly_wins": [
@@ -652,8 +652,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 713,
-      "overall_rank": 375876,
+      "total_points": 714,
+      "overall_rank": 381023,
       "latest_gameweek": 12,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1291,9 +1291,9 @@
           "vice_captain": "Wirtz",
           "vice_points": 0,
           "vice_minutes": 0,
-          "best_starting_player": "Kinsky",
-          "best_starting_points": 0,
-          "captain_points_missed_vs_best_starter": 0,
+          "best_starting_player": "Justin",
+          "best_starting_points": 1,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": null
         }
       ],
@@ -1315,8 +1315,8 @@
         "total_bench_points": 135,
         "average_bench_points": 11.3,
         "captain_raw_points": 72,
-        "captain_efficiency_pct_vs_best_starter": 52.2,
-        "captain_points_missed_vs_best_starter": 66,
+        "captain_efficiency_pct_vs_best_starter": 51.8,
+        "captain_points_missed_vs_best_starter": 67,
         "chips_used": [
           {
             "name": "3xc",
@@ -1465,13 +1465,13 @@
           "player": "Justin",
           "player_id": 332,
           "position": 5,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1774,8 +1774,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 704,
-      "overall_rank": 537291,
+      "total_points": 706,
+      "overall_rank": 523297,
       "latest_gameweek": 12,
       "gameweek_points": 15,
       "transfer_cost": 0,
@@ -1789,8 +1789,8 @@
       },
       "vice_captain": {
         "player": "Calvert-Lewin",
-        "raw_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "minutes": 4
       },
       "active_chip": null,
       "transfers": [
@@ -1799,13 +1799,13 @@
           "chip": null,
           "in": "Calvert-Lewin",
           "in_id": 346,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 4,
           "out": "Barry",
           "out_id": 249,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-11-26T23:47:25.497883Z"
         }
       ],
@@ -2263,13 +2263,13 @@
           "chip": null,
           "in": "Calvert-Lewin",
           "in_id": 346,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 4,
           "out": "Barry",
           "out_id": 249,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-11-26T23:47:25.497883Z"
         }
       ],
@@ -2534,23 +2534,23 @@
             "count": 1,
             "chip": null,
             "transfer_cost": 0,
-            "gross_pl": 0,
-            "net_pl": 0,
+            "gross_pl": 1,
+            "net_pl": 1,
             "transfers": [
               {
                 "in": "Calvert-Lewin",
                 "out": "Barry",
-                "gross_pl": 0
+                "gross_pl": 1
               }
             ]
           }
         ],
-        "gross_player_points_all": 44,
-        "gross_player_points_normal": 17,
+        "gross_player_points_all": 45,
+        "gross_player_points_normal": 18,
         "hit_cost": 0,
         "hit_count_equivalent": 0,
-        "net_pl_all": 44,
-        "net_pl_normal": 17,
+        "net_pl_all": 45,
+        "net_pl_normal": 18,
         "best_normal_transfer": {
           "gameweek": 10,
           "chip": null,
@@ -2600,21 +2600,21 @@
             "chip": null,
             "in": "Calvert-Lewin",
             "in_id": 346,
-            "in_points": 0,
-            "in_minutes": 0,
+            "in_points": 1,
+            "in_minutes": 4,
             "out": "Barry",
             "out_id": 249,
             "out_points": 0,
             "out_minutes": 0,
-            "gross_pl": 0,
+            "gross_pl": 1,
             "time": "2026-11-26T23:47:25.497883Z"
           }
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 44,
+        "gross_player_points": 45,
         "hit_cost": 0,
-        "net": 44
+        "net": 45
       },
       "captain_history": [
         {
@@ -2766,8 +2766,8 @@
           "captain_points": 0,
           "captain_minutes": 0,
           "vice_captain": "Calvert-Lewin",
-          "vice_points": 0,
-          "vice_minutes": 0,
+          "vice_points": 1,
+          "vice_minutes": 4,
           "best_starting_player": "Gibbs-White",
           "best_starting_points": 13,
           "captain_points_missed_vs_best_starter": 13,
@@ -2833,13 +2833,13 @@
           "player": "Rudoni",
           "player_id": 183,
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2883,13 +2883,13 @@
           "player": "Trafford",
           "player_id": 385,
           "position": 1,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3027,13 +3027,13 @@
           "player": "Calvert-Lewin",
           "player_id": 346,
           "position": 10,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3075,13 +3075,13 @@
           "player": "Rudoni",
           "player_id": 183,
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3256,8 +3256,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 561,
-      "overall_rank": 6795478,
+      "total_points": 564,
+      "overall_rank": 6706391,
       "latest_gameweek": 12,
       "gameweek_points": 2,
       "transfer_cost": 0,
@@ -3265,9 +3265,9 @@
       "points_on_bench": 1,
       "captain": {
         "player": "Calvert-Lewin",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 4
       },
       "vice_captain": {
         "player": "Rogers",
@@ -4073,14 +4073,14 @@
         {
           "gameweek": 12,
           "captain": "Calvert-Lewin",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 4,
           "vice_captain": "Rogers",
           "vice_points": 2,
           "vice_minutes": 90,
           "best_starting_player": "Rogers",
           "best_starting_points": 2,
-          "captain_points_missed_vs_best_starter": 2,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": null
         }
       ],
@@ -4101,9 +4101,9 @@
         },
         "total_bench_points": 109,
         "average_bench_points": 9.1,
-        "captain_raw_points": 51,
-        "captain_efficiency_pct_vs_best_starter": 42.5,
-        "captain_points_missed_vs_best_starter": 69,
+        "captain_raw_points": 52,
+        "captain_efficiency_pct_vs_best_starter": 43.3,
+        "captain_points_missed_vs_best_starter": 68,
         "chips_used": [
           {
             "name": "wildcard",
@@ -4215,13 +4215,13 @@
           "player": "Muharemović",
           "player_id": 334,
           "position": 3,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4343,13 +4343,13 @@
           "player": "Calvert-Lewin",
           "player_id": 346,
           "position": 11,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
