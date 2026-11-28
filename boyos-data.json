@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-11-28T16:15:28.958Z",
+  "generated_at": "2026-11-28T16:20:30.138Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 15,
       "transfer_cost": 0,
       "net_gameweek_points": 15,
-      "total_points": 712,
-      "overall_rank": 471974,
+      "total_points": 718,
+      "overall_rank": 455741,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 4,
       "transfer_cost": 0,
       "net_gameweek_points": 4,
-      "total_points": 637,
-      "overall_rank": 3061695,
+      "total_points": 642,
+      "overall_rank": 2930261,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 633,
-      "overall_rank": 3267138,
+      "total_points": 641,
+      "overall_rank": 2983761,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -321,8 +321,8 @@
       "gameweek_points": 2,
       "transfer_cost": 0,
       "net_gameweek_points": 2,
-      "total_points": 622,
-      "overall_rank": 3817154,
+      "total_points": 627,
+      "overall_rank": 3663603,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -334,8 +334,8 @@
       "gameweek_points": 2,
       "transfer_cost": 0,
       "net_gameweek_points": 2,
-      "total_points": 576,
-      "overall_rank": 6200975,
+      "total_points": 586,
+      "overall_rank": 5785286,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -354,9 +354,9 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 56,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 61,
+          "points": 6,
+          "counted_points": 6
         },
         {
           "player": "Gibbs-White",
@@ -410,9 +410,9 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 56,
-          "points": 7,
-          "counted_points": 7
+          "minutes": 61,
+          "points": 8,
+          "counted_points": 8
         },
         {
           "player": "Rudoni",
@@ -424,8 +424,8 @@
           "opponent": "LEE",
           "home": false,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 56,
-          "points": 1,
+          "minutes": 61,
+          "points": 2,
           "counted_points": 0
         }
       ],
@@ -577,9 +577,9 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 56,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 61,
+          "points": 6,
+          "counted_points": 6
         },
         {
           "player": "Palmer",
@@ -800,9 +800,9 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 56,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 61,
+          "points": 9,
+          "counted_points": 9
         }
       ],
       "still_to_play": [
@@ -1023,9 +1023,9 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 56,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 61,
+          "points": 6,
+          "counted_points": 6
         },
         {
           "player": "Rogers",
@@ -1246,9 +1246,9 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 56,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 61,
+          "points": 9,
+          "counted_points": 9
         },
         {
           "player": "Rogers",
@@ -1274,9 +1274,9 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-11-28T15:00:00Z",
-          "minutes": 56,
-          "points": 7,
-          "counted_points": 14
+          "minutes": 61,
+          "points": 8,
+          "counted_points": 16
         },
         {
           "player": "N.Williams",
@@ -1508,16 +1508,16 @@
         "value": 53
       },
       {
+        "name": "Joe",
+        "value": 25
+      },
+      {
         "name": "Dave",
         "value": 25
       },
       {
-        "name": "Joe",
-        "value": 24
-      },
-      {
         "name": "Manny",
-        "value": 15
+        "value": 20
       },
       {
         "name": "Curlo",
@@ -1571,19 +1571,19 @@
     "captain_efficiency": [
       {
         "name": "Ben",
-        "value": 60.9
+        "value": 59.1
       },
       {
         "name": "Dave",
-        "value": 52.5
+        "value": 49.2
       },
       {
         "name": "Manny",
-        "value": 49.3
+        "value": 47.9
       },
       {
         "name": "Curlo",
-        "value": 46.4
+        "value": 46.5
       },
       {
         "name": "Joe",
@@ -1597,19 +1597,19 @@
       },
       {
         "name": "Manny",
-        "value": 70
+        "value": 74
       },
       {
         "name": "Curlo",
-        "value": 67
+        "value": 68
       },
       {
         "name": "Dave",
-        "value": 58
+        "value": 66
       },
       {
         "name": "Ben",
-        "value": 52
+        "value": 56
       }
     ],
     "weekly_wins": [
@@ -1951,8 +1951,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 712,
-      "overall_rank": 471974,
+      "total_points": 718,
+      "overall_rank": 455741,
       "latest_gameweek": 12,
       "gameweek_points": 15,
       "transfer_cost": 0,
@@ -1966,8 +1966,8 @@
       },
       "vice_captain": {
         "player": "Calvert-Lewin",
-        "raw_points": 7,
-        "minutes": 56
+        "raw_points": 8,
+        "minutes": 61
       },
       "active_chip": null,
       "live_summary": {
@@ -1983,9 +1983,9 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 56,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 61,
+            "points": 6,
+            "counted_points": 6
           },
           {
             "player": "Gibbs-White",
@@ -2039,9 +2039,9 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 56,
-            "points": 7,
-            "counted_points": 7
+            "minutes": 61,
+            "points": 8,
+            "counted_points": 8
           },
           {
             "player": "Rudoni",
@@ -2053,8 +2053,8 @@
             "opponent": "LEE",
             "home": false,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 56,
-            "points": 1,
+            "minutes": 61,
+            "points": 2,
             "counted_points": 0
           }
         ],
@@ -2199,13 +2199,13 @@
           "chip": null,
           "in": "Calvert-Lewin",
           "in_id": 346,
-          "in_points": 7,
-          "in_minutes": 56,
+          "in_points": 8,
+          "in_minutes": 61,
           "out": "Barry",
           "out_id": 249,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 7,
+          "gross_pl": 8,
           "time": "2026-11-26T23:47:25.497883Z"
         }
       ],
@@ -2663,13 +2663,13 @@
           "chip": null,
           "in": "Calvert-Lewin",
           "in_id": 346,
-          "in_points": 7,
-          "in_minutes": 56,
+          "in_points": 8,
+          "in_minutes": 61,
           "out": "Barry",
           "out_id": 249,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 7,
+          "gross_pl": 8,
           "time": "2026-11-26T23:47:25.497883Z"
         }
       ],
@@ -2677,10 +2677,10 @@
         "total_transfers": 33,
         "normal_transfers": 9,
         "hit_cost": 0,
-        "gross_player_points_all": 51,
-        "gross_player_points_normal": 24,
-        "net_pl_all": 51,
-        "net_pl_normal": 24
+        "gross_player_points_all": 52,
+        "gross_player_points_normal": 25,
+        "net_pl_all": 52,
+        "net_pl_normal": 25
       },
       "captain_history": [
         {
@@ -2821,7 +2821,7 @@
           "captain_points": 0,
           "captain_minutes": 0,
           "vice_captain": "Calvert-Lewin",
-          "vice_points": 7,
+          "vice_points": 8,
           "best_starting_player": "Gibbs-White",
           "best_starting_points": 13,
           "captain_points_missed_vs_best_starter": 13,
@@ -2889,13 +2889,13 @@
           "player_id": 183,
           "team": "COV",
           "position": 13,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 56,
+          "minutes": 61,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2942,16 +2942,16 @@
           "player_id": 385,
           "team": "LEE",
           "position": 1,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 56,
+          "minutes": 61,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         },
         {
@@ -3095,16 +3095,16 @@
           "player_id": 346,
           "team": "LEE",
           "position": 10,
-          "raw_points": 7,
+          "raw_points": 8,
           "multiplier": 1,
-          "counted_points": 7,
+          "counted_points": 8,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 56,
+          "minutes": 61,
           "goals": 1,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 2
         },
         {
@@ -3146,13 +3146,13 @@
           "player_id": 183,
           "team": "COV",
           "position": 13,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 56,
+          "minutes": 61,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3329,8 +3329,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 637,
-      "overall_rank": 3061695,
+      "total_points": 642,
+      "overall_rank": 2930261,
       "latest_gameweek": 12,
       "gameweek_points": 4,
       "transfer_cost": 0,
@@ -3361,9 +3361,9 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 56,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 61,
+            "points": 6,
+            "counted_points": 6
           },
           {
             "player": "Palmer",
@@ -3582,7 +3582,7 @@
           "out": "M.Sangaré",
           "out_id": 565,
           "out_points": 1,
-          "out_minutes": 56,
+          "out_minutes": 59,
           "gross_pl": -1,
           "time": "2026-11-27T17:29:34.193041Z"
         },
@@ -3591,13 +3591,13 @@
           "chip": null,
           "in": "Justin",
           "in_id": 332,
-          "in_points": 1,
-          "in_minutes": 56,
+          "in_points": 6,
+          "in_minutes": 61,
           "out": "Gvardiol",
           "out_id": 391,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 6,
           "time": "2026-11-27T17:29:34.198069Z"
         }
       ],
@@ -3850,7 +3850,7 @@
           "out": "M.Sangaré",
           "out_id": 565,
           "out_points": 1,
-          "out_minutes": 56,
+          "out_minutes": 59,
           "gross_pl": -1,
           "time": "2026-11-27T17:29:34.193041Z"
         },
@@ -3859,13 +3859,13 @@
           "chip": null,
           "in": "Justin",
           "in_id": 332,
-          "in_points": 1,
-          "in_minutes": 56,
+          "in_points": 6,
+          "in_minutes": 61,
           "out": "Gvardiol",
           "out_id": 391,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 6,
           "time": "2026-11-27T17:29:34.198069Z"
         }
       ],
@@ -3873,10 +3873,10 @@
         "total_transfers": 19,
         "normal_transfers": 11,
         "hit_cost": 4,
-        "gross_player_points_all": 18,
-        "gross_player_points_normal": 19,
-        "net_pl_all": 14,
-        "net_pl_normal": 15
+        "gross_player_points_all": 23,
+        "gross_player_points_normal": 24,
+        "net_pl_all": 19,
+        "net_pl_normal": 20
       },
       "captain_history": [
         {
@@ -4018,9 +4018,9 @@
           "captain_minutes": 0,
           "vice_captain": "Haaland",
           "vice_points": 0,
-          "best_starting_player": "Palmer",
-          "best_starting_points": 2,
-          "captain_points_missed_vs_best_starter": 2,
+          "best_starting_player": "Justin",
+          "best_starting_points": 6,
+          "captain_points_missed_vs_best_starter": 6,
           "chip": null
         }
       ],
@@ -4042,8 +4042,8 @@
         "total_bench_points": 65,
         "average_bench_points": 5.4,
         "captain_raw_points": 68,
-        "captain_efficiency_pct_vs_best_starter": 49.3,
-        "captain_points_missed_vs_best_starter": 70,
+        "captain_efficiency_pct_vs_best_starter": 47.9,
+        "captain_points_missed_vs_best_starter": 74,
         "chips_used": [
           {
             "name": "3xc",
@@ -4167,16 +4167,16 @@
           "player_id": 332,
           "team": "LEE",
           "position": 3,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 56,
+          "minutes": 61,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         },
         {
@@ -4520,8 +4520,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 633,
-      "overall_rank": 3267138,
+      "total_points": 641,
+      "overall_rank": 2983761,
       "latest_gameweek": 12,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4552,9 +4552,9 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 56,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 61,
+            "points": 9,
+            "counted_points": 9
           }
         ],
         "still_to_play": [
@@ -5294,8 +5294,8 @@
           "vice_captain": "Isak",
           "vice_points": 0,
           "best_starting_player": "Muharemović",
-          "best_starting_points": 1,
-          "captain_points_missed_vs_best_starter": 1,
+          "best_starting_points": 9,
+          "captain_points_missed_vs_best_starter": 9,
           "chip": null
         }
       ],
@@ -5317,8 +5317,8 @@
         "total_bench_points": 150,
         "average_bench_points": 12.5,
         "captain_raw_points": 64,
-        "captain_efficiency_pct_vs_best_starter": 52.5,
-        "captain_points_missed_vs_best_starter": 58,
+        "captain_efficiency_pct_vs_best_starter": 49.2,
+        "captain_points_missed_vs_best_starter": 66,
         "chips_used": [
           {
             "name": "3xc",
@@ -5459,17 +5459,17 @@
           "player_id": 334,
           "team": "LEE",
           "position": 4,
-          "raw_points": 1,
+          "raw_points": 9,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 9,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 56,
+          "minutes": 61,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
+          "clean_sheets": 1,
+          "bonus": 1
         },
         {
           "player": "Calafiori",
@@ -5795,8 +5795,8 @@
       "manager": "Ben Burt",
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
-      "total_points": 622,
-      "overall_rank": 3817154,
+      "total_points": 627,
+      "overall_rank": 3663603,
       "latest_gameweek": 12,
       "gameweek_points": 2,
       "transfer_cost": 0,
@@ -5827,9 +5827,9 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 56,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 61,
+            "points": 6,
+            "counted_points": 6
           },
           {
             "player": "Rogers",
@@ -6360,9 +6360,9 @@
           "captain_minutes": 0,
           "vice_captain": "Haaland",
           "vice_points": 0,
-          "best_starting_player": "Rogers",
-          "best_starting_points": 2,
-          "captain_points_missed_vs_best_starter": 2,
+          "best_starting_player": "Trafford",
+          "best_starting_points": 6,
+          "captain_points_missed_vs_best_starter": 6,
           "chip": null
         }
       ],
@@ -6384,8 +6384,8 @@
         "total_bench_points": 99,
         "average_bench_points": 9,
         "captain_raw_points": 81,
-        "captain_efficiency_pct_vs_best_starter": 60.9,
-        "captain_points_missed_vs_best_starter": 52,
+        "captain_efficiency_pct_vs_best_starter": 59.1,
+        "captain_points_missed_vs_best_starter": 56,
         "chips_used": []
       },
       "bench": [
@@ -6464,16 +6464,16 @@
           "player_id": 385,
           "team": "LEE",
           "position": 1,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 56,
+          "minutes": 61,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         },
         {
@@ -6841,8 +6841,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 576,
-      "overall_rank": 6200975,
+      "total_points": 586,
+      "overall_rank": 5785286,
       "latest_gameweek": 12,
       "gameweek_points": 2,
       "transfer_cost": 0,
@@ -6850,9 +6850,9 @@
       "points_on_bench": 1,
       "captain": {
         "player": "Calvert-Lewin",
-        "raw_points": 7,
-        "counted_points": 14,
-        "minutes": 56
+        "raw_points": 8,
+        "counted_points": 16,
+        "minutes": 61
       },
       "vice_captain": {
         "player": "Rogers",
@@ -6873,9 +6873,9 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 56,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 61,
+            "points": 9,
+            "counted_points": 9
           },
           {
             "player": "Rogers",
@@ -6901,9 +6901,9 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-11-28T15:00:00Z",
-            "minutes": 56,
-            "points": 7,
-            "counted_points": 14
+            "minutes": 61,
+            "points": 8,
+            "counted_points": 16
           },
           {
             "player": "N.Williams",
@@ -7094,7 +7094,7 @@
           "out": "Schade",
           "out_id": 94,
           "out_points": 1,
-          "out_minutes": 3,
+          "out_minutes": 6,
           "gross_pl": 1,
           "time": "2026-11-23T20:09:21.937822Z"
         }
@@ -7418,7 +7418,7 @@
           "out": "Schade",
           "out_id": 94,
           "out_points": 1,
-          "out_minutes": 3,
+          "out_minutes": 6,
           "gross_pl": 1,
           "time": "2026-11-23T20:09:21.937822Z"
         }
@@ -7568,13 +7568,13 @@
         {
           "gameweek": 12,
           "captain": "Calvert-Lewin",
-          "captain_points": 7,
-          "captain_minutes": 56,
+          "captain_points": 8,
+          "captain_minutes": 61,
           "vice_captain": "Rogers",
           "vice_points": 2,
-          "best_starting_player": "Calvert-Lewin",
-          "best_starting_points": 7,
-          "captain_points_missed_vs_best_starter": 0,
+          "best_starting_player": "Muharemović",
+          "best_starting_points": 9,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": null
         }
       ],
@@ -7595,9 +7595,9 @@
         },
         "total_bench_points": 109,
         "average_bench_points": 9.1,
-        "captain_raw_points": 58,
-        "captain_efficiency_pct_vs_best_starter": 46.4,
-        "captain_points_missed_vs_best_starter": 67,
+        "captain_raw_points": 59,
+        "captain_efficiency_pct_vs_best_starter": 46.5,
+        "captain_points_missed_vs_best_starter": 68,
         "chips_used": [
           {
             "name": "wildcard",
@@ -7716,17 +7716,17 @@
           "player_id": 334,
           "team": "LEE",
           "position": 3,
-          "raw_points": 1,
+          "raw_points": 9,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 9,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 56,
+          "minutes": 61,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
+          "clean_sheets": 1,
+          "bonus": 1
         },
         {
           "player": "Robinson",
@@ -7852,16 +7852,16 @@
           "player_id": 346,
           "team": "LEE",
           "position": 11,
-          "raw_points": 7,
+          "raw_points": 8,
           "multiplier": 2,
-          "counted_points": 14,
+          "counted_points": 16,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 56,
+          "minutes": 61,
           "goals": 1,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 2
         },
         {
