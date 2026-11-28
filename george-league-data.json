@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-11-28T16:50:28.474Z",
+  "generated_at": "2026-11-28T16:55:23.294Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 15,
       "total_points": 720,
-      "overall_rank": 429830,
+      "overall_rank": 432681,
       "previous_league_rank": 2,
       "rank_change": 1
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 719,
-      "overall_rank": 441984,
+      "overall_rank": 444897,
       "previous_league_rank": 1,
       "rank_change": -1
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 2,
       "total_points": 585,
-      "overall_rank": 5915834,
+      "overall_rank": 5934227,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -350,7 +350,7 @@
       },
       {
         "name": "Curlo",
-        "value": 14
+        "value": 9
       },
       {
         "name": "George",
@@ -653,7 +653,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 720,
-      "overall_rank": 429830,
+      "overall_rank": 432681,
       "latest_gameweek": 12,
       "gameweek_points": 15,
       "transfer_cost": 0,
@@ -2121,7 +2121,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 719,
-      "overall_rank": 441984,
+      "overall_rank": 444897,
       "latest_gameweek": 12,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3243,7 +3243,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 585,
-      "overall_rank": 5915834,
+      "overall_rank": 5934227,
       "latest_gameweek": 12,
       "gameweek_points": 2,
       "transfer_cost": 0,
@@ -3271,9 +3271,9 @@
           "in_minutes": 90,
           "out": "Schade",
           "out_id": 94,
-          "out_points": 1,
+          "out_points": 6,
           "out_minutes": 37,
-          "gross_pl": 1,
+          "gross_pl": -4,
           "time": "2026-11-23T20:09:21.937822Z"
         }
       ],
@@ -3595,9 +3595,9 @@
           "in_minutes": 90,
           "out": "Schade",
           "out_id": 94,
-          "out_points": 1,
+          "out_points": 6,
           "out_minutes": 37,
-          "gross_pl": 1,
+          "gross_pl": -4,
           "time": "2026-11-23T20:09:21.937822Z"
         }
       ],
@@ -3802,23 +3802,23 @@
             "count": 1,
             "chip": null,
             "transfer_cost": 0,
-            "gross_pl": 1,
-            "net_pl": 1,
+            "gross_pl": -4,
+            "net_pl": -4,
             "transfers": [
               {
                 "in": "Rogers",
                 "out": "Schade",
-                "gross_pl": 1
+                "gross_pl": -4
               }
             ]
           }
         ],
-        "gross_player_points_all": 12,
-        "gross_player_points_normal": 22,
+        "gross_player_points_all": 7,
+        "gross_player_points_normal": 17,
         "hit_cost": 8,
         "hit_count_equivalent": 2,
-        "net_pl_all": 4,
-        "net_pl_normal": 14,
+        "net_pl_all": -1,
+        "net_pl_normal": 9,
         "best_normal_transfer": {
           "gameweek": 4,
           "chip": null,
@@ -3834,18 +3834,18 @@
           "time": "2026-09-06T14:32:36.225700Z"
         },
         "worst_normal_transfer": {
-          "gameweek": 5,
+          "gameweek": 12,
           "chip": null,
-          "in": "M.Sangaré",
-          "in_id": 565,
-          "in_points": 0,
-          "in_minutes": 21,
-          "out": "Szoboszlai",
-          "out_id": 368,
-          "out_points": 2,
-          "out_minutes": 80,
-          "gross_pl": -2,
-          "time": "2026-09-18T16:48:40.870355Z"
+          "in": "Rogers",
+          "in_id": 40,
+          "in_points": 2,
+          "in_minutes": 90,
+          "out": "Schade",
+          "out_id": 94,
+          "out_points": 6,
+          "out_minutes": 37,
+          "gross_pl": -4,
+          "time": "2026-11-23T20:09:21.937822Z"
         },
         "sub_60_minute_buys": 4,
         "sub_60_minute_buy_details": [
@@ -3908,9 +3908,9 @@
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 12,
+        "gross_player_points": 7,
         "hit_cost": 8,
-        "net": 4
+        "net": -1
       },
       "captain_history": [
         {
