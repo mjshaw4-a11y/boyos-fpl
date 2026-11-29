@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-11-29T17:45:28.868Z",
+  "generated_at": "2026-11-29T17:50:28.516Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 34,
       "total_points": 733,
-      "overall_rank": 934259,
+      "overall_rank": 934363,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 12,
       "total_points": 688,
-      "overall_rank": 2528693,
+      "overall_rank": 2529308,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 12,
       "total_points": 674,
-      "overall_rank": 3150790,
+      "overall_rank": 3151720,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 13,
       "total_points": 658,
-      "overall_rank": 3906043,
+      "overall_rank": 3907423,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 24,
       "total_points": 610,
-      "overall_rank": 6197883,
+      "overall_rank": 6200999,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -396,9 +396,9 @@
           "opponent": "MCI",
           "home": true,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 54,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 60,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Gibbs-White",
@@ -494,9 +494,9 @@
           "opponent": "ARS",
           "home": false,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 54,
-          "points": 8,
-          "counted_points": 8
+          "minutes": 60,
+          "points": 9,
+          "counted_points": 9
         },
         {
           "player": "Verbruggen",
@@ -536,8 +536,8 @@
           "opponent": "ARS",
           "home": false,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 54,
-          "points": 4,
+          "minutes": 60,
+          "points": 5,
           "counted_points": 0
         },
         {
@@ -702,9 +702,9 @@
           "opponent": "ARS",
           "home": false,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 54,
-          "points": 8,
-          "counted_points": 8
+          "minutes": 60,
+          "points": 9,
+          "counted_points": 9
         },
         {
           "player": "N.Jackson",
@@ -772,8 +772,8 @@
           "opponent": "MCI",
           "home": true,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 54,
-          "points": 0,
+          "minutes": 60,
+          "points": 1,
           "counted_points": 0
         }
       ],
@@ -910,9 +910,9 @@
           "opponent": "ARS",
           "home": false,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 54,
-          "points": 8,
-          "counted_points": 8
+          "minutes": 60,
+          "points": 9,
+          "counted_points": 9
         },
         {
           "player": "N.Jackson",
@@ -966,8 +966,8 @@
           "opponent": "MCI",
           "home": true,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 54,
-          "points": 0,
+          "minutes": 60,
+          "points": 1,
           "counted_points": 0
         },
         {
@@ -1062,9 +1062,9 @@
           "opponent": "MCI",
           "home": true,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 54,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 60,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Rogers",
@@ -1090,7 +1090,7 @@
           "opponent": "MCI",
           "home": true,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 54,
+          "minutes": 57,
           "points": 1,
           "counted_points": 1
         },
@@ -1132,9 +1132,9 @@
           "opponent": "ARS",
           "home": false,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 54,
-          "points": 8,
-          "counted_points": 8
+          "minutes": 60,
+          "points": 9,
+          "counted_points": 9
         },
         {
           "player": "N.Jackson",
@@ -1312,7 +1312,7 @@
           "opponent": "MCI",
           "home": true,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 54,
+          "minutes": 57,
           "points": 1,
           "counted_points": 1
         },
@@ -1368,9 +1368,9 @@
           "opponent": "ARS",
           "home": false,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 54,
-          "points": 8,
-          "counted_points": 8
+          "minutes": 60,
+          "points": 9,
+          "counted_points": 9
         },
         {
           "player": "Calvert-Lewin",
@@ -1410,8 +1410,8 @@
           "opponent": "MCI",
           "home": true,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 54,
-          "points": 0,
+          "minutes": 60,
+          "points": 1,
           "counted_points": 0
         },
         {
@@ -1504,11 +1504,11 @@
       },
       {
         "name": "Dave",
-        "value": 46
+        "value": 45
       },
       {
         "name": "Manny",
-        "value": 24
+        "value": 23
       },
       {
         "name": "Joe",
@@ -1566,7 +1566,7 @@
     "captain_efficiency": [
       {
         "name": "Ben",
-        "value": 59.7
+        "value": 59.3
       },
       {
         "name": "Dave",
@@ -1578,7 +1578,7 @@
       },
       {
         "name": "Curlo",
-        "value": 46
+        "value": 45.7
       },
       {
         "name": "Joe",
@@ -1596,7 +1596,7 @@
       },
       {
         "name": "Curlo",
-        "value": 68
+        "value": 69
       },
       {
         "name": "Dave",
@@ -1604,7 +1604,7 @@
       },
       {
         "name": "Ben",
-        "value": 56
+        "value": 57
       }
     ],
     "weekly_wins": [
@@ -1947,7 +1947,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 733,
-      "overall_rank": 934259,
+      "overall_rank": 934363,
       "latest_gameweek": 12,
       "gameweek_points": 34,
       "transfer_cost": 0,
@@ -2020,9 +2020,9 @@
             "opponent": "MCI",
             "home": true,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 54,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 60,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Gibbs-White",
@@ -2118,9 +2118,9 @@
             "opponent": "ARS",
             "home": false,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 54,
-            "points": 8,
-            "counted_points": 8
+            "minutes": 60,
+            "points": 9,
+            "counted_points": 9
           },
           {
             "player": "Verbruggen",
@@ -2160,8 +2160,8 @@
             "opponent": "ARS",
             "home": false,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 54,
-            "points": 4,
+            "minutes": 60,
+            "points": 5,
             "counted_points": 0
           },
           {
@@ -2900,13 +2900,13 @@
           "player_id": 391,
           "team": "MCI",
           "position": 14,
-          "raw_points": 4,
+          "raw_points": 5,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
@@ -2987,13 +2987,13 @@
           "player_id": 31,
           "team": "ARS",
           "position": 4,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3106,13 +3106,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 11,
-          "raw_points": 8,
+          "raw_points": 9,
           "multiplier": 1,
-          "counted_points": 8,
+          "counted_points": 9,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -3157,13 +3157,13 @@
           "player_id": 391,
           "team": "MCI",
           "position": 14,
-          "raw_points": 4,
+          "raw_points": 5,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
@@ -3324,7 +3324,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 688,
-      "overall_rank": 2528693,
+      "overall_rank": 2529308,
       "latest_gameweek": 12,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -3481,9 +3481,9 @@
             "opponent": "ARS",
             "home": false,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 54,
-            "points": 8,
-            "counted_points": 8
+            "minutes": 60,
+            "points": 9,
+            "counted_points": 9
           },
           {
             "player": "N.Jackson",
@@ -3551,8 +3551,8 @@
             "opponent": "MCI",
             "home": true,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 54,
-            "points": 0,
+            "minutes": 60,
+            "points": 1,
             "counted_points": 0
           }
         ],
@@ -3616,9 +3616,9 @@
           "in_minutes": 90,
           "out": "Gvardiol",
           "out_id": 391,
-          "out_points": 4,
-          "out_minutes": 54,
-          "gross_pl": 3,
+          "out_points": 5,
+          "out_minutes": 60,
+          "gross_pl": 2,
           "time": "2026-11-27T17:42:18.488868Z"
         }
       ],
@@ -3940,9 +3940,9 @@
           "in_minutes": 90,
           "out": "Gvardiol",
           "out_id": 391,
-          "out_points": 4,
-          "out_minutes": 54,
-          "gross_pl": 3,
+          "out_points": 5,
+          "out_minutes": 60,
+          "gross_pl": 2,
           "time": "2026-11-27T17:42:18.488868Z"
         }
       ],
@@ -3950,10 +3950,10 @@
         "total_transfers": 23,
         "normal_transfers": 12,
         "hit_cost": 8,
-        "gross_player_points_all": 66,
-        "gross_player_points_normal": 54,
-        "net_pl_all": 58,
-        "net_pl_normal": 46
+        "gross_player_points_all": 65,
+        "gross_player_points_normal": 53,
+        "net_pl_all": 57,
+        "net_pl_normal": 45
       },
       "captain_history": [
         {
@@ -4191,13 +4191,13 @@
           "player_id": 31,
           "team": "ARS",
           "position": 15,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4363,13 +4363,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 10,
-          "raw_points": 8,
+          "raw_points": 9,
           "multiplier": 1,
-          "counted_points": 8,
+          "counted_points": 9,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -4448,13 +4448,13 @@
           "player_id": 31,
           "team": "ARS",
           "position": 15,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4598,7 +4598,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 674,
-      "overall_rank": 3150790,
+      "overall_rank": 3151720,
       "latest_gameweek": 12,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -4612,8 +4612,8 @@
       },
       "vice_captain": {
         "player": "Haaland",
-        "raw_points": 8,
-        "minutes": 54
+        "raw_points": 9,
+        "minutes": 60
       },
       "active_chip": null,
       "live_summary": {
@@ -4741,9 +4741,9 @@
             "opponent": "ARS",
             "home": false,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 54,
-            "points": 8,
-            "counted_points": 8
+            "minutes": 60,
+            "points": 9,
+            "counted_points": 9
           },
           {
             "player": "N.Jackson",
@@ -4797,8 +4797,8 @@
             "opponent": "MCI",
             "home": true,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 54,
-            "points": 0,
+            "minutes": 60,
+            "points": 1,
             "counted_points": 0
           },
           {
@@ -4862,9 +4862,9 @@
           "in_minutes": 90,
           "out": "Gvardiol",
           "out_id": 391,
-          "out_points": 4,
-          "out_minutes": 54,
-          "gross_pl": 2,
+          "out_points": 5,
+          "out_minutes": 60,
+          "gross_pl": 1,
           "time": "2026-11-27T17:29:34.198069Z"
         }
       ],
@@ -5130,9 +5130,9 @@
           "in_minutes": 90,
           "out": "Gvardiol",
           "out_id": 391,
-          "out_points": 4,
-          "out_minutes": 54,
-          "gross_pl": 2,
+          "out_points": 5,
+          "out_minutes": 60,
+          "gross_pl": 1,
           "time": "2026-11-27T17:29:34.198069Z"
         }
       ],
@@ -5140,10 +5140,10 @@
         "total_transfers": 19,
         "normal_transfers": 11,
         "hit_cost": 4,
-        "gross_player_points_all": 27,
-        "gross_player_points_normal": 28,
-        "net_pl_all": 23,
-        "net_pl_normal": 24
+        "gross_player_points_all": 26,
+        "gross_player_points_normal": 27,
+        "net_pl_all": 22,
+        "net_pl_normal": 23
       },
       "captain_history": [
         {
@@ -5284,7 +5284,7 @@
           "captain_points": 2,
           "captain_minutes": 90,
           "vice_captain": "Haaland",
-          "vice_points": 8,
+          "vice_points": 9,
           "best_starting_player": "Szoboszlai",
           "best_starting_points": 10,
           "captain_points_missed_vs_best_starter": 8,
@@ -5347,13 +5347,13 @@
           "player_id": 31,
           "team": "ARS",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5536,13 +5536,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 9,
-          "raw_points": 8,
+          "raw_points": 9,
           "multiplier": 1,
-          "counted_points": 8,
+          "counted_points": 9,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -5604,13 +5604,13 @@
           "player_id": 31,
           "team": "ARS",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5788,7 +5788,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 658,
-      "overall_rank": 3906043,
+      "overall_rank": 3907423,
       "latest_gameweek": 12,
       "gameweek_points": 13,
       "transfer_cost": 0,
@@ -5802,8 +5802,8 @@
       },
       "vice_captain": {
         "player": "Haaland",
-        "raw_points": 8,
-        "minutes": 54
+        "raw_points": 9,
+        "minutes": 60
       },
       "active_chip": null,
       "live_summary": {
@@ -5861,9 +5861,9 @@
             "opponent": "MCI",
             "home": true,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 54,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 60,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Rogers",
@@ -5889,7 +5889,7 @@
             "opponent": "MCI",
             "home": true,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 54,
+            "minutes": 57,
             "points": 1,
             "counted_points": 1
           },
@@ -5931,9 +5931,9 @@
             "opponent": "ARS",
             "home": false,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 54,
-            "points": 8,
-            "counted_points": 8
+            "minutes": 60,
+            "points": 9,
+            "counted_points": 9
           },
           {
             "player": "N.Jackson",
@@ -6350,10 +6350,10 @@
           "captain_points": 2,
           "captain_minutes": 82,
           "vice_captain": "Haaland",
-          "vice_points": 8,
+          "vice_points": 9,
           "best_starting_player": "Haaland",
-          "best_starting_points": 8,
-          "captain_points_missed_vs_best_starter": 6,
+          "best_starting_points": 9,
+          "captain_points_missed_vs_best_starter": 7,
           "chip": null
         }
       ],
@@ -6375,8 +6375,8 @@
         "total_bench_points": 100,
         "average_bench_points": 9.1,
         "captain_raw_points": 83,
-        "captain_efficiency_pct_vs_best_starter": 59.7,
-        "captain_points_missed_vs_best_starter": 56,
+        "captain_efficiency_pct_vs_best_starter": 59.3,
+        "captain_points_missed_vs_best_starter": 57,
         "chips_used": []
       },
       "bench": [
@@ -6506,13 +6506,13 @@
           "player_id": 31,
           "team": "ARS",
           "position": 4,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6546,7 +6546,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 54,
+          "minutes": 57,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6591,13 +6591,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 9,
-          "raw_points": 8,
+          "raw_points": 9,
           "multiplier": 1,
-          "counted_points": 8,
+          "counted_points": 9,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -6833,7 +6833,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 610,
-      "overall_rank": 6197883,
+      "overall_rank": 6200999,
       "latest_gameweek": 12,
       "gameweek_points": 24,
       "transfer_cost": 0,
@@ -6934,7 +6934,7 @@
             "opponent": "MCI",
             "home": true,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 54,
+            "minutes": 57,
             "points": 1,
             "counted_points": 1
           },
@@ -6990,9 +6990,9 @@
             "opponent": "ARS",
             "home": false,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 54,
-            "points": 8,
-            "counted_points": 8
+            "minutes": 60,
+            "points": 9,
+            "counted_points": 9
           },
           {
             "player": "Calvert-Lewin",
@@ -7032,8 +7032,8 @@
             "opponent": "MCI",
             "home": true,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 54,
-            "points": 0,
+            "minutes": 60,
+            "points": 1,
             "counted_points": 0
           },
           {
@@ -7562,9 +7562,9 @@
           "captain_minutes": 76,
           "vice_captain": "Rogers",
           "vice_points": 2,
-          "best_starting_player": "Muharemović",
-          "best_starting_points": 8,
-          "captain_points_missed_vs_best_starter": 1,
+          "best_starting_player": "Haaland",
+          "best_starting_points": 9,
+          "captain_points_missed_vs_best_starter": 2,
           "chip": null
         }
       ],
@@ -7586,8 +7586,8 @@
         "total_bench_points": 110,
         "average_bench_points": 9.2,
         "captain_raw_points": 58,
-        "captain_efficiency_pct_vs_best_starter": 46,
-        "captain_points_missed_vs_best_starter": 68,
+        "captain_efficiency_pct_vs_best_starter": 45.7,
+        "captain_points_missed_vs_best_starter": 69,
         "chips_used": [
           {
             "name": "wildcard",
@@ -7619,13 +7619,13 @@
           "player_id": 31,
           "team": "ARS",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7763,7 +7763,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 54,
+          "minutes": 57,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7825,13 +7825,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 10,
-          "raw_points": 8,
+          "raw_points": 9,
           "multiplier": 1,
-          "counted_points": 8,
+          "counted_points": 9,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -7876,13 +7876,13 @@
           "player_id": 31,
           "team": "ARS",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 54,
+          "minutes": 60,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
