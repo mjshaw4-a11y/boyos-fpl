@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-11-29T16:00:53.205Z",
+  "generated_at": "2026-11-29T16:05:21.198Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 34,
       "total_points": 725,
-      "overall_rank": 920050,
+      "overall_rank": 917137,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 12,
       "total_points": 680,
-      "overall_rank": 2430373,
+      "overall_rank": 2423558,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 12,
       "total_points": 666,
-      "overall_rank": 3023665,
+      "overall_rank": 3015881,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 13,
       "total_points": 649,
-      "overall_rank": 3800214,
+      "overall_rank": 3791693,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 24,
       "total_points": 601,
-      "overall_rank": 6081183,
+      "overall_rank": 6073546,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -1150,7 +1150,7 @@
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
           "minutes": 90,
-          "points": 1,
+          "points": 3,
           "counted_points": 0
         },
         {
@@ -1505,7 +1505,7 @@
     "transfer_pnl_normal": [
       {
         "name": "Ben",
-        "value": 55
+        "value": 57
       },
       {
         "name": "Dave",
@@ -1952,7 +1952,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 725,
-      "overall_rank": 920050,
+      "overall_rank": 917137,
       "latest_gameweek": 12,
       "gameweek_points": 34,
       "transfer_cost": 0,
@@ -3330,7 +3330,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 680,
-      "overall_rank": 2430373,
+      "overall_rank": 2423558,
       "latest_gameweek": 12,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -4605,7 +4605,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 666,
-      "overall_rank": 3023665,
+      "overall_rank": 3015881,
       "latest_gameweek": 12,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -5796,7 +5796,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 649,
-      "overall_rank": 3800214,
+      "overall_rank": 3791693,
       "latest_gameweek": 12,
       "gameweek_points": 13,
       "transfer_cost": 0,
@@ -5954,7 +5954,7 @@
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
             "minutes": 90,
-            "points": 1,
+            "points": 3,
             "counted_points": 0
           },
           {
@@ -6071,13 +6071,13 @@
           "chip": null,
           "in": "O'Nien",
           "in_id": 539,
-          "in_points": 1,
+          "in_points": 3,
           "in_minutes": 90,
           "out": "O'Reilly",
           "out_id": 387,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 3,
           "time": "2026-11-27T15:29:30.215352Z"
         }
       ],
@@ -6213,13 +6213,13 @@
           "chip": null,
           "in": "O'Nien",
           "in_id": 539,
-          "in_points": 1,
+          "in_points": 3,
           "in_minutes": 90,
           "out": "O'Reilly",
           "out_id": 387,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 3,
           "time": "2026-11-27T15:29:30.215352Z"
         }
       ],
@@ -6227,10 +6227,10 @@
         "total_transfers": 10,
         "normal_transfers": 10,
         "hit_cost": 0,
-        "gross_player_points_all": 55,
-        "gross_player_points_normal": 55,
-        "net_pl_all": 55,
-        "net_pl_normal": 55
+        "gross_player_points_all": 57,
+        "gross_player_points_normal": 57,
+        "net_pl_all": 57,
+        "net_pl_normal": 57
       },
       "captain_history": [
         {
@@ -6411,7 +6411,7 @@
           "player_id": 539,
           "team": "SUN",
           "position": 13,
-          "raw_points": 1,
+          "raw_points": 3,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
@@ -6668,7 +6668,7 @@
           "player_id": 539,
           "team": "SUN",
           "position": 13,
-          "raw_points": 1,
+          "raw_points": 3,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
@@ -6842,7 +6842,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 601,
-      "overall_rank": 6081183,
+      "overall_rank": 6073546,
       "latest_gameweek": 12,
       "gameweek_points": 24,
       "transfer_cost": 0,
