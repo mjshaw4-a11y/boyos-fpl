@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-11-29T11:55:22.092Z",
+  "generated_at": "2026-11-29T12:00:52.455Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 24,
       "total_points": 583,
-      "overall_rank": 6104335,
+      "overall_rank": 6104334,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -441,6 +441,20 @@
           "minutes": 62,
           "points": 2,
           "counted_points": 0
+        },
+        {
+          "player": "Mykolenko",
+          "team": "EVE",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "LIV",
+          "home": true,
+          "kickoff_time": "2026-11-29T12:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         }
       ],
       "still_to_play": [
@@ -541,20 +555,6 @@
           "minutes": 0,
           "points": 0,
           "counted_points": 0
-        },
-        {
-          "player": "Mykolenko",
-          "team": "EVE",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "LIV",
-          "home": true,
-          "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
         }
       ],
       "captain": "N.Jackson",
@@ -610,6 +610,20 @@
           "counted_points": 2
         },
         {
+          "player": "Szoboszlai",
+          "team": "LIV",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "EVE",
+          "home": false,
+          "kickoff_time": "2026-11-29T12:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "N.Jackson",
           "team": "AVL",
           "bench": false,
@@ -622,6 +636,20 @@
           "minutes": 82,
           "points": 2,
           "counted_points": 2
+        },
+        {
+          "player": "Isak",
+          "team": "LIV",
+          "bench": false,
+          "captain": true,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "EVE",
+          "home": false,
+          "kickoff_time": "2026-11-29T12:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Diop",
@@ -696,20 +724,6 @@
           "counted_points": 0
         },
         {
-          "player": "Szoboszlai",
-          "team": "LIV",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "EVE",
-          "home": false,
-          "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Haaland",
           "team": "MCI",
           "bench": false,
@@ -719,20 +733,6 @@
           "opponent": "ARS",
           "home": false,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Isak",
-          "team": "LIV",
-          "bench": false,
-          "captain": true,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "EVE",
-          "home": false,
-          "kickoff_time": "2026-11-29T12:00:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -784,8 +784,8 @@
       "gameweek_points": 12,
       "bench_points": 1,
       "starters_played": 0,
-      "starters_playing_now": 4,
-      "starters_still_to_play": 7
+      "starters_playing_now": 6,
+      "starters_still_to_play": 5
     },
     "Dave": {
       "played": [],
@@ -803,6 +803,34 @@
           "minutes": 90,
           "points": 8,
           "counted_points": 8
+        },
+        {
+          "player": "Wirtz",
+          "team": "LIV",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "EVE",
+          "home": false,
+          "kickoff_time": "2026-11-29T12:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "Isak",
+          "team": "LIV",
+          "bench": false,
+          "captain": false,
+          "vice_captain": true,
+          "status": "playing",
+          "opponent": "EVE",
+          "home": false,
+          "kickoff_time": "2026-11-29T12:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "N.Jackson",
@@ -891,20 +919,6 @@
           "counted_points": 0
         },
         {
-          "player": "Wirtz",
-          "team": "LIV",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "EVE",
-          "home": false,
-          "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Tavernier",
           "team": "BOU",
           "bench": false,
@@ -928,20 +942,6 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Isak",
-          "team": "LIV",
-          "bench": false,
-          "captain": false,
-          "vice_captain": true,
-          "status": "to_play",
-          "opponent": "EVE",
-          "home": false,
-          "kickoff_time": "2026-11-29T12:00:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -1007,8 +1007,8 @@
       "gameweek_points": 12,
       "bench_points": 9,
       "starters_played": 0,
-      "starters_playing_now": 2,
-      "starters_still_to_play": 9
+      "starters_playing_now": 4,
+      "starters_still_to_play": 7
     },
     "Ben": {
       "played": [],
@@ -1042,6 +1042,20 @@
           "counted_points": 2
         },
         {
+          "player": "Wirtz",
+          "team": "LIV",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "EVE",
+          "home": false,
+          "kickoff_time": "2026-11-29T12:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "N.Jackson",
           "team": "AVL",
           "bench": false,
@@ -1054,6 +1068,34 @@
           "minutes": 82,
           "points": 2,
           "counted_points": 4
+        },
+        {
+          "player": "Isak",
+          "team": "LIV",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "EVE",
+          "home": false,
+          "kickoff_time": "2026-11-29T12:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "A.Becker",
+          "team": "LIV",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "EVE",
+          "home": false,
+          "kickoff_time": "2026-11-29T12:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Rodon",
@@ -1156,20 +1198,6 @@
           "counted_points": 0
         },
         {
-          "player": "Wirtz",
-          "team": "LIV",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "EVE",
-          "home": false,
-          "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Haaland",
           "team": "MCI",
           "bench": false,
@@ -1179,34 +1207,6 @@
           "opponent": "ARS",
           "home": false,
           "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Isak",
-          "team": "LIV",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "EVE",
-          "home": false,
-          "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "A.Becker",
-          "team": "LIV",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "EVE",
-          "home": false,
-          "kickoff_time": "2026-11-29T12:00:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -1230,8 +1230,8 @@
       "gameweek_points": 13,
       "bench_points": 1,
       "starters_played": 0,
-      "starters_playing_now": 3,
-      "starters_still_to_play": 8
+      "starters_playing_now": 5,
+      "starters_still_to_play": 6
     },
     "Curlo": {
       "played": [],
@@ -1263,6 +1263,20 @@
           "minutes": 90,
           "points": 2,
           "counted_points": 2
+        },
+        {
+          "player": "Barcola",
+          "team": "LIV",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "EVE",
+          "home": false,
+          "kickoff_time": "2026-11-29T12:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Calvert-Lewin",
@@ -1379,20 +1393,6 @@
           "counted_points": 0
         },
         {
-          "player": "Barcola",
-          "team": "LIV",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "EVE",
-          "home": false,
-          "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Evanilson",
           "team": "BOU",
           "bench": false,
@@ -1453,8 +1453,8 @@
       "gameweek_points": 24,
       "bench_points": 2,
       "starters_played": 0,
-      "starters_playing_now": 3,
-      "starters_still_to_play": 8
+      "starters_playing_now": 4,
+      "starters_still_to_play": 7
     }
   },
   "league_insights": {
@@ -2070,6 +2070,20 @@
             "minutes": 62,
             "points": 2,
             "counted_points": 0
+          },
+          {
+            "player": "Mykolenko",
+            "team": "EVE",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "LIV",
+            "home": true,
+            "kickoff_time": "2026-11-29T12:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           }
         ],
         "still_to_play": [
@@ -2167,20 +2181,6 @@
             "opponent": "ARS",
             "home": false,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Mykolenko",
-            "team": "EVE",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "LIV",
-            "home": true,
-            "kickoff_time": "2026-11-29T12:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -3394,6 +3394,20 @@
             "counted_points": 2
           },
           {
+            "player": "Szoboszlai",
+            "team": "LIV",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "EVE",
+            "home": false,
+            "kickoff_time": "2026-11-29T12:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "N.Jackson",
             "team": "AVL",
             "bench": false,
@@ -3406,6 +3420,20 @@
             "minutes": 82,
             "points": 2,
             "counted_points": 2
+          },
+          {
+            "player": "Isak",
+            "team": "LIV",
+            "bench": false,
+            "captain": true,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "EVE",
+            "home": false,
+            "kickoff_time": "2026-11-29T12:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Diop",
@@ -3480,20 +3508,6 @@
             "counted_points": 0
           },
           {
-            "player": "Szoboszlai",
-            "team": "LIV",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "EVE",
-            "home": false,
-            "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Haaland",
             "team": "MCI",
             "bench": false,
@@ -3503,20 +3517,6 @@
             "opponent": "ARS",
             "home": false,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Isak",
-            "team": "LIV",
-            "bench": false,
-            "captain": true,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "EVE",
-            "home": false,
-            "kickoff_time": "2026-11-29T12:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -3568,8 +3568,8 @@
         "gameweek_points": 12,
         "bench_points": 1,
         "starters_played": 0,
-        "starters_playing_now": 4,
-        "starters_still_to_play": 7
+        "starters_playing_now": 6,
+        "starters_still_to_play": 5
       },
       "transfers": [
         {
@@ -4557,6 +4557,34 @@
             "counted_points": 8
           },
           {
+            "player": "Wirtz",
+            "team": "LIV",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "EVE",
+            "home": false,
+            "kickoff_time": "2026-11-29T12:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "Isak",
+            "team": "LIV",
+            "bench": false,
+            "captain": false,
+            "vice_captain": true,
+            "status": "playing",
+            "opponent": "EVE",
+            "home": false,
+            "kickoff_time": "2026-11-29T12:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "N.Jackson",
             "team": "AVL",
             "bench": false,
@@ -4643,20 +4671,6 @@
             "counted_points": 0
           },
           {
-            "player": "Wirtz",
-            "team": "LIV",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "EVE",
-            "home": false,
-            "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Tavernier",
             "team": "BOU",
             "bench": false,
@@ -4680,20 +4694,6 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Isak",
-            "team": "LIV",
-            "bench": false,
-            "captain": false,
-            "vice_captain": true,
-            "status": "to_play",
-            "opponent": "EVE",
-            "home": false,
-            "kickoff_time": "2026-11-29T12:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -4759,8 +4759,8 @@
         "gameweek_points": 12,
         "bench_points": 9,
         "starters_played": 0,
-        "starters_playing_now": 2,
-        "starters_still_to_play": 9
+        "starters_playing_now": 4,
+        "starters_still_to_play": 7
       },
       "transfers": [
         {
@@ -5846,6 +5846,20 @@
             "counted_points": 2
           },
           {
+            "player": "Wirtz",
+            "team": "LIV",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "EVE",
+            "home": false,
+            "kickoff_time": "2026-11-29T12:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "N.Jackson",
             "team": "AVL",
             "bench": false,
@@ -5858,6 +5872,34 @@
             "minutes": 82,
             "points": 2,
             "counted_points": 4
+          },
+          {
+            "player": "Isak",
+            "team": "LIV",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "EVE",
+            "home": false,
+            "kickoff_time": "2026-11-29T12:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "A.Becker",
+            "team": "LIV",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "EVE",
+            "home": false,
+            "kickoff_time": "2026-11-29T12:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Rodon",
@@ -5960,20 +6002,6 @@
             "counted_points": 0
           },
           {
-            "player": "Wirtz",
-            "team": "LIV",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "EVE",
-            "home": false,
-            "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Haaland",
             "team": "MCI",
             "bench": false,
@@ -5983,34 +6011,6 @@
             "opponent": "ARS",
             "home": false,
             "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Isak",
-            "team": "LIV",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "EVE",
-            "home": false,
-            "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "A.Becker",
-            "team": "LIV",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "EVE",
-            "home": false,
-            "kickoff_time": "2026-11-29T12:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -6034,8 +6034,8 @@
         "gameweek_points": 13,
         "bench_points": 1,
         "starters_played": 0,
-        "starters_playing_now": 3,
-        "starters_still_to_play": 8
+        "starters_playing_now": 5,
+        "starters_still_to_play": 6
       },
       "transfers": [
         {
@@ -6842,7 +6842,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 583,
-      "overall_rank": 6104335,
+      "overall_rank": 6104334,
       "latest_gameweek": 12,
       "gameweek_points": 24,
       "transfer_cost": 0,
@@ -6890,6 +6890,20 @@
             "minutes": 90,
             "points": 2,
             "counted_points": 2
+          },
+          {
+            "player": "Barcola",
+            "team": "LIV",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "EVE",
+            "home": false,
+            "kickoff_time": "2026-11-29T12:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Calvert-Lewin",
@@ -7006,20 +7020,6 @@
             "counted_points": 0
           },
           {
-            "player": "Barcola",
-            "team": "LIV",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "EVE",
-            "home": false,
-            "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Evanilson",
             "team": "BOU",
             "bench": false,
@@ -7080,8 +7080,8 @@
         "gameweek_points": 24,
         "bench_points": 2,
         "starters_played": 0,
-        "starters_playing_now": 3,
-        "starters_still_to_play": 8
+        "starters_playing_now": 4,
+        "starters_still_to_play": 7
       },
       "transfers": [
         {
