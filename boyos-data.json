@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-11-29T16:25:25.774Z",
+  "generated_at": "2026-11-29T16:30:47.254Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 34,
       "total_points": 725,
-      "overall_rank": 917133,
+      "overall_rank": 917132,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 12,
       "total_points": 680,
-      "overall_rank": 2423551,
+      "overall_rank": 2423550,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 12,
       "total_points": 666,
-      "overall_rank": 3015872,
+      "overall_rank": 3015871,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 13,
       "total_points": 649,
-      "overall_rank": 3791683,
+      "overall_rank": 3791681,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 24,
       "total_points": 601,
-      "overall_rank": 6073536,
+      "overall_rank": 6073533,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -359,6 +359,20 @@
           "counted_points": 7
         },
         {
+          "player": "Calafiori",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MCI",
+          "home": true,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "De Cuyper",
           "team": "BHA",
           "bench": false,
@@ -371,6 +385,20 @@
           "minutes": 90,
           "points": 2,
           "counted_points": 2
+        },
+        {
+          "player": "Konsa",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MCI",
+          "home": true,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Gibbs-White",
@@ -415,6 +443,20 @@
           "counted_points": 2
         },
         {
+          "player": "Cherki",
+          "team": "MCI",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "ARS",
+          "home": false,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "N.Jackson",
           "team": "AVL",
           "bench": false,
@@ -441,6 +483,20 @@
           "minutes": 76,
           "points": 7,
           "counted_points": 7
+        },
+        {
+          "player": "Haaland",
+          "team": "MCI",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "ARS",
+          "home": false,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Verbruggen",
@@ -471,6 +527,20 @@
           "counted_points": 0
         },
         {
+          "player": "Gvardiol",
+          "team": "MCI",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "ARS",
+          "home": false,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Mykolenko",
           "team": "EVE",
           "bench": true,
@@ -485,84 +555,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Calafiori",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MCI",
-          "home": true,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Konsa",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MCI",
-          "home": true,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Cherki",
-          "team": "MCI",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "ARS",
-          "home": false,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Haaland",
-          "team": "MCI",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "ARS",
-          "home": false,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Gvardiol",
-          "team": "MCI",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "ARS",
-          "home": false,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "N.Jackson",
       "gameweek_points": 34,
       "bench_points": 2,
       "starters_played": 0,
-      "starters_playing_now": 7,
-      "starters_still_to_play": 4
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Dave": {
       "played": [],
@@ -624,6 +623,20 @@
           "counted_points": 8
         },
         {
+          "player": "Calafiori",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MCI",
+          "home": true,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Wirtz",
           "team": "LIV",
           "bench": false,
@@ -680,6 +693,20 @@
           "counted_points": 2
         },
         {
+          "player": "Haaland",
+          "team": "MCI",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "ARS",
+          "home": false,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "N.Jackson",
           "team": "AVL",
           "bench": false,
@@ -734,36 +761,6 @@
           "minutes": 90,
           "points": 9,
           "counted_points": 0
-        }
-      ],
-      "still_to_play": [
-        {
-          "player": "Calafiori",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MCI",
-          "home": true,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Haaland",
-          "team": "MCI",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "ARS",
-          "home": false,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
         },
         {
           "player": "Konsa",
@@ -771,7 +768,7 @@
           "bench": true,
           "captain": false,
           "vice_captain": false,
-          "status": "to_play",
+          "status": "playing",
           "opponent": "MCI",
           "home": true,
           "kickoff_time": "2026-11-29T16:30:00Z",
@@ -780,12 +777,13 @@
           "counted_points": 0
         }
       ],
+      "still_to_play": [],
       "captain": "N.Jackson",
       "gameweek_points": 12,
       "bench_points": 9,
       "starters_played": 0,
-      "starters_playing_now": 9,
-      "starters_still_to_play": 2
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Manny": {
       "played": [],
@@ -831,6 +829,20 @@
           "minutes": 90,
           "points": 6,
           "counted_points": 6
+        },
+        {
+          "player": "Calafiori",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MCI",
+          "home": true,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Palmer",
@@ -889,6 +901,20 @@
           "counted_points": 10
         },
         {
+          "player": "Haaland",
+          "team": "MCI",
+          "bench": false,
+          "captain": false,
+          "vice_captain": true,
+          "status": "playing",
+          "opponent": "ARS",
+          "home": false,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "N.Jackson",
           "team": "AVL",
           "bench": false,
@@ -931,6 +957,20 @@
           "counted_points": 0
         },
         {
+          "player": "Konsa",
+          "team": "ARS",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MCI",
+          "home": true,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Diop",
           "team": "IPS",
           "bench": true,
@@ -959,56 +999,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Calafiori",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MCI",
-          "home": true,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Haaland",
-          "team": "MCI",
-          "bench": false,
-          "captain": false,
-          "vice_captain": true,
-          "status": "to_play",
-          "opponent": "ARS",
-          "home": false,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Konsa",
-          "team": "ARS",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MCI",
-          "home": true,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Isak",
       "gameweek_points": 12,
       "bench_points": 1,
       "starters_played": 0,
-      "starters_playing_now": 9,
-      "starters_still_to_play": 2
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Ben": {
       "played": [],
@@ -1056,6 +1053,20 @@
           "counted_points": 4
         },
         {
+          "player": "Konsa",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MCI",
+          "home": true,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Rogers",
           "team": "CHE",
           "bench": false,
@@ -1068,6 +1079,20 @@
           "minutes": 90,
           "points": 2,
           "counted_points": 2
+        },
+        {
+          "player": "Ødegaard",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MCI",
+          "home": true,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Groß",
@@ -1096,6 +1121,20 @@
           "minutes": 88,
           "points": 7,
           "counted_points": 7
+        },
+        {
+          "player": "Haaland",
+          "team": "MCI",
+          "bench": false,
+          "captain": false,
+          "vice_captain": true,
+          "status": "playing",
+          "opponent": "ARS",
+          "home": false,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "N.Jackson",
@@ -1182,56 +1221,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Konsa",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MCI",
-          "home": true,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Ødegaard",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MCI",
-          "home": true,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Haaland",
-          "team": "MCI",
-          "bench": false,
-          "captain": false,
-          "vice_captain": true,
-          "status": "to_play",
-          "opponent": "ARS",
-          "home": false,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "N.Jackson",
       "gameweek_points": 13,
       "bench_points": 1,
       "starters_played": 0,
-      "starters_playing_now": 8,
-      "starters_still_to_play": 3
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Curlo": {
       "played": [],
@@ -1249,6 +1245,20 @@
           "minutes": 90,
           "points": 6,
           "counted_points": 6
+        },
+        {
+          "player": "Calafiori",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MCI",
+          "home": true,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Muharemović",
@@ -1293,6 +1303,20 @@
           "counted_points": 2
         },
         {
+          "player": "Ødegaard",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MCI",
+          "home": true,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Rogers",
           "team": "CHE",
           "bench": false,
@@ -1335,6 +1359,20 @@
           "counted_points": 7
         },
         {
+          "player": "Haaland",
+          "team": "MCI",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "ARS",
+          "home": false,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Calvert-Lewin",
           "team": "LEE",
           "bench": false,
@@ -1360,6 +1398,20 @@
           "kickoff_time": "2026-11-29T14:05:00Z",
           "minutes": 90,
           "points": 11,
+          "counted_points": 0
+        },
+        {
+          "player": "Konsa",
+          "team": "ARS",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MCI",
+          "home": true,
+          "kickoff_time": "2026-11-29T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
           "counted_points": 0
         },
         {
@@ -1391,70 +1443,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Calafiori",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MCI",
-          "home": true,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Ødegaard",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MCI",
-          "home": true,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Haaland",
-          "team": "MCI",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "ARS",
-          "home": false,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Konsa",
-          "team": "ARS",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MCI",
-          "home": true,
-          "kickoff_time": "2026-11-29T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Calvert-Lewin",
       "gameweek_points": 24,
       "bench_points": 2,
       "starters_played": 0,
-      "starters_playing_now": 8,
-      "starters_still_to_play": 3
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     }
   },
   "league_insights": {
@@ -1952,7 +1947,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 725,
-      "overall_rank": 917133,
+      "overall_rank": 917132,
       "latest_gameweek": 12,
       "gameweek_points": 34,
       "transfer_cost": 0,
@@ -1988,6 +1983,20 @@
             "counted_points": 7
           },
           {
+            "player": "Calafiori",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MCI",
+            "home": true,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "De Cuyper",
             "team": "BHA",
             "bench": false,
@@ -2000,6 +2009,20 @@
             "minutes": 90,
             "points": 2,
             "counted_points": 2
+          },
+          {
+            "player": "Konsa",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MCI",
+            "home": true,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Gibbs-White",
@@ -2044,6 +2067,20 @@
             "counted_points": 2
           },
           {
+            "player": "Cherki",
+            "team": "MCI",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "ARS",
+            "home": false,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "N.Jackson",
             "team": "AVL",
             "bench": false,
@@ -2070,6 +2107,20 @@
             "minutes": 76,
             "points": 7,
             "counted_points": 7
+          },
+          {
+            "player": "Haaland",
+            "team": "MCI",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "ARS",
+            "home": false,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Verbruggen",
@@ -2100,6 +2151,20 @@
             "counted_points": 0
           },
           {
+            "player": "Gvardiol",
+            "team": "MCI",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "ARS",
+            "home": false,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Mykolenko",
             "team": "EVE",
             "bench": true,
@@ -2114,84 +2179,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Calafiori",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MCI",
-            "home": true,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Konsa",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MCI",
-            "home": true,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Cherki",
-            "team": "MCI",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "ARS",
-            "home": false,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Haaland",
-            "team": "MCI",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "ARS",
-            "home": false,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Gvardiol",
-            "team": "MCI",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "ARS",
-            "home": false,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "N.Jackson",
         "gameweek_points": 34,
         "bench_points": 2,
         "starters_played": 0,
-        "starters_playing_now": 7,
-        "starters_still_to_play": 4
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
@@ -3330,7 +3324,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 680,
-      "overall_rank": 2423551,
+      "overall_rank": 2423550,
       "latest_gameweek": 12,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -3408,6 +3402,20 @@
             "counted_points": 8
           },
           {
+            "player": "Calafiori",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MCI",
+            "home": true,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Wirtz",
             "team": "LIV",
             "bench": false,
@@ -3464,6 +3472,20 @@
             "counted_points": 2
           },
           {
+            "player": "Haaland",
+            "team": "MCI",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "ARS",
+            "home": false,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "N.Jackson",
             "team": "AVL",
             "bench": false,
@@ -3518,36 +3540,6 @@
             "minutes": 90,
             "points": 9,
             "counted_points": 0
-          }
-        ],
-        "still_to_play": [
-          {
-            "player": "Calafiori",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MCI",
-            "home": true,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Haaland",
-            "team": "MCI",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "ARS",
-            "home": false,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
           },
           {
             "player": "Konsa",
@@ -3555,7 +3547,7 @@
             "bench": true,
             "captain": false,
             "vice_captain": false,
-            "status": "to_play",
+            "status": "playing",
             "opponent": "MCI",
             "home": true,
             "kickoff_time": "2026-11-29T16:30:00Z",
@@ -3564,12 +3556,13 @@
             "counted_points": 0
           }
         ],
+        "still_to_play": [],
         "captain": "N.Jackson",
         "gameweek_points": 12,
         "bench_points": 9,
         "starters_played": 0,
-        "starters_playing_now": 9,
-        "starters_still_to_play": 2
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
@@ -4605,7 +4598,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 666,
-      "overall_rank": 3015872,
+      "overall_rank": 3015871,
       "latest_gameweek": 12,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -4669,6 +4662,20 @@
             "counted_points": 6
           },
           {
+            "player": "Calafiori",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MCI",
+            "home": true,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Palmer",
             "team": "CHE",
             "bench": false,
@@ -4725,6 +4732,20 @@
             "counted_points": 10
           },
           {
+            "player": "Haaland",
+            "team": "MCI",
+            "bench": false,
+            "captain": false,
+            "vice_captain": true,
+            "status": "playing",
+            "opponent": "ARS",
+            "home": false,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "N.Jackson",
             "team": "AVL",
             "bench": false,
@@ -4767,6 +4788,20 @@
             "counted_points": 0
           },
           {
+            "player": "Konsa",
+            "team": "ARS",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MCI",
+            "home": true,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Diop",
             "team": "IPS",
             "bench": true,
@@ -4795,56 +4830,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Calafiori",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MCI",
-            "home": true,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Haaland",
-            "team": "MCI",
-            "bench": false,
-            "captain": false,
-            "vice_captain": true,
-            "status": "to_play",
-            "opponent": "ARS",
-            "home": false,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Konsa",
-            "team": "ARS",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MCI",
-            "home": true,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Isak",
         "gameweek_points": 12,
         "bench_points": 1,
         "starters_played": 0,
-        "starters_playing_now": 9,
-        "starters_still_to_play": 2
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
@@ -5796,7 +5788,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 649,
-      "overall_rank": 3791683,
+      "overall_rank": 3791681,
       "latest_gameweek": 12,
       "gameweek_points": 13,
       "transfer_cost": 0,
@@ -5860,6 +5852,20 @@
             "counted_points": 4
           },
           {
+            "player": "Konsa",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MCI",
+            "home": true,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Rogers",
             "team": "CHE",
             "bench": false,
@@ -5872,6 +5878,20 @@
             "minutes": 90,
             "points": 2,
             "counted_points": 2
+          },
+          {
+            "player": "Ødegaard",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MCI",
+            "home": true,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Groß",
@@ -5900,6 +5920,20 @@
             "minutes": 88,
             "points": 7,
             "counted_points": 7
+          },
+          {
+            "player": "Haaland",
+            "team": "MCI",
+            "bench": false,
+            "captain": false,
+            "vice_captain": true,
+            "status": "playing",
+            "opponent": "ARS",
+            "home": false,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "N.Jackson",
@@ -5986,56 +6020,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Konsa",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MCI",
-            "home": true,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Ødegaard",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MCI",
-            "home": true,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Haaland",
-            "team": "MCI",
-            "bench": false,
-            "captain": false,
-            "vice_captain": true,
-            "status": "to_play",
-            "opponent": "ARS",
-            "home": false,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "N.Jackson",
         "gameweek_points": 13,
         "bench_points": 1,
         "starters_played": 0,
-        "starters_playing_now": 8,
-        "starters_still_to_play": 3
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
@@ -6842,7 +6833,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 601,
-      "overall_rank": 6073536,
+      "overall_rank": 6073533,
       "latest_gameweek": 12,
       "gameweek_points": 24,
       "transfer_cost": 0,
@@ -6876,6 +6867,20 @@
             "minutes": 90,
             "points": 6,
             "counted_points": 6
+          },
+          {
+            "player": "Calafiori",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MCI",
+            "home": true,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Muharemović",
@@ -6920,6 +6925,20 @@
             "counted_points": 2
           },
           {
+            "player": "Ødegaard",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MCI",
+            "home": true,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Rogers",
             "team": "CHE",
             "bench": false,
@@ -6962,6 +6981,20 @@
             "counted_points": 7
           },
           {
+            "player": "Haaland",
+            "team": "MCI",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "ARS",
+            "home": false,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Calvert-Lewin",
             "team": "LEE",
             "bench": false,
@@ -6987,6 +7020,20 @@
             "kickoff_time": "2026-11-29T14:05:00Z",
             "minutes": 90,
             "points": 11,
+            "counted_points": 0
+          },
+          {
+            "player": "Konsa",
+            "team": "ARS",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MCI",
+            "home": true,
+            "kickoff_time": "2026-11-29T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
             "counted_points": 0
           },
           {
@@ -7018,70 +7065,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Calafiori",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MCI",
-            "home": true,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Ødegaard",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MCI",
-            "home": true,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Haaland",
-            "team": "MCI",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "ARS",
-            "home": false,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Konsa",
-            "team": "ARS",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MCI",
-            "home": true,
-            "kickoff_time": "2026-11-29T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Calvert-Lewin",
         "gameweek_points": 24,
         "bench_points": 2,
         "starters_played": 0,
-        "starters_playing_now": 8,
-        "starters_still_to_play": 3
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
