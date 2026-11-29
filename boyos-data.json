@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-11-29T12:00:52.455Z",
+  "generated_at": "2026-11-29T12:05:21.049Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 34,
       "total_points": 723,
-      "overall_rank": 435627,
+      "overall_rank": 452928,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 12,
       "transfer_cost": 0,
       "net_gameweek_points": 12,
-      "total_points": 644,
-      "overall_rank": 3018611,
+      "total_points": 647,
+      "overall_rank": 2931695,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 12,
       "transfer_cost": 0,
       "net_gameweek_points": 12,
-      "total_points": 644,
-      "overall_rank": 3024745,
+      "total_points": 646,
+      "overall_rank": 2985297,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -321,8 +321,8 @@
       "gameweek_points": 13,
       "transfer_cost": 0,
       "net_gameweek_points": 13,
-      "total_points": 632,
-      "overall_rank": 3601542,
+      "total_points": 634,
+      "overall_rank": 3560751,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -334,8 +334,8 @@
       "gameweek_points": 24,
       "transfer_cost": 0,
       "net_gameweek_points": 24,
-      "total_points": 583,
-      "overall_rank": 6104334,
+      "total_points": 584,
+      "overall_rank": 6116930,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -452,8 +452,8 @@
           "opponent": "LIV",
           "home": true,
           "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
+          "minutes": 2,
+          "points": 1,
           "counted_points": 0
         }
       ],
@@ -619,9 +619,9 @@
           "opponent": "EVE",
           "home": false,
           "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "N.Jackson",
@@ -647,9 +647,9 @@
           "opponent": "EVE",
           "home": false,
           "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 2
         },
         {
           "player": "Diop",
@@ -814,9 +814,9 @@
           "opponent": "EVE",
           "home": false,
           "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Isak",
@@ -828,9 +828,9 @@
           "opponent": "EVE",
           "home": false,
           "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "N.Jackson",
@@ -1051,9 +1051,9 @@
           "opponent": "EVE",
           "home": false,
           "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "N.Jackson",
@@ -1079,9 +1079,9 @@
           "opponent": "EVE",
           "home": false,
           "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "A.Becker",
@@ -1093,8 +1093,8 @@
           "opponent": "EVE",
           "home": false,
           "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
+          "minutes": 2,
+          "points": 1,
           "counted_points": 0
         },
         {
@@ -1274,9 +1274,9 @@
           "opponent": "EVE",
           "home": false,
           "kickoff_time": "2026-11-29T12:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Calvert-Lewin",
@@ -1509,15 +1509,15 @@
       },
       {
         "name": "Dave",
-        "value": 25
+        "value": 27
       },
       {
         "name": "Joe",
-        "value": 24
+        "value": 23
       },
       {
         "name": "Manny",
-        "value": 18
+        "value": 19
       },
       {
         "name": "Curlo",
@@ -1579,7 +1579,7 @@
       },
       {
         "name": "Manny",
-        "value": 47.9
+        "value": 48.6
       },
       {
         "name": "Curlo",
@@ -1597,7 +1597,7 @@
       },
       {
         "name": "Manny",
-        "value": 74
+        "value": 73
       },
       {
         "name": "Curlo",
@@ -1952,7 +1952,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 723,
-      "overall_rank": 435627,
+      "overall_rank": 452928,
       "latest_gameweek": 12,
       "gameweek_points": 34,
       "transfer_cost": 0,
@@ -2081,8 +2081,8 @@
             "opponent": "LIV",
             "home": true,
             "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
+            "minutes": 2,
+            "points": 1,
             "counted_points": 0
           }
         ],
@@ -2203,9 +2203,9 @@
           "in_minutes": 76,
           "out": "Barry",
           "out_id": 249,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 7,
+          "out_points": 1,
+          "out_minutes": 2,
+          "gross_pl": 6,
           "time": "2026-11-26T23:47:25.497883Z"
         }
       ],
@@ -2667,9 +2667,9 @@
           "in_minutes": 76,
           "out": "Barry",
           "out_id": 249,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 7,
+          "out_points": 1,
+          "out_minutes": 2,
+          "gross_pl": 6,
           "time": "2026-11-26T23:47:25.497883Z"
         }
       ],
@@ -2677,10 +2677,10 @@
         "total_transfers": 33,
         "normal_transfers": 9,
         "hit_cost": 0,
-        "gross_player_points_all": 51,
-        "gross_player_points_normal": 24,
-        "net_pl_all": 51,
-        "net_pl_normal": 24
+        "gross_player_points_all": 50,
+        "gross_player_points_normal": 23,
+        "net_pl_all": 50,
+        "net_pl_normal": 23
       },
       "captain_history": [
         {
@@ -2923,13 +2923,13 @@
           "player_id": 233,
           "team": "EVE",
           "position": 15,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3180,13 +3180,13 @@
           "player_id": 233,
           "team": "EVE",
           "position": 15,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3329,8 +3329,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 644,
-      "overall_rank": 3018611,
+      "total_points": 647,
+      "overall_rank": 2931695,
       "latest_gameweek": 12,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -3338,9 +3338,9 @@
       "points_on_bench": 1,
       "captain": {
         "player": "Isak",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 2
       },
       "vice_captain": {
         "player": "Haaland",
@@ -3403,9 +3403,9 @@
             "opponent": "EVE",
             "home": false,
             "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "N.Jackson",
@@ -3431,9 +3431,9 @@
             "opponent": "EVE",
             "home": false,
             "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 2
           },
           {
             "player": "Diop",
@@ -3577,13 +3577,13 @@
           "chip": null,
           "in": "Szoboszlai",
           "in_id": 368,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 2,
           "out": "M.Sangaré",
           "out_id": 565,
           "out_points": 3,
           "out_minutes": 90,
-          "gross_pl": -3,
+          "gross_pl": -2,
           "time": "2026-11-27T17:29:34.193041Z"
         },
         {
@@ -3845,13 +3845,13 @@
           "chip": null,
           "in": "Szoboszlai",
           "in_id": 368,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 2,
           "out": "M.Sangaré",
           "out_id": 565,
           "out_points": 3,
           "out_minutes": 90,
-          "gross_pl": -3,
+          "gross_pl": -2,
           "time": "2026-11-27T17:29:34.193041Z"
         },
         {
@@ -3873,10 +3873,10 @@
         "total_transfers": 19,
         "normal_transfers": 11,
         "hit_cost": 4,
-        "gross_player_points_all": 21,
-        "gross_player_points_normal": 22,
-        "net_pl_all": 17,
-        "net_pl_normal": 18
+        "gross_player_points_all": 22,
+        "gross_player_points_normal": 23,
+        "net_pl_all": 18,
+        "net_pl_normal": 19
       },
       "captain_history": [
         {
@@ -4014,13 +4014,13 @@
         {
           "gameweek": 12,
           "captain": "Isak",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 2,
           "vice_captain": "Haaland",
           "vice_points": 0,
           "best_starting_player": "Justin",
           "best_starting_points": 6,
-          "captain_points_missed_vs_best_starter": 6,
+          "captain_points_missed_vs_best_starter": 5,
           "chip": null
         }
       ],
@@ -4041,9 +4041,9 @@
         },
         "total_bench_points": 66,
         "average_bench_points": 5.5,
-        "captain_raw_points": 68,
-        "captain_efficiency_pct_vs_best_starter": 47.9,
-        "captain_points_missed_vs_best_starter": 74,
+        "captain_raw_points": 69,
+        "captain_efficiency_pct_vs_best_starter": 48.6,
+        "captain_points_missed_vs_best_starter": 73,
         "chips_used": [
           {
             "name": "3xc",
@@ -4252,13 +4252,13 @@
           "player_id": 368,
           "team": "LIV",
           "position": 8,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4303,13 +4303,13 @@
           "player_id": 379,
           "team": "LIV",
           "position": 11,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4520,8 +4520,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 644,
-      "overall_rank": 3024745,
+      "total_points": 646,
+      "overall_rank": 2985297,
       "latest_gameweek": 12,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -4535,8 +4535,8 @@
       },
       "vice_captain": {
         "player": "Isak",
-        "raw_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "minutes": 2
       },
       "active_chip": null,
       "live_summary": {
@@ -4566,9 +4566,9 @@
             "opponent": "EVE",
             "home": false,
             "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Isak",
@@ -4580,9 +4580,9 @@
             "opponent": "EVE",
             "home": false,
             "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "N.Jackson",
@@ -4782,13 +4782,13 @@
           "chip": null,
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 2,
           "out": "Cherki",
           "out_id": 399,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-11-27T17:40:16.527682Z"
         },
         {
@@ -4796,13 +4796,13 @@
           "chip": null,
           "in": "Isak",
           "in_id": 379,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 2,
           "out": "Gonzalo",
           "out_id": 569,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-11-27T17:40:16.527896Z"
         },
         {
@@ -5106,13 +5106,13 @@
           "chip": null,
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 2,
           "out": "Cherki",
           "out_id": 399,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-11-27T17:40:16.527682Z"
         },
         {
@@ -5120,13 +5120,13 @@
           "chip": null,
           "in": "Isak",
           "in_id": 379,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 2,
           "out": "Gonzalo",
           "out_id": 569,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-11-27T17:40:16.527896Z"
         },
         {
@@ -5148,10 +5148,10 @@
         "total_transfers": 23,
         "normal_transfers": 12,
         "hit_cost": 8,
-        "gross_player_points_all": 45,
-        "gross_player_points_normal": 33,
-        "net_pl_all": 37,
-        "net_pl_normal": 25
+        "gross_player_points_all": 47,
+        "gross_player_points_normal": 35,
+        "net_pl_all": 39,
+        "net_pl_normal": 27
       },
       "captain_history": [
         {
@@ -5292,7 +5292,7 @@
           "captain_points": 2,
           "captain_minutes": 82,
           "vice_captain": "Isak",
-          "vice_points": 0,
+          "vice_points": 1,
           "best_starting_player": "Muharemović",
           "best_starting_points": 8,
           "captain_points_missed_vs_best_starter": 6,
@@ -5493,13 +5493,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 6,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5544,13 +5544,13 @@
           "player_id": 379,
           "team": "LIV",
           "position": 9,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5795,8 +5795,8 @@
       "manager": "Ben Burt",
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
-      "total_points": 632,
-      "overall_rank": 3601542,
+      "total_points": 634,
+      "overall_rank": 3560751,
       "latest_gameweek": 12,
       "gameweek_points": 13,
       "transfer_cost": 0,
@@ -5855,9 +5855,9 @@
             "opponent": "EVE",
             "home": false,
             "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "N.Jackson",
@@ -5883,9 +5883,9 @@
             "opponent": "EVE",
             "home": false,
             "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "A.Becker",
@@ -5897,8 +5897,8 @@
             "opponent": "EVE",
             "home": false,
             "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
+            "minutes": 2,
+            "points": 1,
             "counted_points": 0
           },
           {
@@ -6043,12 +6043,12 @@
           "chip": null,
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 2,
           "out": "Dewsbury-Hall",
           "out_id": 236,
-          "out_points": 0,
-          "out_minutes": 0,
+          "out_points": 1,
+          "out_minutes": 2,
           "gross_pl": 0,
           "time": "2026-11-27T15:29:30.213107Z"
         },
@@ -6057,12 +6057,12 @@
           "chip": null,
           "in": "Isak",
           "in_id": 379,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 2,
           "out": "Barry",
           "out_id": 249,
-          "out_points": 0,
-          "out_minutes": 0,
+          "out_points": 1,
+          "out_minutes": 2,
           "gross_pl": 0,
           "time": "2026-11-27T15:29:30.215149Z"
         },
@@ -6185,12 +6185,12 @@
           "chip": null,
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 2,
           "out": "Dewsbury-Hall",
           "out_id": 236,
-          "out_points": 0,
-          "out_minutes": 0,
+          "out_points": 1,
+          "out_minutes": 2,
           "gross_pl": 0,
           "time": "2026-11-27T15:29:30.213107Z"
         },
@@ -6199,12 +6199,12 @@
           "chip": null,
           "in": "Isak",
           "in_id": 379,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 2,
           "out": "Barry",
           "out_id": 249,
-          "out_points": 0,
-          "out_minutes": 0,
+          "out_points": 1,
+          "out_minutes": 2,
           "gross_pl": 0,
           "time": "2026-11-27T15:29:30.215149Z"
         },
@@ -6394,13 +6394,13 @@
           "player_id": 350,
           "team": "LIV",
           "position": 12,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6583,13 +6583,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 8,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6634,13 +6634,13 @@
           "player_id": 379,
           "team": "LIV",
           "position": 11,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6651,13 +6651,13 @@
           "player_id": 350,
           "team": "LIV",
           "position": 12,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6841,8 +6841,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 583,
-      "overall_rank": 6104334,
+      "total_points": 584,
+      "overall_rank": 6116930,
       "latest_gameweek": 12,
       "gameweek_points": 24,
       "transfer_cost": 0,
@@ -6901,9 +6901,9 @@
             "opponent": "EVE",
             "home": false,
             "kickoff_time": "2026-11-29T12:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Calvert-Lewin",
@@ -7801,13 +7801,13 @@
           "player_id": 627,
           "team": "LIV",
           "position": 8,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
