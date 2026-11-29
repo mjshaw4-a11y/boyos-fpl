@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-11-29T15:25:20.339Z",
+  "generated_at": "2026-11-29T15:30:44.614Z",
   "latest_gameweek": 12,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 34,
       "transfer_cost": 0,
       "net_gameweek_points": 34,
-      "total_points": 724,
-      "overall_rank": 755061,
+      "total_points": 725,
+      "overall_rank": 924650,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 12,
       "transfer_cost": 0,
       "net_gameweek_points": 12,
-      "total_points": 667,
-      "overall_rank": 2694183,
+      "total_points": 680,
+      "overall_rank": 2450587,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 12,
       "transfer_cost": 0,
       "net_gameweek_points": 12,
-      "total_points": 661,
-      "overall_rank": 2955175,
+      "total_points": 664,
+      "overall_rank": 3137060,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -321,8 +321,8 @@
       "gameweek_points": 13,
       "transfer_cost": 0,
       "net_gameweek_points": 13,
-      "total_points": 644,
-      "overall_rank": 3747186,
+      "total_points": 647,
+      "overall_rank": 3921005,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -334,8 +334,8 @@
       "gameweek_points": 24,
       "transfer_cost": 0,
       "net_gameweek_points": 24,
-      "total_points": 593,
-      "overall_rank": 6218841,
+      "total_points": 601,
+      "overall_rank": 6103875,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -368,9 +368,9 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 59,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 64,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Gibbs-White",
@@ -452,8 +452,8 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 59,
-          "points": 1,
+          "minutes": 64,
+          "points": 2,
           "counted_points": 0
         },
         {
@@ -577,9 +577,9 @@
           "opponent": "SUN",
           "home": false,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 57,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 64,
+          "points": 6,
+          "counted_points": 6
         },
         {
           "player": "De Cuyper",
@@ -591,9 +591,9 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 59,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 64,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Van Hecke",
@@ -605,9 +605,9 @@
           "opponent": "SUN",
           "home": false,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 57,
-          "points": 2,
-          "counted_points": 2
+          "minutes": 64,
+          "points": 7,
+          "counted_points": 7
         },
         {
           "player": "Muharemović",
@@ -647,9 +647,9 @@
           "opponent": "FUL",
           "home": false,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 57,
-          "points": 9,
-          "counted_points": 9
+          "minutes": 62,
+          "points": 10,
+          "counted_points": 10
         },
         {
           "player": "Groß",
@@ -661,9 +661,9 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 59,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 64,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Isak",
@@ -703,8 +703,8 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 59,
-          "points": 1,
+          "minutes": 64,
+          "points": 2,
           "counted_points": 0
         },
         {
@@ -731,7 +731,7 @@
           "opponent": "BHA",
           "home": false,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 59,
+          "minutes": 64,
           "points": 9,
           "counted_points": 0
         }
@@ -800,9 +800,9 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 59,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 64,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Silva",
@@ -814,9 +814,9 @@
           "opponent": "FUL",
           "home": false,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 57,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 62,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Justin",
@@ -856,9 +856,9 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 59,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 64,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Rogers",
@@ -926,8 +926,8 @@
           "opponent": "SUN",
           "home": false,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 57,
-          "points": 1,
+          "minutes": 64,
+          "points": 6,
           "counted_points": 0
         },
         {
@@ -1037,9 +1037,9 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 59,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 64,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Hill",
@@ -1051,9 +1051,9 @@
           "opponent": "FUL",
           "home": false,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 57,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 62,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Rogers",
@@ -1079,9 +1079,9 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 59,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 64,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Wirtz",
@@ -1149,8 +1149,8 @@
           "opponent": "TOT",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 57,
-          "points": 1,
+          "minutes": 64,
+          "points": 2,
           "counted_points": 0
         },
         {
@@ -1246,9 +1246,9 @@
           "opponent": "SUN",
           "home": false,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 57,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 64,
+          "points": 6,
+          "counted_points": 6
         },
         {
           "player": "Muharemović",
@@ -1274,9 +1274,9 @@
           "opponent": "BOU",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Groß",
@@ -1288,9 +1288,9 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 59,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 64,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Rogers",
@@ -1330,9 +1330,9 @@
           "opponent": "FUL",
           "home": false,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 57,
-          "points": 6,
-          "counted_points": 6
+          "minutes": 62,
+          "points": 7,
+          "counted_points": 7
         },
         {
           "player": "Calvert-Lewin",
@@ -1358,8 +1358,8 @@
           "opponent": "BHA",
           "home": false,
           "kickoff_time": "2026-11-29T14:05:00Z",
-          "minutes": 59,
-          "points": 3,
+          "minutes": 64,
+          "points": 10,
           "counted_points": 0
         },
         {
@@ -1505,11 +1505,11 @@
     "transfer_pnl_normal": [
       {
         "name": "Ben",
-        "value": 55
+        "value": 56
       },
       {
         "name": "Dave",
-        "value": 44
+        "value": 50
       },
       {
         "name": "Manny",
@@ -1575,7 +1575,7 @@
       },
       {
         "name": "Dave",
-        "value": 50.8
+        "value": 50.4
       },
       {
         "name": "Manny",
@@ -1605,7 +1605,7 @@
       },
       {
         "name": "Dave",
-        "value": 64
+        "value": 65
       },
       {
         "name": "Ben",
@@ -1951,8 +1951,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 724,
-      "overall_rank": 755061,
+      "total_points": 725,
+      "overall_rank": 924650,
       "latest_gameweek": 12,
       "gameweek_points": 34,
       "transfer_cost": 0,
@@ -1997,9 +1997,9 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 59,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 64,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Gibbs-White",
@@ -2081,8 +2081,8 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 59,
-            "points": 1,
+            "minutes": 64,
+            "points": 2,
             "counted_points": 0
           },
           {
@@ -2872,13 +2872,13 @@
           "player_id": 109,
           "team": "BHA",
           "position": 12,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2976,13 +2976,13 @@
           "player_id": 115,
           "team": "BHA",
           "position": 3,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3129,13 +3129,13 @@
           "player_id": 109,
           "team": "BHA",
           "position": 12,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3329,8 +3329,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 667,
-      "overall_rank": 2694183,
+      "total_points": 680,
+      "overall_rank": 2450587,
       "latest_gameweek": 12,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -3361,9 +3361,9 @@
             "opponent": "SUN",
             "home": false,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 57,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 64,
+            "points": 6,
+            "counted_points": 6
           },
           {
             "player": "De Cuyper",
@@ -3375,9 +3375,9 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 59,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 64,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Van Hecke",
@@ -3389,9 +3389,9 @@
             "opponent": "SUN",
             "home": false,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 57,
-            "points": 2,
-            "counted_points": 2
+            "minutes": 64,
+            "points": 7,
+            "counted_points": 7
           },
           {
             "player": "Muharemović",
@@ -3431,9 +3431,9 @@
             "opponent": "FUL",
             "home": false,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 57,
-            "points": 9,
-            "counted_points": 9
+            "minutes": 62,
+            "points": 10,
+            "counted_points": 10
           },
           {
             "player": "Groß",
@@ -3445,9 +3445,9 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 59,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 64,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Isak",
@@ -3487,8 +3487,8 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 59,
-            "points": 1,
+            "minutes": 64,
+            "points": 2,
             "counted_points": 0
           },
           {
@@ -3515,7 +3515,7 @@
             "opponent": "BHA",
             "home": false,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 59,
+            "minutes": 64,
             "points": 9,
             "counted_points": 0
           }
@@ -3577,13 +3577,13 @@
           "chip": null,
           "in": "Tavernier",
           "in_id": 68,
-          "in_points": 9,
-          "in_minutes": 57,
+          "in_points": 10,
+          "in_minutes": 62,
           "out": "Palmer",
           "out_id": 154,
           "out_points": 2,
           "out_minutes": 90,
-          "gross_pl": 7,
+          "gross_pl": 8,
           "time": "2026-11-27T17:40:16.521806Z"
         },
         {
@@ -3610,7 +3610,7 @@
           "out": "Gonzalo",
           "out_id": 569,
           "out_points": 1,
-          "out_minutes": 57,
+          "out_minutes": 59,
           "gross_pl": 1,
           "time": "2026-11-27T17:40:16.527896Z"
         },
@@ -3619,13 +3619,13 @@
           "chip": null,
           "in": "Van Hecke",
           "in_id": 112,
-          "in_points": 2,
-          "in_minutes": 57,
+          "in_points": 7,
+          "in_minutes": 64,
           "out": "Gvardiol",
           "out_id": 391,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 2,
+          "gross_pl": 7,
           "time": "2026-11-27T17:42:18.488868Z"
         }
       ],
@@ -3901,13 +3901,13 @@
           "chip": null,
           "in": "Tavernier",
           "in_id": 68,
-          "in_points": 9,
-          "in_minutes": 57,
+          "in_points": 10,
+          "in_minutes": 62,
           "out": "Palmer",
           "out_id": 154,
           "out_points": 2,
           "out_minutes": 90,
-          "gross_pl": 7,
+          "gross_pl": 8,
           "time": "2026-11-27T17:40:16.521806Z"
         },
         {
@@ -3934,7 +3934,7 @@
           "out": "Gonzalo",
           "out_id": 569,
           "out_points": 1,
-          "out_minutes": 57,
+          "out_minutes": 59,
           "gross_pl": 1,
           "time": "2026-11-27T17:40:16.527896Z"
         },
@@ -3943,13 +3943,13 @@
           "chip": null,
           "in": "Van Hecke",
           "in_id": 112,
-          "in_points": 2,
-          "in_minutes": 57,
+          "in_points": 7,
+          "in_minutes": 64,
           "out": "Gvardiol",
           "out_id": 391,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 2,
+          "gross_pl": 7,
           "time": "2026-11-27T17:42:18.488868Z"
         }
       ],
@@ -3957,10 +3957,10 @@
         "total_transfers": 23,
         "normal_transfers": 12,
         "hit_cost": 8,
-        "gross_player_points_all": 64,
-        "gross_player_points_normal": 52,
-        "net_pl_all": 56,
-        "net_pl_normal": 44
+        "gross_player_points_all": 70,
+        "gross_player_points_normal": 58,
+        "net_pl_all": 62,
+        "net_pl_normal": 50
       },
       "captain_history": [
         {
@@ -4103,8 +4103,8 @@
           "vice_captain": "Isak",
           "vice_points": 2,
           "best_starting_player": "Tavernier",
-          "best_starting_points": 9,
-          "captain_points_missed_vs_best_starter": 7,
+          "best_starting_points": 10,
+          "captain_points_missed_vs_best_starter": 8,
           "chip": null
         }
       ],
@@ -4126,8 +4126,8 @@
         "total_bench_points": 159,
         "average_bench_points": 13.3,
         "captain_raw_points": 66,
-        "captain_efficiency_pct_vs_best_starter": 50.8,
-        "captain_points_missed_vs_best_starter": 64,
+        "captain_efficiency_pct_vs_best_starter": 50.4,
+        "captain_points_missed_vs_best_starter": 65,
         "chips_used": [
           {
             "name": "3xc",
@@ -4147,13 +4147,13 @@
           "player_id": 109,
           "team": "BHA",
           "position": 12,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4187,11 +4187,11 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 1,
           "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 3
+          "clean_sheets": 1,
+          "bonus": 1
         },
         {
           "player": "Konsa",
@@ -4217,16 +4217,16 @@
           "player_id": 496,
           "team": "TOT",
           "position": 1,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 57,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         },
         {
@@ -4234,13 +4234,13 @@
           "player_id": 115,
           "team": "BHA",
           "position": 2,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4251,16 +4251,16 @@
           "player_id": 112,
           "team": "TOT",
           "position": 3,
-          "raw_points": 2,
+          "raw_points": 7,
           "multiplier": 1,
-          "counted_points": 2,
+          "counted_points": 7,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 57,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 1
         },
         {
@@ -4319,13 +4319,13 @@
           "player_id": 68,
           "team": "BOU",
           "position": 7,
-          "raw_points": 9,
+          "raw_points": 10,
           "multiplier": 1,
-          "counted_points": 9,
+          "counted_points": 10,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 57,
+          "minutes": 62,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -4336,13 +4336,13 @@
           "player_id": 124,
           "team": "BHA",
           "position": 8,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4404,13 +4404,13 @@
           "player_id": 109,
           "team": "BHA",
           "position": 12,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4444,11 +4444,11 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 1,
           "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 3
+          "clean_sheets": 1,
+          "bonus": 1
         },
         {
           "player": "Konsa",
@@ -4604,8 +4604,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 661,
-      "overall_rank": 2955175,
+      "total_points": 664,
+      "overall_rank": 3137060,
       "latest_gameweek": 12,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -4636,9 +4636,9 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 59,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 64,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Silva",
@@ -4650,9 +4650,9 @@
             "opponent": "FUL",
             "home": false,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 57,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 62,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Justin",
@@ -4692,9 +4692,9 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 59,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 64,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Rogers",
@@ -4762,8 +4762,8 @@
             "opponent": "SUN",
             "home": false,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 57,
-            "points": 1,
+            "minutes": 64,
+            "points": 6,
             "counted_points": 0
           },
           {
@@ -5338,16 +5338,16 @@
           "player_id": 496,
           "team": "TOT",
           "position": 12,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 57,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         },
         {
@@ -5408,13 +5408,13 @@
           "player_id": 109,
           "team": "BHA",
           "position": 1,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5425,13 +5425,13 @@
           "player_id": 566,
           "team": "BOU",
           "position": 2,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 57,
+          "minutes": 62,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5493,13 +5493,13 @@
           "player_id": 124,
           "team": "BHA",
           "position": 6,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5595,16 +5595,16 @@
           "player_id": 496,
           "team": "TOT",
           "position": 12,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 57,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         },
         {
@@ -5795,8 +5795,8 @@
       "manager": "Ben Burt",
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
-      "total_points": 644,
-      "overall_rank": 3747186,
+      "total_points": 647,
+      "overall_rank": 3921005,
       "latest_gameweek": 12,
       "gameweek_points": 13,
       "transfer_cost": 0,
@@ -5841,9 +5841,9 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 59,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 64,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Hill",
@@ -5855,9 +5855,9 @@
             "opponent": "FUL",
             "home": false,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 57,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 62,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Rogers",
@@ -5883,9 +5883,9 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 59,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 64,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Wirtz",
@@ -5953,8 +5953,8 @@
             "opponent": "TOT",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 57,
-            "points": 1,
+            "minutes": 64,
+            "points": 2,
             "counted_points": 0
           },
           {
@@ -6071,13 +6071,13 @@
           "chip": null,
           "in": "O'Nien",
           "in_id": 539,
-          "in_points": 1,
-          "in_minutes": 57,
+          "in_points": 2,
+          "in_minutes": 64,
           "out": "O'Reilly",
           "out_id": 387,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 2,
           "time": "2026-11-27T15:29:30.215352Z"
         }
       ],
@@ -6213,13 +6213,13 @@
           "chip": null,
           "in": "O'Nien",
           "in_id": 539,
-          "in_points": 1,
-          "in_minutes": 57,
+          "in_points": 2,
+          "in_minutes": 64,
           "out": "O'Reilly",
           "out_id": 387,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 2,
           "time": "2026-11-27T15:29:30.215352Z"
         }
       ],
@@ -6227,10 +6227,10 @@
         "total_transfers": 10,
         "normal_transfers": 10,
         "hit_cost": 0,
-        "gross_player_points_all": 55,
-        "gross_player_points_normal": 55,
-        "net_pl_all": 55,
-        "net_pl_normal": 55
+        "gross_player_points_all": 56,
+        "gross_player_points_normal": 56,
+        "net_pl_all": 56,
+        "net_pl_normal": 56
       },
       "captain_history": [
         {
@@ -6411,13 +6411,13 @@
           "player_id": 539,
           "team": "SUN",
           "position": 13,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 57,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6481,13 +6481,13 @@
           "player_id": 115,
           "team": "BHA",
           "position": 2,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6498,13 +6498,13 @@
           "player_id": 60,
           "team": "BOU",
           "position": 3,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 57,
+          "minutes": 62,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6566,13 +6566,13 @@
           "player_id": 124,
           "team": "BHA",
           "position": 7,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6668,13 +6668,13 @@
           "player_id": 539,
           "team": "SUN",
           "position": 13,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 57,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6841,8 +6841,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 593,
-      "overall_rank": 6218841,
+      "total_points": 601,
+      "overall_rank": 6103875,
       "latest_gameweek": 12,
       "gameweek_points": 24,
       "transfer_cost": 0,
@@ -6873,9 +6873,9 @@
             "opponent": "SUN",
             "home": false,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 57,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 64,
+            "points": 6,
+            "counted_points": 6
           },
           {
             "player": "Muharemović",
@@ -6901,9 +6901,9 @@
             "opponent": "BOU",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Groß",
@@ -6915,9 +6915,9 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 59,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 64,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Rogers",
@@ -6957,9 +6957,9 @@
             "opponent": "FUL",
             "home": false,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 57,
-            "points": 6,
-            "counted_points": 6
+            "minutes": 62,
+            "points": 7,
+            "counted_points": 7
           },
           {
             "player": "Calvert-Lewin",
@@ -6985,8 +6985,8 @@
             "opponent": "BHA",
             "home": false,
             "kickoff_time": "2026-11-29T14:05:00Z",
-            "minutes": 59,
-            "points": 3,
+            "minutes": 64,
+            "points": 10,
             "counted_points": 0
           },
           {
@@ -7612,17 +7612,17 @@
           "player_id": 567,
           "team": "NEW",
           "position": 12,
-          "raw_points": 3,
+          "raw_points": 10,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 1
+          "clean_sheets": 1,
+          "bonus": 3
         },
         {
           "player": "Konsa",
@@ -7682,16 +7682,16 @@
           "player_id": 496,
           "team": "TOT",
           "position": 1,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 57,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         },
         {
@@ -7733,13 +7733,13 @@
           "player_id": 254,
           "team": "FUL",
           "position": 4,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7750,13 +7750,13 @@
           "player_id": 124,
           "team": "BHA",
           "position": 5,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7818,13 +7818,13 @@
           "player_id": 79,
           "team": "BOU",
           "position": 9,
-          "raw_points": 6,
+          "raw_points": 7,
           "multiplier": 1,
-          "counted_points": 6,
+          "counted_points": 7,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 57,
+          "minutes": 62,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
@@ -7869,17 +7869,17 @@
           "player_id": 567,
           "team": "NEW",
           "position": 12,
-          "raw_points": 3,
+          "raw_points": 10,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 59,
+          "minutes": 64,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 1
+          "clean_sheets": 1,
+          "bonus": 3
         },
         {
           "player": "Konsa",
