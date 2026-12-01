@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-01T21:45:30.497Z",
+  "generated_at": "2026-12-01T21:50:30.255Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 742,
-      "overall_rank": 791097,
+      "overall_rank": 790174,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 689,
-      "overall_rank": 2676790,
+      "overall_rank": 2679980,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 675,
-      "overall_rank": 3327828,
+      "overall_rank": 3330422,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 660,
-      "overall_rank": 4065318,
+      "overall_rank": 4067296,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 611,
-      "overall_rank": 6443437,
+      "overall_rank": 6443784,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -354,9 +354,9 @@
           "opponent": "IPS",
           "home": true,
           "kickoff_time": "2026-12-01T20:00:00Z",
-          "minutes": 84,
-          "points": 5,
-          "counted_points": 5
+          "minutes": 90,
+          "points": 9,
+          "counted_points": 9
         }
       ],
       "still_to_play": [
@@ -799,8 +799,8 @@
           "opponent": "COV",
           "home": false,
           "kickoff_time": "2026-12-01T20:00:00Z",
-          "minutes": 84,
-          "points": 4,
+          "minutes": 90,
+          "points": 3,
           "counted_points": 0
         }
       ],
@@ -1584,13 +1584,13 @@
       },
       {
         "name": "Joe",
-        "value": 39.7
+        "value": 38.7
       }
     ],
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 91
+        "value": 95
       },
       {
         "name": "Manny",
@@ -1975,7 +1975,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 742,
-      "overall_rank": 791097,
+      "overall_rank": 790174,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2006,9 +2006,9 @@
             "opponent": "IPS",
             "home": true,
             "kickoff_time": "2026-12-01T20:00:00Z",
-            "minutes": 84,
-            "points": 5,
-            "counted_points": 5
+            "minutes": 90,
+            "points": 9,
+            "counted_points": 9
           }
         ],
         "still_to_play": [
@@ -2872,8 +2872,8 @@
           "vice_captain": "Rogers",
           "vice_points": 0,
           "best_starting_player": "Rudoni",
-          "best_starting_points": 5,
-          "captain_points_missed_vs_best_starter": 5,
+          "best_starting_points": 9,
+          "captain_points_missed_vs_best_starter": 9,
           "chip": null
         }
       ],
@@ -2895,8 +2895,8 @@
         "total_bench_points": 111,
         "average_bench_points": 8.5,
         "captain_raw_points": 60,
-        "captain_efficiency_pct_vs_best_starter": 39.7,
-        "captain_points_missed_vs_best_starter": 91,
+        "captain_efficiency_pct_vs_best_starter": 38.7,
+        "captain_points_missed_vs_best_starter": 95,
         "chips_used": [
           {
             "name": "3xc",
@@ -3127,17 +3127,17 @@
           "player_id": 183,
           "team": "COV",
           "position": 9,
-          "raw_points": 5,
+          "raw_points": 9,
           "multiplier": 1,
-          "counted_points": 5,
+          "counted_points": 9,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 84,
+          "minutes": 90,
           "goals": 0,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 1,
-          "bonus": 0
+          "bonus": 1
         },
         {
           "player": "N.Jackson",
@@ -3389,7 +3389,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 689,
-      "overall_rank": 2676790,
+      "overall_rank": 2679980,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4628,7 +4628,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 675,
-      "overall_rank": 3327828,
+      "overall_rank": 3330422,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4659,8 +4659,8 @@
             "opponent": "COV",
             "home": false,
             "kickoff_time": "2026-12-01T20:00:00Z",
-            "minutes": 84,
-            "points": 4,
+            "minutes": 90,
+            "points": 3,
             "counted_points": 0
           }
         ],
@@ -5378,13 +5378,13 @@
           "player_id": 259,
           "team": "IPS",
           "position": 14,
-          "raw_points": 4,
+          "raw_points": 3,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 84,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5635,13 +5635,13 @@
           "player_id": 259,
           "team": "IPS",
           "position": 14,
-          "raw_points": 4,
+          "raw_points": 3,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 84,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5812,7 +5812,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 660,
-      "overall_rank": 4065318,
+      "overall_rank": 4067296,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -6836,7 +6836,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 611,
-      "overall_rank": 6443437,
+      "overall_rank": 6443784,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
