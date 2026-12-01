@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-01T20:25:30.980Z",
+  "generated_at": "2026-12-01T20:30:53.297Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 791,
-      "overall_rank": 99755,
+      "overall_rank": 98485,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 741,
-      "overall_rank": 803151,
+      "total_points": 738,
+      "overall_rank": 873699,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 611,
-      "overall_rank": 6424410,
+      "overall_rank": 6421784,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -396,13 +396,13 @@
       },
       {
         "name": "Joe",
-        "value": 40
+        "value": 40.8
       }
     ],
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 90
+        "value": 87
       },
       {
         "name": "Curlo",
@@ -671,7 +671,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 791,
-      "overall_rank": 99755,
+      "overall_rank": 98485,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1347,7 +1347,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 22,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1589,7 +1589,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 22,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1758,8 +1758,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 741,
-      "overall_rank": 803151,
+      "total_points": 738,
+      "overall_rank": 873699,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2795,8 +2795,8 @@
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Rudoni",
-          "best_starting_points": 4,
-          "captain_points_missed_vs_best_starter": 4,
+          "best_starting_points": 1,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": null
         }
       ],
@@ -2818,8 +2818,8 @@
         "total_bench_points": 111,
         "average_bench_points": 8.5,
         "captain_raw_points": 60,
-        "captain_efficiency_pct_vs_best_starter": 40,
-        "captain_points_missed_vs_best_starter": 90,
+        "captain_efficiency_pct_vs_best_starter": 40.8,
+        "captain_points_missed_vs_best_starter": 87,
         "chips_used": [
           {
             "name": "3xc",
@@ -3037,17 +3037,17 @@
           "player": "Rudoni",
           "player_id": 183,
           "position": 9,
-          "raw_points": 4,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 4,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 22,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 0
         },
         {
           "player": "N.Jackson",
@@ -3293,7 +3293,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 611,
-      "overall_rank": 6424410,
+      "overall_rank": 6421784,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
