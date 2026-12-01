@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-01T23:05:24.349Z",
+  "generated_at": "2026-12-01T23:10:36.910Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -374,7 +374,7 @@
     "bench_points": [
       {
         "name": "George",
-        "value": 149
+        "value": 152
       },
       {
         "name": "Curlo",
@@ -676,7 +676,7 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "points_on_bench": 0,
+      "points_on_bench": 3,
       "captain": {
         "player": "Haaland",
         "raw_points": 0,
@@ -1286,8 +1286,8 @@
           "hit": 0,
           "net_points": 0
         },
-        "total_bench_points": 149,
-        "average_bench_points": 11.5,
+        "total_bench_points": 152,
+        "average_bench_points": 11.7,
         "captain_raw_points": 81,
         "captain_efficiency_pct_vs_best_starter": 54.7,
         "captain_points_missed_vs_best_starter": 67,
@@ -1748,7 +1748,7 @@
           "total_points": 791,
           "overall_rank": 98283,
           "transfer_cost": 0,
-          "points_on_bench": 0,
+          "points_on_bench": 3,
           "chip": null
         }
       ]
