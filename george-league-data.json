@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-01T22:30:45.018Z",
+  "generated_at": "2026-12-01T22:35:23.460Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -292,9 +292,9 @@
       "name": "Joe",
       "manager": "Joe Burke",
       "team_name": "Roper To Beat",
-      "gameweek_points": 0,
+      "gameweek_points": 9,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 9,
       "total_points": 746,
       "overall_rank": 702828,
       "previous_league_rank": 2,
@@ -416,11 +416,11 @@
     "weekly_wins": [
       {
         "name": "George",
-        "wins": 7
+        "wins": 6
       },
       {
         "name": "Joe",
-        "wins": 5
+        "wins": 6
       },
       {
         "name": "Curlo",
@@ -645,15 +645,15 @@
         ]
       },
       "13": {
-        "winner": "George",
-        "score": 0,
+        "winner": "Joe",
+        "score": 9,
         "rankings": [
           {
-            "name": "George",
-            "net_points": 0
+            "name": "Joe",
+            "net_points": 9
           },
           {
-            "name": "Joe",
+            "name": "George",
             "net_points": 0
           },
           {
@@ -1761,9 +1761,9 @@
       "total_points": 746,
       "overall_rank": 702828,
       "latest_gameweek": 13,
-      "gameweek_points": 0,
+      "gameweek_points": 9,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 9,
       "points_on_bench": 0,
       "captain": {
         "player": "Wirtz",
@@ -2802,7 +2802,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 13,
-        "average_net_gw_score": 56.7,
+        "average_net_gw_score": 57.4,
         "best_gameweek": {
           "gameweek": 6,
           "points": 100,
@@ -2811,9 +2811,9 @@
         },
         "worst_gameweek": {
           "gameweek": 13,
-          "points": 0,
+          "points": 9,
           "hit": 0,
-          "net_points": 0
+          "net_points": 9
         },
         "total_bench_points": 111,
         "average_bench_points": 8.5,
@@ -3277,8 +3277,8 @@
         },
         {
           "gameweek": 13,
-          "points": 0,
-          "net_points": 0,
+          "points": 9,
+          "net_points": 9,
           "total_points": 737,
           "overall_rank": 899212,
           "transfer_cost": 0,
