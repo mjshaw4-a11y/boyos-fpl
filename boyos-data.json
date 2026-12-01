@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-01T20:00:58.424Z",
+  "generated_at": "2026-12-01T20:05:31.057Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 737,
-      "overall_rank": 895390,
+      "total_points": 738,
+      "overall_rank": 873655,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 689,
-      "overall_rank": 2647391,
+      "overall_rank": 2653455,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 675,
-      "overall_rank": 3296817,
+      "overall_rank": 3303407,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 660,
-      "overall_rank": 4033762,
+      "overall_rank": 4040525,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 611,
-      "overall_rank": 6415371,
+      "overall_rank": 6421593,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -343,7 +343,22 @@
   "live_gameweek": {
     "Joe": {
       "played": [],
-      "playing_now": [],
+      "playing_now": [
+        {
+          "player": "Rudoni",
+          "team": "COV",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "IPS",
+          "home": true,
+          "kickoff_time": "2026-12-01T20:00:00Z",
+          "minutes": 1,
+          "points": 1,
+          "counted_points": 1
+        }
+      ],
       "still_to_play": [
         {
           "player": "Trafford",
@@ -458,20 +473,6 @@
           "counted_points": 0
         },
         {
-          "player": "Rudoni",
-          "team": "COV",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "IPS",
-          "home": true,
-          "kickoff_time": "2026-12-01T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "N.Jackson",
           "team": "AVL",
           "bench": false,
@@ -560,8 +561,8 @@
       "gameweek_points": 0,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 0,
-      "starters_still_to_play": 11
+      "starters_playing_now": 1,
+      "starters_still_to_play": 10
     },
     "Dave": {
       "played": [],
@@ -787,7 +788,22 @@
     },
     "Manny": {
       "played": [],
-      "playing_now": [],
+      "playing_now": [
+        {
+          "player": "Diop",
+          "team": "IPS",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "COV",
+          "home": false,
+          "kickoff_time": "2026-12-01T20:00:00Z",
+          "minutes": 1,
+          "points": 1,
+          "counted_points": 0
+        }
+      ],
       "still_to_play": [
         {
           "player": "Kinsky",
@@ -967,20 +983,6 @@
           "opponent": "MCI",
           "home": false,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Diop",
-          "team": "IPS",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "COV",
-          "home": false,
-          "kickoff_time": "2026-12-01T20:00:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -1582,13 +1584,13 @@
       },
       {
         "name": "Joe",
-        "value": 41.1
+        "value": 40.8
       }
     ],
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 86
+        "value": 87
       },
       {
         "name": "Manny",
@@ -1972,8 +1974,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 737,
-      "overall_rank": 895390,
+      "total_points": 738,
+      "overall_rank": 873655,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1993,7 +1995,22 @@
       "active_chip": null,
       "live_summary": {
         "played": [],
-        "playing_now": [],
+        "playing_now": [
+          {
+            "player": "Rudoni",
+            "team": "COV",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "IPS",
+            "home": true,
+            "kickoff_time": "2026-12-01T20:00:00Z",
+            "minutes": 1,
+            "points": 1,
+            "counted_points": 1
+          }
+        ],
         "still_to_play": [
           {
             "player": "Trafford",
@@ -2108,20 +2125,6 @@
             "counted_points": 0
           },
           {
-            "player": "Rudoni",
-            "team": "COV",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "IPS",
-            "home": true,
-            "kickoff_time": "2026-12-01T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "N.Jackson",
             "team": "AVL",
             "bench": false,
@@ -2210,8 +2213,8 @@
         "gameweek_points": 0,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 0,
-        "starters_still_to_play": 11
+        "starters_playing_now": 1,
+        "starters_still_to_play": 10
       },
       "transfers": [
         {
@@ -2868,9 +2871,9 @@
           "captain_minutes": 0,
           "vice_captain": "Rogers",
           "vice_points": 0,
-          "best_starting_player": "Trafford",
-          "best_starting_points": 0,
-          "captain_points_missed_vs_best_starter": 0,
+          "best_starting_player": "Rudoni",
+          "best_starting_points": 1,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": null
         }
       ],
@@ -2892,8 +2895,8 @@
         "total_bench_points": 111,
         "average_bench_points": 8.5,
         "captain_raw_points": 60,
-        "captain_efficiency_pct_vs_best_starter": 41.1,
-        "captain_points_missed_vs_best_starter": 86,
+        "captain_efficiency_pct_vs_best_starter": 40.8,
+        "captain_points_missed_vs_best_starter": 87,
         "chips_used": [
           {
             "name": "3xc",
@@ -3124,13 +3127,13 @@
           "player_id": 183,
           "team": "COV",
           "position": 9,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 1,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3386,7 +3389,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 689,
-      "overall_rank": 2647391,
+      "overall_rank": 2653455,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4625,7 +4628,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 675,
-      "overall_rank": 3296817,
+      "overall_rank": 3303407,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4645,7 +4648,22 @@
       "active_chip": null,
       "live_summary": {
         "played": [],
-        "playing_now": [],
+        "playing_now": [
+          {
+            "player": "Diop",
+            "team": "IPS",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "COV",
+            "home": false,
+            "kickoff_time": "2026-12-01T20:00:00Z",
+            "minutes": 1,
+            "points": 1,
+            "counted_points": 0
+          }
+        ],
         "still_to_play": [
           {
             "player": "Kinsky",
@@ -4825,20 +4843,6 @@
             "opponent": "MCI",
             "home": false,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Diop",
-            "team": "IPS",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "COV",
-            "home": false,
-            "kickoff_time": "2026-12-01T20:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -5374,13 +5378,13 @@
           "player_id": 259,
           "team": "IPS",
           "position": 14,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 1,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5631,13 +5635,13 @@
           "player_id": 259,
           "team": "IPS",
           "position": 14,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 1,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5808,7 +5812,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 660,
-      "overall_rank": 4033762,
+      "overall_rank": 4040525,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -6832,7 +6836,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 611,
-      "overall_rank": 6415371,
+      "overall_rank": 6421593,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
