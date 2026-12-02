@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-02T20:10:41.362Z",
+  "generated_at": "2026-12-02T20:15:33.445Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 804,
-      "overall_rank": 109583,
+      "total_points": 817,
+      "overall_rank": 100565,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 9,
       "transfer_cost": 0,
       "net_gameweek_points": 9,
-      "total_points": 773,
-      "overall_rank": 435077,
+      "total_points": 783,
+      "overall_rank": 445831,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 621,
-      "overall_rank": 6376643,
+      "total_points": 626,
+      "overall_rank": 6536690,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -388,11 +388,11 @@
     "captain_efficiency": [
       {
         "name": "George",
-        "value": 52.2
+        "value": 56.7
       },
       {
         "name": "Curlo",
-        "value": 47.3
+        "value": 45.2
       },
       {
         "name": "Joe",
@@ -405,12 +405,12 @@
         "value": 87
       },
       {
-        "name": "George",
-        "value": 75
+        "name": "Curlo",
+        "value": 74
       },
       {
-        "name": "Curlo",
-        "value": 69
+        "name": "George",
+        "value": 68
       }
     ],
     "weekly_wins": [
@@ -670,8 +670,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 804,
-      "overall_rank": 109583,
+      "total_points": 817,
+      "overall_rank": 100565,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -679,14 +679,14 @@
       "points_on_bench": 3,
       "captain": {
         "player": "Haaland",
-        "raw_points": 1,
-        "counted_points": 2,
-        "minutes": 38
+        "raw_points": 8,
+        "counted_points": 16,
+        "minutes": 43
       },
       "vice_captain": {
         "player": "Wirtz",
         "raw_points": 9,
-        "minutes": 38
+        "minutes": 43
       },
       "active_chip": null,
       "transfers": [],
@@ -1260,14 +1260,14 @@
         {
           "gameweek": 13,
           "captain": "Haaland",
-          "captain_points": 1,
-          "captain_minutes": 38,
+          "captain_points": 8,
+          "captain_minutes": 43,
           "vice_captain": "Wirtz",
           "vice_points": 9,
-          "vice_minutes": 38,
+          "vice_minutes": 43,
           "best_starting_player": "Wirtz",
           "best_starting_points": 9,
-          "captain_points_missed_vs_best_starter": 8,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": null
         }
       ],
@@ -1288,9 +1288,9 @@
         },
         "total_bench_points": 152,
         "average_bench_points": 11.7,
-        "captain_raw_points": 82,
-        "captain_efficiency_pct_vs_best_starter": 52.2,
-        "captain_points_missed_vs_best_starter": 75,
+        "captain_raw_points": 89,
+        "captain_efficiency_pct_vs_best_starter": 56.7,
+        "captain_points_missed_vs_best_starter": 68,
         "chips_used": [
           {
             "name": "3xc",
@@ -1325,17 +1325,17 @@
           "player": "Neto",
           "player_id": 156,
           "position": 13,
-          "raw_points": 1,
+          "raw_points": 4,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "player": "O'Shea",
@@ -1439,13 +1439,13 @@
           "player": "Justin",
           "player_id": 332,
           "position": 5,
-          "raw_points": 1,
+          "raw_points": 0,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1477,7 +1477,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1493,7 +1493,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -1503,17 +1503,17 @@
           "player": "Haaland",
           "player_id": 411,
           "position": 9,
-          "raw_points": 1,
+          "raw_points": 8,
           "multiplier": 2,
-          "counted_points": 2,
+          "counted_points": 16,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 38,
-          "goals": 0,
+          "minutes": 43,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "player": "N.Jackson",
@@ -1567,17 +1567,17 @@
           "player": "Neto",
           "player_id": 156,
           "position": 13,
-          "raw_points": 1,
+          "raw_points": 4,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "player": "O'Shea",
@@ -1758,8 +1758,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 773,
-      "overall_rank": 435077,
+      "total_points": 783,
+      "overall_rank": 445831,
       "latest_gameweek": 13,
       "gameweek_points": 9,
       "transfer_cost": 0,
@@ -1769,12 +1769,12 @@
         "player": "Wirtz",
         "raw_points": 9,
         "counted_points": 18,
-        "minutes": 38
+        "minutes": 43
       },
       "vice_captain": {
         "player": "Rogers",
-        "raw_points": 4,
-        "minutes": 38
+        "raw_points": 3,
+        "minutes": 43
       },
       "active_chip": null,
       "transfers": [
@@ -1784,7 +1784,7 @@
           "in": "Wirtz",
           "in_id": 366,
           "in_points": 9,
-          "in_minutes": 38,
+          "in_minutes": 43,
           "out": "Cunha",
           "out_id": 428,
           "out_points": 0,
@@ -2262,7 +2262,7 @@
           "in": "Wirtz",
           "in_id": 366,
           "in_points": 9,
-          "in_minutes": 38,
+          "in_minutes": 43,
           "out": "Cunha",
           "out_id": 428,
           "out_points": 0,
@@ -2614,7 +2614,7 @@
             "in": "Wirtz",
             "in_id": 366,
             "in_points": 9,
-            "in_minutes": 38,
+            "in_minutes": 43,
             "out": "Cunha",
             "out_id": 428,
             "out_points": 0,
@@ -2790,10 +2790,10 @@
           "gameweek": 13,
           "captain": "Wirtz",
           "captain_points": 9,
-          "captain_minutes": 38,
+          "captain_minutes": 43,
           "vice_captain": "Rogers",
-          "vice_points": 4,
-          "vice_minutes": 38,
+          "vice_points": 3,
+          "vice_minutes": 43,
           "best_starting_player": "Rudoni",
           "best_starting_points": 10,
           "captain_points_missed_vs_best_starter": 1,
@@ -2865,7 +2865,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2909,13 +2909,13 @@
           "player": "Trafford",
           "player_id": 385,
           "position": 1,
-          "raw_points": 1,
+          "raw_points": 0,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2931,7 +2931,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2973,17 +2973,17 @@
           "player": "Gibbs-White",
           "player_id": 480,
           "position": 5,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 2
         },
         {
           "player": "Wirtz",
@@ -2995,7 +2995,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -3005,17 +3005,17 @@
           "player": "Rogers",
           "player_id": 40,
           "position": 7,
-          "raw_points": 4,
+          "raw_points": 3,
           "multiplier": 1,
-          "counted_points": 4,
+          "counted_points": 3,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 2
         },
         {
           "player": "Cherki",
@@ -3069,17 +3069,17 @@
           "player": "Haaland",
           "player_id": 411,
           "position": 11,
-          "raw_points": 1,
+          "raw_points": 8,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 8,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 38,
-          "goals": 0,
+          "minutes": 43,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "player": "Verbruggen",
@@ -3107,7 +3107,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3292,8 +3292,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 621,
-      "overall_rank": 6376643,
+      "total_points": 626,
+      "overall_rank": 6536690,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3301,14 +3301,14 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Rogers",
-        "raw_points": 4,
-        "counted_points": 8,
-        "minutes": 38
+        "raw_points": 3,
+        "counted_points": 6,
+        "minutes": 43
       },
       "vice_captain": {
         "player": "Haaland",
-        "raw_points": 1,
-        "minutes": 38
+        "raw_points": 8,
+        "minutes": 43
       },
       "active_chip": null,
       "transfers": [],
@@ -4107,14 +4107,14 @@
         {
           "gameweek": 13,
           "captain": "Rogers",
-          "captain_points": 4,
-          "captain_minutes": 38,
+          "captain_points": 3,
+          "captain_minutes": 43,
           "vice_captain": "Haaland",
-          "vice_points": 1,
-          "vice_minutes": 38,
-          "best_starting_player": "Rogers",
-          "best_starting_points": 4,
-          "captain_points_missed_vs_best_starter": 0,
+          "vice_points": 8,
+          "vice_minutes": 43,
+          "best_starting_player": "Haaland",
+          "best_starting_points": 8,
+          "captain_points_missed_vs_best_starter": 5,
           "chip": null
         }
       ],
@@ -4135,9 +4135,9 @@
         },
         "total_bench_points": 122,
         "average_bench_points": 9.4,
-        "captain_raw_points": 62,
-        "captain_efficiency_pct_vs_best_starter": 47.3,
-        "captain_points_missed_vs_best_starter": 69,
+        "captain_raw_points": 61,
+        "captain_efficiency_pct_vs_best_starter": 45.2,
+        "captain_points_missed_vs_best_starter": 74,
         "chips_used": [
           {
             "name": "wildcard",
@@ -4167,17 +4167,17 @@
           "player": "Muharemović",
           "player_id": 334,
           "position": 13,
-          "raw_points": 2,
+          "raw_points": 0,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 0
         },
         {
           "player": "N.Williams",
@@ -4189,7 +4189,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4313,17 +4313,17 @@
           "player": "Rogers",
           "player_id": 40,
           "position": 7,
-          "raw_points": 4,
+          "raw_points": 3,
           "multiplier": 2,
-          "counted_points": 8,
+          "counted_points": 6,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 2
         },
         {
           "player": "Barcola",
@@ -4361,17 +4361,17 @@
           "player": "Haaland",
           "player_id": 411,
           "position": 10,
-          "raw_points": 1,
+          "raw_points": 8,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 8,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 38,
-          "goals": 0,
+          "minutes": 43,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "player": "Calvert-Lewin",
@@ -4383,7 +4383,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4409,17 +4409,17 @@
           "player": "Muharemović",
           "player_id": 334,
           "position": 13,
-          "raw_points": 2,
+          "raw_points": 0,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 0
         },
         {
           "player": "N.Williams",
@@ -4431,7 +4431,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 38,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
