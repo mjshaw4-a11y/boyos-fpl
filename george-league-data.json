@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-02T19:35:24.958Z",
+  "generated_at": "2026-12-02T19:40:35.588Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -346,7 +346,7 @@
     "transfer_pnl_normal": [
       {
         "name": "Joe",
-        "value": 23
+        "value": 28
       },
       {
         "name": "George",
@@ -388,7 +388,7 @@
     "captain_efficiency": [
       {
         "name": "George",
-        "value": 55
+        "value": 53.2
       },
       {
         "name": "Curlo",
@@ -396,21 +396,21 @@
       },
       {
         "name": "Joe",
-        "value": 39.1
+        "value": 42.3
       }
     ],
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 95
+        "value": 90
+      },
+      {
+        "name": "George",
+        "value": 72
       },
       {
         "name": "Curlo",
         "value": 69
-      },
-      {
-        "name": "George",
-        "value": 67
       }
     ],
     "weekly_wins": [
@@ -681,12 +681,12 @@
         "player": "Haaland",
         "raw_points": 1,
         "counted_points": 2,
-        "minutes": 2
+        "minutes": 9
       },
       "vice_captain": {
         "player": "Wirtz",
-        "raw_points": 1,
-        "minutes": 3
+        "raw_points": 6,
+        "minutes": 9
       },
       "active_chip": null,
       "transfers": [],
@@ -1261,13 +1261,13 @@
           "gameweek": 13,
           "captain": "Haaland",
           "captain_points": 1,
-          "captain_minutes": 2,
+          "captain_minutes": 9,
           "vice_captain": "Wirtz",
-          "vice_points": 1,
-          "vice_minutes": 3,
-          "best_starting_player": "Justin",
-          "best_starting_points": 1,
-          "captain_points_missed_vs_best_starter": 0,
+          "vice_points": 6,
+          "vice_minutes": 9,
+          "best_starting_player": "Wirtz",
+          "best_starting_points": 6,
+          "captain_points_missed_vs_best_starter": 5,
           "chip": null
         }
       ],
@@ -1289,8 +1289,8 @@
         "total_bench_points": 152,
         "average_bench_points": 11.7,
         "captain_raw_points": 82,
-        "captain_efficiency_pct_vs_best_starter": 55,
-        "captain_points_missed_vs_best_starter": 67,
+        "captain_efficiency_pct_vs_best_starter": 53.2,
+        "captain_points_missed_vs_best_starter": 72,
         "chips_used": [
           {
             "name": "3xc",
@@ -1331,7 +1331,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 3,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1445,7 +1445,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 2,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1477,7 +1477,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 3,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1487,14 +1487,14 @@
           "player": "Wirtz",
           "player_id": 366,
           "position": 8,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 3,
-          "goals": 0,
+          "minutes": 9,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
@@ -1509,7 +1509,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 2,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1573,7 +1573,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 3,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1767,14 +1767,14 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Wirtz",
-        "raw_points": 1,
-        "counted_points": 2,
-        "minutes": 3
+        "raw_points": 6,
+        "counted_points": 12,
+        "minutes": 9
       },
       "vice_captain": {
         "player": "Rogers",
         "raw_points": 1,
-        "minutes": 3
+        "minutes": 9
       },
       "active_chip": null,
       "transfers": [
@@ -1783,13 +1783,13 @@
           "chip": null,
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 1,
-          "in_minutes": 3,
+          "in_points": 6,
+          "in_minutes": 9,
           "out": "Cunha",
           "out_id": 428,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 6,
           "time": "2026-11-30T23:52:52.587734Z"
         }
       ],
@@ -2261,13 +2261,13 @@
           "chip": null,
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 1,
-          "in_minutes": 3,
+          "in_points": 6,
+          "in_minutes": 9,
           "out": "Cunha",
           "out_id": 428,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 6,
           "time": "2026-11-30T23:52:52.587734Z"
         }
       ],
@@ -2547,23 +2547,23 @@
             "count": 1,
             "chip": null,
             "transfer_cost": 0,
-            "gross_pl": 1,
-            "net_pl": 1,
+            "gross_pl": 6,
+            "net_pl": 6,
             "transfers": [
               {
                 "in": "Wirtz",
                 "out": "Cunha",
-                "gross_pl": 1
+                "gross_pl": 6
               }
             ]
           }
         ],
-        "gross_player_points_all": 50,
-        "gross_player_points_normal": 23,
+        "gross_player_points_all": 55,
+        "gross_player_points_normal": 28,
         "hit_cost": 0,
         "hit_count_equivalent": 0,
-        "net_pl_all": 50,
-        "net_pl_normal": 23,
+        "net_pl_all": 55,
+        "net_pl_normal": 28,
         "best_normal_transfer": {
           "gameweek": 10,
           "chip": null,
@@ -2613,21 +2613,21 @@
             "chip": null,
             "in": "Wirtz",
             "in_id": 366,
-            "in_points": 1,
-            "in_minutes": 3,
+            "in_points": 6,
+            "in_minutes": 9,
             "out": "Cunha",
             "out_id": 428,
             "out_points": 0,
             "out_minutes": 0,
-            "gross_pl": 1,
+            "gross_pl": 6,
             "time": "2026-11-30T23:52:52.587734Z"
           }
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 50,
+        "gross_player_points": 55,
         "hit_cost": 0,
-        "net": 50
+        "net": 55
       },
       "captain_history": [
         {
@@ -2789,14 +2789,14 @@
         {
           "gameweek": 13,
           "captain": "Wirtz",
-          "captain_points": 1,
-          "captain_minutes": 3,
+          "captain_points": 6,
+          "captain_minutes": 9,
           "vice_captain": "Rogers",
           "vice_points": 1,
-          "vice_minutes": 3,
+          "vice_minutes": 9,
           "best_starting_player": "Rudoni",
           "best_starting_points": 10,
-          "captain_points_missed_vs_best_starter": 9,
+          "captain_points_missed_vs_best_starter": 4,
           "chip": null
         }
       ],
@@ -2817,9 +2817,9 @@
         },
         "total_bench_points": 111,
         "average_bench_points": 8.5,
-        "captain_raw_points": 61,
-        "captain_efficiency_pct_vs_best_starter": 39.1,
-        "captain_points_missed_vs_best_starter": 95,
+        "captain_raw_points": 66,
+        "captain_efficiency_pct_vs_best_starter": 42.3,
+        "captain_points_missed_vs_best_starter": 90,
         "chips_used": [
           {
             "name": "3xc",
@@ -2865,7 +2865,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 2,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2915,7 +2915,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 2,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2931,7 +2931,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 2,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2979,7 +2979,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 1,
+          "minutes": 6,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2989,14 +2989,14 @@
           "player": "Wirtz",
           "player_id": 366,
           "position": 6,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 2,
-          "counted_points": 2,
+          "counted_points": 12,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 3,
-          "goals": 0,
+          "minutes": 9,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
@@ -3011,7 +3011,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 3,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3075,7 +3075,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 2,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3107,7 +3107,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 2,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3303,12 +3303,12 @@
         "player": "Rogers",
         "raw_points": 1,
         "counted_points": 2,
-        "minutes": 3
+        "minutes": 9
       },
       "vice_captain": {
         "player": "Haaland",
         "raw_points": 1,
-        "minutes": 2
+        "minutes": 9
       },
       "active_chip": null,
       "transfers": [],
@@ -4108,10 +4108,10 @@
           "gameweek": 13,
           "captain": "Rogers",
           "captain_points": 1,
-          "captain_minutes": 3,
+          "captain_minutes": 9,
           "vice_captain": "Haaland",
           "vice_points": 1,
-          "vice_minutes": 2,
+          "vice_minutes": 9,
           "best_starting_player": "Rogers",
           "best_starting_points": 1,
           "captain_points_missed_vs_best_starter": 0,
@@ -4173,7 +4173,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 2,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4189,7 +4189,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 1,
+          "minutes": 6,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4319,7 +4319,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 3,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4367,7 +4367,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 2,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4383,7 +4383,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 2,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4415,7 +4415,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 2,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4431,7 +4431,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 1,
+          "minutes": 6,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
