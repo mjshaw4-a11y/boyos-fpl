@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-02T19:30:50.783Z",
+  "generated_at": "2026-12-02T19:35:24.405Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 9,
       "transfer_cost": 0,
       "net_gameweek_points": 9,
-      "total_points": 747,
-      "overall_rank": 682089,
+      "total_points": 754,
+      "overall_rank": 638133,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 689,
-      "overall_rank": 2681190,
+      "total_points": 693,
+      "overall_rank": 2716835,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 675,
-      "overall_rank": 3331568,
+      "total_points": 681,
+      "overall_rank": 3272261,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -321,8 +321,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 660,
-      "overall_rank": 4068340,
+      "total_points": 665,
+      "overall_rank": 4055118,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -334,8 +334,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 611,
-      "overall_rank": 6444273,
+      "total_points": 615,
+      "overall_rank": 6470123,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -354,9 +354,9 @@
           "opponent": "MCI",
           "home": false,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Gvardiol",
@@ -368,9 +368,9 @@
           "opponent": "LEE",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Gibbs-White",
@@ -382,9 +382,9 @@
           "opponent": "HUL",
           "home": false,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 1,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Wirtz",
@@ -396,9 +396,9 @@
           "opponent": "SUN",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 2
         },
         {
           "player": "Rogers",
@@ -410,9 +410,9 @@
           "opponent": "CRY",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Cherki",
@@ -452,9 +452,9 @@
           "opponent": "LEE",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Calvert-Lewin",
@@ -466,8 +466,8 @@
           "opponent": "MCI",
           "home": false,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
+          "minutes": 2,
+          "points": 1,
           "counted_points": 0
         }
       ],
@@ -577,9 +577,9 @@
           "opponent": "MCI",
           "home": false,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Wirtz",
@@ -591,9 +591,9 @@
           "opponent": "SUN",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Isak",
@@ -605,9 +605,9 @@
           "opponent": "SUN",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Haaland",
@@ -619,9 +619,9 @@
           "opponent": "LEE",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         }
       ],
       "still_to_play": [
@@ -800,9 +800,9 @@
           "opponent": "CRY",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Rogers",
@@ -814,9 +814,9 @@
           "opponent": "CRY",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Szoboszlai",
@@ -828,9 +828,9 @@
           "opponent": "SUN",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Haaland",
@@ -842,9 +842,9 @@
           "opponent": "LEE",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Isak",
@@ -856,9 +856,9 @@
           "opponent": "SUN",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 2
         },
         {
           "player": "Justin",
@@ -870,8 +870,8 @@
           "opponent": "MCI",
           "home": false,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
+          "minutes": 2,
+          "points": 1,
           "counted_points": 0
         },
         {
@@ -1023,9 +1023,9 @@
           "opponent": "MCI",
           "home": false,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Rogers",
@@ -1037,9 +1037,9 @@
           "opponent": "CRY",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Wirtz",
@@ -1051,9 +1051,9 @@
           "opponent": "SUN",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Haaland",
@@ -1065,9 +1065,9 @@
           "opponent": "LEE",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Isak",
@@ -1079,9 +1079,9 @@
           "opponent": "SUN",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "A.Becker",
@@ -1093,8 +1093,8 @@
           "opponent": "SUN",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
+          "minutes": 3,
+          "points": 1,
           "counted_points": 0
         },
         {
@@ -1107,8 +1107,8 @@
           "opponent": "LIV",
           "home": false,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
+          "minutes": 3,
+          "points": 1,
           "counted_points": 0
         },
         {
@@ -1121,8 +1121,8 @@
           "opponent": "MCI",
           "home": false,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
+          "minutes": 2,
+          "points": 1,
           "counted_points": 0
         },
         {
@@ -1246,9 +1246,9 @@
           "opponent": "CRY",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 2
         },
         {
           "player": "Barcola",
@@ -1274,9 +1274,9 @@
           "opponent": "LEE",
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Calvert-Lewin",
@@ -1288,9 +1288,9 @@
           "opponent": "MCI",
           "home": false,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Muharemović",
@@ -1302,8 +1302,8 @@
           "opponent": "MCI",
           "home": false,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
+          "minutes": 2,
+          "points": 1,
           "counted_points": 0
         },
         {
@@ -1316,8 +1316,8 @@
           "opponent": "HUL",
           "home": false,
           "kickoff_time": "2026-12-02T19:30:00Z",
-          "minutes": 0,
-          "points": 0,
+          "minutes": 1,
+          "points": 1,
           "counted_points": 0
         },
         {
@@ -1517,7 +1517,7 @@
       },
       {
         "name": "Joe",
-        "value": 22
+        "value": 23
       },
       {
         "name": "Curlo",
@@ -1571,29 +1571,29 @@
     "captain_efficiency": [
       {
         "name": "Ben",
-        "value": 59.3
+        "value": 58.9
       },
       {
         "name": "Dave",
-        "value": 50.4
+        "value": 50
       },
       {
         "name": "Manny",
-        "value": 47.9
+        "value": 48.3
       },
       {
         "name": "Curlo",
-        "value": 45.7
+        "value": 46.1
       },
       {
         "name": "Joe",
-        "value": 38.5
+        "value": 39.1
       }
     ],
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 96
+        "value": 95
       },
       {
         "name": "Manny",
@@ -1605,11 +1605,11 @@
       },
       {
         "name": "Dave",
-        "value": 65
+        "value": 66
       },
       {
         "name": "Ben",
-        "value": 57
+        "value": 58
       }
     ],
     "weekly_wins": [
@@ -1977,8 +1977,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 747,
-      "overall_rank": 682089,
+      "total_points": 754,
+      "overall_rank": 638133,
       "latest_gameweek": 13,
       "gameweek_points": 9,
       "transfer_cost": 0,
@@ -1986,14 +1986,14 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Wirtz",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 3
       },
       "vice_captain": {
         "player": "Rogers",
-        "raw_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "minutes": 3
       },
       "active_chip": null,
       "live_summary": {
@@ -2009,9 +2009,9 @@
             "opponent": "MCI",
             "home": false,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Gvardiol",
@@ -2023,9 +2023,9 @@
             "opponent": "LEE",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Gibbs-White",
@@ -2037,9 +2037,9 @@
             "opponent": "HUL",
             "home": false,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 1,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Wirtz",
@@ -2051,9 +2051,9 @@
             "opponent": "SUN",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 2
           },
           {
             "player": "Rogers",
@@ -2065,9 +2065,9 @@
             "opponent": "CRY",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Cherki",
@@ -2107,9 +2107,9 @@
             "opponent": "LEE",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Calvert-Lewin",
@@ -2121,8 +2121,8 @@
             "opponent": "MCI",
             "home": false,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
+            "minutes": 2,
+            "points": 1,
             "counted_points": 0
           }
         ],
@@ -2225,13 +2225,13 @@
           "chip": null,
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Cunha",
           "out_id": 428,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-11-30T23:52:52.587734Z"
         }
       ],
@@ -2703,13 +2703,13 @@
           "chip": null,
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Cunha",
           "out_id": 428,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-11-30T23:52:52.587734Z"
         }
       ],
@@ -2717,10 +2717,10 @@
         "total_transfers": 34,
         "normal_transfers": 10,
         "hit_cost": 0,
-        "gross_player_points_all": 49,
-        "gross_player_points_normal": 22,
-        "net_pl_all": 49,
-        "net_pl_normal": 22
+        "gross_player_points_all": 50,
+        "gross_player_points_normal": 23,
+        "net_pl_all": 50,
+        "net_pl_normal": 23
       },
       "captain_history": [
         {
@@ -2870,13 +2870,13 @@
         {
           "gameweek": 13,
           "captain": "Wirtz",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 3,
           "vice_captain": "Rogers",
-          "vice_points": 0,
+          "vice_points": 1,
           "best_starting_player": "Rudoni",
           "best_starting_points": 10,
-          "captain_points_missed_vs_best_starter": 10,
+          "captain_points_missed_vs_best_starter": 9,
           "chip": null
         }
       ],
@@ -2897,9 +2897,9 @@
         },
         "total_bench_points": 111,
         "average_bench_points": 8.5,
-        "captain_raw_points": 60,
-        "captain_efficiency_pct_vs_best_starter": 38.5,
-        "captain_points_missed_vs_best_starter": 96,
+        "captain_raw_points": 61,
+        "captain_efficiency_pct_vs_best_starter": 39.1,
+        "captain_points_missed_vs_best_starter": 95,
         "chips_used": [
           {
             "name": "3xc",
@@ -2941,13 +2941,13 @@
           "player_id": 346,
           "team": "LEE",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2994,13 +2994,13 @@
           "player_id": 385,
           "team": "LEE",
           "position": 1,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3011,13 +3011,13 @@
           "player_id": 391,
           "team": "MCI",
           "position": 2,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3062,13 +3062,13 @@
           "player_id": 480,
           "team": "NFO",
           "position": 5,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 1,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3079,13 +3079,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 6,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3096,13 +3096,13 @@
           "player_id": 40,
           "team": "CHE",
           "position": 7,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3164,13 +3164,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 11,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3198,13 +3198,13 @@
           "player_id": 346,
           "team": "LEE",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3391,8 +3391,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 689,
-      "overall_rank": 2681190,
+      "total_points": 693,
+      "overall_rank": 2716835,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3406,8 +3406,8 @@
       },
       "vice_captain": {
         "player": "Isak",
-        "raw_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "minutes": 3
       },
       "active_chip": null,
       "live_summary": {
@@ -3423,9 +3423,9 @@
             "opponent": "MCI",
             "home": false,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Wirtz",
@@ -3437,9 +3437,9 @@
             "opponent": "SUN",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Isak",
@@ -3451,9 +3451,9 @@
             "opponent": "SUN",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Haaland",
@@ -3465,9 +3465,9 @@
             "opponent": "LEE",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           }
         ],
         "still_to_play": [
@@ -4118,10 +4118,10 @@
           "captain_points": 0,
           "captain_minutes": 0,
           "vice_captain": "Isak",
-          "vice_points": 0,
-          "best_starting_player": "Kinsky",
-          "best_starting_points": 0,
-          "captain_points_missed_vs_best_starter": 0,
+          "vice_points": 1,
+          "best_starting_player": "Muharemović",
+          "best_starting_points": 1,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": null
         }
       ],
@@ -4143,8 +4143,8 @@
         "total_bench_points": 171,
         "average_bench_points": 13.2,
         "captain_raw_points": 66,
-        "captain_efficiency_pct_vs_best_starter": 50.4,
-        "captain_points_missed_vs_best_starter": 65,
+        "captain_efficiency_pct_vs_best_starter": 50,
+        "captain_points_missed_vs_best_starter": 66,
         "chips_used": [
           {
             "name": "3xc",
@@ -4285,13 +4285,13 @@
           "player_id": 334,
           "team": "LEE",
           "position": 4,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4319,13 +4319,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 6,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4370,13 +4370,13 @@
           "player_id": 379,
           "team": "LIV",
           "position": 9,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4387,13 +4387,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 10,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4631,8 +4631,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 675,
-      "overall_rank": 3331568,
+      "total_points": 681,
+      "overall_rank": 3272261,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4640,14 +4640,14 @@
       "points_on_bench": 3,
       "captain": {
         "player": "Isak",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 3
       },
       "vice_captain": {
         "player": "Haaland",
-        "raw_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "minutes": 2
       },
       "active_chip": null,
       "live_summary": {
@@ -4663,9 +4663,9 @@
             "opponent": "CRY",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Rogers",
@@ -4677,9 +4677,9 @@
             "opponent": "CRY",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Szoboszlai",
@@ -4691,9 +4691,9 @@
             "opponent": "SUN",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Haaland",
@@ -4705,9 +4705,9 @@
             "opponent": "LEE",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Isak",
@@ -4719,9 +4719,9 @@
             "opponent": "SUN",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 2
           },
           {
             "player": "Justin",
@@ -4733,8 +4733,8 @@
             "opponent": "MCI",
             "home": false,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
+            "minutes": 2,
+            "points": 1,
             "counted_points": 0
           },
           {
@@ -5299,12 +5299,12 @@
         {
           "gameweek": 13,
           "captain": "Isak",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 3,
           "vice_captain": "Haaland",
-          "vice_points": 0,
-          "best_starting_player": "Kinsky",
-          "best_starting_points": 0,
+          "vice_points": 1,
+          "best_starting_player": "Palmer",
+          "best_starting_points": 1,
           "captain_points_missed_vs_best_starter": 0,
           "chip": null
         }
@@ -5326,8 +5326,8 @@
         },
         "total_bench_points": 76,
         "average_bench_points": 5.8,
-        "captain_raw_points": 70,
-        "captain_efficiency_pct_vs_best_starter": 47.9,
+        "captain_raw_points": 71,
+        "captain_efficiency_pct_vs_best_starter": 48.3,
         "captain_points_missed_vs_best_starter": 76,
         "chips_used": [
           {
@@ -5365,13 +5365,13 @@
           "player_id": 332,
           "team": "LEE",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5486,13 +5486,13 @@
           "player_id": 154,
           "team": "CHE",
           "position": 5,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5520,13 +5520,13 @@
           "player_id": 40,
           "team": "CHE",
           "position": 7,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5537,13 +5537,13 @@
           "player_id": 368,
           "team": "LIV",
           "position": 8,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5554,13 +5554,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 9,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5588,13 +5588,13 @@
           "player_id": 379,
           "team": "LIV",
           "position": 11,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5622,13 +5622,13 @@
           "player_id": 332,
           "team": "LEE",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5815,8 +5815,8 @@
       "manager": "Ben Burt",
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
-      "total_points": 660,
-      "overall_rank": 4068340,
+      "total_points": 665,
+      "overall_rank": 4055118,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5830,8 +5830,8 @@
       },
       "vice_captain": {
         "player": "Haaland",
-        "raw_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "minutes": 2
       },
       "active_chip": null,
       "live_summary": {
@@ -5847,9 +5847,9 @@
             "opponent": "MCI",
             "home": false,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Rogers",
@@ -5861,9 +5861,9 @@
             "opponent": "CRY",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Wirtz",
@@ -5875,9 +5875,9 @@
             "opponent": "SUN",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Haaland",
@@ -5889,9 +5889,9 @@
             "opponent": "LEE",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Isak",
@@ -5903,9 +5903,9 @@
             "opponent": "SUN",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "A.Becker",
@@ -5917,8 +5917,8 @@
             "opponent": "SUN",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
+            "minutes": 3,
+            "points": 1,
             "counted_points": 0
           },
           {
@@ -5931,8 +5931,8 @@
             "opponent": "LIV",
             "home": false,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
+            "minutes": 3,
+            "points": 1,
             "counted_points": 0
           },
           {
@@ -5945,8 +5945,8 @@
             "opponent": "MCI",
             "home": false,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
+            "minutes": 2,
+            "points": 1,
             "counted_points": 0
           },
           {
@@ -6348,10 +6348,10 @@
           "captain_points": 0,
           "captain_minutes": 0,
           "vice_captain": "Haaland",
-          "vice_points": 0,
+          "vice_points": 1,
           "best_starting_player": "Trafford",
-          "best_starting_points": 0,
-          "captain_points_missed_vs_best_starter": 0,
+          "best_starting_points": 1,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": null
         }
       ],
@@ -6373,8 +6373,8 @@
         "total_bench_points": 106,
         "average_bench_points": 8.8,
         "captain_raw_points": 83,
-        "captain_efficiency_pct_vs_best_starter": 59.3,
-        "captain_points_missed_vs_best_starter": 57,
+        "captain_efficiency_pct_vs_best_starter": 58.9,
+        "captain_points_missed_vs_best_starter": 58,
         "chips_used": []
       },
       "bench": [
@@ -6383,13 +6383,13 @@
           "player_id": 350,
           "team": "LIV",
           "position": 12,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6400,13 +6400,13 @@
           "player_id": 539,
           "team": "SUN",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6417,13 +6417,13 @@
           "player_id": 329,
           "team": "LEE",
           "position": 14,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6453,13 +6453,13 @@
           "player_id": 385,
           "team": "LEE",
           "position": 1,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6521,13 +6521,13 @@
           "player_id": 40,
           "team": "CHE",
           "position": 5,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6572,13 +6572,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 8,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6589,13 +6589,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 9,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6623,13 +6623,13 @@
           "player_id": 379,
           "team": "LIV",
           "position": 11,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6640,13 +6640,13 @@
           "player_id": 350,
           "team": "LIV",
           "position": 12,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6657,13 +6657,13 @@
           "player_id": 539,
           "team": "SUN",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6674,13 +6674,13 @@
           "player_id": 329,
           "team": "LEE",
           "position": 14,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6840,8 +6840,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 611,
-      "overall_rank": 6444273,
+      "total_points": 615,
+      "overall_rank": 6470123,
       "latest_gameweek": 13,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -6849,14 +6849,14 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Rogers",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 3
       },
       "vice_captain": {
         "player": "Haaland",
-        "raw_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "minutes": 2
       },
       "active_chip": null,
       "live_summary": {
@@ -6872,9 +6872,9 @@
             "opponent": "CRY",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 2
           },
           {
             "player": "Barcola",
@@ -6900,9 +6900,9 @@
             "opponent": "LEE",
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Calvert-Lewin",
@@ -6914,9 +6914,9 @@
             "opponent": "MCI",
             "home": false,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Muharemović",
@@ -6928,8 +6928,8 @@
             "opponent": "MCI",
             "home": false,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
+            "minutes": 2,
+            "points": 1,
             "counted_points": 0
           },
           {
@@ -6942,8 +6942,8 @@
             "opponent": "HUL",
             "home": false,
             "kickoff_time": "2026-12-02T19:30:00Z",
-            "minutes": 0,
-            "points": 0,
+            "minutes": 1,
+            "points": 1,
             "counted_points": 0
           },
           {
@@ -7564,12 +7564,12 @@
         {
           "gameweek": 13,
           "captain": "Rogers",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 3,
           "vice_captain": "Haaland",
-          "vice_points": 0,
-          "best_starting_player": "Kinsky",
-          "best_starting_points": 0,
+          "vice_points": 1,
+          "best_starting_player": "Rogers",
+          "best_starting_points": 1,
           "captain_points_missed_vs_best_starter": 0,
           "chip": null
         }
@@ -7591,8 +7591,8 @@
         },
         "total_bench_points": 122,
         "average_bench_points": 9.4,
-        "captain_raw_points": 58,
-        "captain_efficiency_pct_vs_best_starter": 45.7,
+        "captain_raw_points": 59,
+        "captain_efficiency_pct_vs_best_starter": 46.1,
         "captain_points_missed_vs_best_starter": 69,
         "chips_used": [
           {
@@ -7625,13 +7625,13 @@
           "player_id": 334,
           "team": "LEE",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7642,13 +7642,13 @@
           "player_id": 469,
           "team": "NFO",
           "position": 14,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 1,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7780,13 +7780,13 @@
           "player_id": 40,
           "team": "CHE",
           "position": 7,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7831,13 +7831,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 10,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7848,13 +7848,13 @@
           "player_id": 346,
           "team": "LEE",
           "position": 11,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7882,13 +7882,13 @@
           "player_id": 334,
           "team": "LEE",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7899,13 +7899,13 @@
           "player_id": 469,
           "team": "NFO",
           "position": 14,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 1,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
