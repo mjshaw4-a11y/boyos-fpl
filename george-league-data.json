@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-03T21:20:31.852Z",
+  "generated_at": "2026-12-03T21:25:32.395Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 43,
       "total_points": 836,
-      "overall_rank": 116341,
+      "overall_rank": 116199,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 63,
       "total_points": 801,
-      "overall_rank": 509401,
+      "overall_rank": 508765,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 28,
       "transfer_cost": 0,
       "net_gameweek_points": 28,
-      "total_points": 653,
-      "overall_rank": 6264245,
+      "total_points": 648,
+      "overall_rank": 6468142,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -396,7 +396,7 @@
       },
       {
         "name": "Curlo",
-        "value": 43.2
+        "value": 44.4
       }
     ],
     "captain_regret": [
@@ -406,7 +406,7 @@
       },
       {
         "name": "Curlo",
-        "value": 79
+        "value": 75
       },
       {
         "name": "George",
@@ -671,7 +671,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 836,
-      "overall_rank": 116341,
+      "overall_rank": 116199,
       "latest_gameweek": 13,
       "gameweek_points": 43,
       "transfer_cost": 0,
@@ -1381,7 +1381,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 60,
+          "minutes": 66,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1759,7 +1759,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 801,
-      "overall_rank": 509401,
+      "overall_rank": 508765,
       "latest_gameweek": 13,
       "gameweek_points": 63,
       "transfer_cost": 0,
@@ -3278,8 +3278,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 653,
-      "overall_rank": 6264245,
+      "total_points": 648,
+      "overall_rank": 6468142,
       "latest_gameweek": 13,
       "gameweek_points": 28,
       "transfer_cost": 0,
@@ -4098,9 +4098,9 @@
           "vice_captain": "Haaland",
           "vice_points": 8,
           "vice_minutes": 90,
-          "best_starting_player": "Robinson",
-          "best_starting_points": 12,
-          "captain_points_missed_vs_best_starter": 10,
+          "best_starting_player": "Haaland",
+          "best_starting_points": 8,
+          "captain_points_missed_vs_best_starter": 6,
           "chip": null
         }
       ],
@@ -4122,8 +4122,8 @@
         "total_bench_points": 128,
         "average_bench_points": 9.8,
         "captain_raw_points": 60,
-        "captain_efficiency_pct_vs_best_starter": 43.2,
-        "captain_points_missed_vs_best_starter": 79,
+        "captain_efficiency_pct_vs_best_starter": 44.4,
+        "captain_points_missed_vs_best_starter": 75,
         "chips_used": [
           {
             "name": "wildcard",
@@ -4209,7 +4209,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 60,
+          "minutes": 66,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4251,17 +4251,17 @@
           "player": "Robinson",
           "player_id": 254,
           "position": 4,
-          "raw_points": 12,
+          "raw_points": 7,
           "multiplier": 1,
-          "counted_points": 12,
+          "counted_points": 7,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 60,
+          "minutes": 66,
           "goals": 0,
           "assists": 1,
-          "clean_sheets": 1,
-          "bonus": 3
+          "clean_sheets": 0,
+          "bonus": 2
         },
         {
           "player": "Groß",
