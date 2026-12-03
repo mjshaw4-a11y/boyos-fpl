@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-03T22:25:23.479Z",
+  "generated_at": "2026-12-03T22:30:45.134Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -279,9 +279,9 @@
       "name": "Joe",
       "manager": "Joe Burke",
       "team_name": "Roper To Beat",
-      "gameweek_points": 63,
+      "gameweek_points": 64,
       "transfer_cost": 0,
-      "net_gameweek_points": 63,
+      "net_gameweek_points": 64,
       "total_points": 801,
       "overall_rank": 515341,
       "previous_boyos_rank": 1,
@@ -292,9 +292,9 @@
       "name": "Dave",
       "manager": "David Eyre",
       "team_name": "Insufferable FC",
-      "gameweek_points": 34,
+      "gameweek_points": 37,
       "transfer_cost": 0,
-      "net_gameweek_points": 34,
+      "net_gameweek_points": 37,
       "total_points": 726,
       "overall_rank": 2924898,
       "previous_boyos_rank": 2,
@@ -305,9 +305,9 @@
       "name": "Manny",
       "manager": "Manny Jandu",
       "team_name": "The Regent",
-      "gameweek_points": 33,
+      "gameweek_points": 35,
       "transfer_cost": 0,
-      "net_gameweek_points": 33,
+      "net_gameweek_points": 35,
       "total_points": 710,
       "overall_rank": 3649781,
       "previous_boyos_rank": 3,
@@ -331,9 +331,9 @@
       "name": "Curlo",
       "manager": "Matthew Shaw",
       "team_name": "Victor Moses Lawn",
-      "gameweek_points": 28,
+      "gameweek_points": 38,
       "transfer_cost": 0,
-      "net_gameweek_points": 28,
+      "net_gameweek_points": 38,
       "total_points": 649,
       "overall_rank": 6432849,
       "previous_boyos_rank": 5,
@@ -557,7 +557,7 @@
       ],
       "still_to_play": [],
       "captain": "Wirtz",
-      "gameweek_points": 63,
+      "gameweek_points": 64,
       "bench_points": 13,
       "starters_played": 0,
       "starters_playing_now": 11,
@@ -779,7 +779,7 @@
       ],
       "still_to_play": [],
       "captain": "N.Jackson",
-      "gameweek_points": 34,
+      "gameweek_points": 37,
       "bench_points": 27,
       "starters_played": 0,
       "starters_playing_now": 11,
@@ -1001,7 +1001,7 @@
       ],
       "still_to_play": [],
       "captain": "Isak",
-      "gameweek_points": 33,
+      "gameweek_points": 35,
       "bench_points": 14,
       "starters_played": 0,
       "starters_playing_now": 11,
@@ -1445,7 +1445,7 @@
       ],
       "still_to_play": [],
       "captain": "Rogers",
-      "gameweek_points": 28,
+      "gameweek_points": 38,
       "bench_points": 6,
       "starters_played": 0,
       "starters_playing_now": 11,
@@ -1940,27 +1940,27 @@
       },
       "13": {
         "winner": "Joe",
-        "score": 63,
+        "score": 64,
         "rankings": [
           {
             "name": "Joe",
-            "net_points": 63
+            "net_points": 64
           },
           {
             "name": "Ben",
             "net_points": 45
           },
           {
+            "name": "Curlo",
+            "net_points": 38
+          },
+          {
             "name": "Dave",
-            "net_points": 34
+            "net_points": 37
           },
           {
             "name": "Manny",
-            "net_points": 33
-          },
-          {
-            "name": "Curlo",
-            "net_points": 28
+            "net_points": 35
           }
         ]
       }
@@ -1975,9 +1975,9 @@
       "total_points": 801,
       "overall_rank": 515341,
       "latest_gameweek": 13,
-      "gameweek_points": 63,
+      "gameweek_points": 64,
       "transfer_cost": 0,
-      "net_gameweek_points": 63,
+      "net_gameweek_points": 64,
       "points_on_bench": 13,
       "captain": {
         "player": "Wirtz",
@@ -2207,7 +2207,7 @@
         ],
         "still_to_play": [],
         "captain": "Wirtz",
-        "gameweek_points": 63,
+        "gameweek_points": 64,
         "bench_points": 13,
         "starters_played": 0,
         "starters_playing_now": 11,
@@ -2876,7 +2876,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 13,
-        "average_net_gw_score": 61.5,
+        "average_net_gw_score": 61.6,
         "best_gameweek": {
           "gameweek": 6,
           "points": 100,
@@ -3370,10 +3370,10 @@
         },
         {
           "gameweek": 13,
-          "points": 63,
-          "net_points": 63,
-          "total_points": 746,
-          "overall_rank": 702828,
+          "points": 64,
+          "net_points": 64,
+          "total_points": 800,
+          "overall_rank": 509274,
           "transfer_cost": 0,
           "points_on_bench": 13,
           "chip": null
@@ -3388,9 +3388,9 @@
       "total_points": 726,
       "overall_rank": 2924898,
       "latest_gameweek": 13,
-      "gameweek_points": 34,
+      "gameweek_points": 37,
       "transfer_cost": 0,
-      "net_gameweek_points": 34,
+      "net_gameweek_points": 37,
       "points_on_bench": 27,
       "captain": {
         "player": "N.Jackson",
@@ -3620,7 +3620,7 @@
         ],
         "still_to_play": [],
         "captain": "N.Jackson",
-        "gameweek_points": 34,
+        "gameweek_points": 37,
         "bench_points": 27,
         "starters_played": 0,
         "starters_playing_now": 11,
@@ -4120,7 +4120,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 13,
-        "average_net_gw_score": 55.6,
+        "average_net_gw_score": 55.8,
         "best_gameweek": {
           "gameweek": 2,
           "points": 96,
@@ -4609,10 +4609,10 @@
         },
         {
           "gameweek": 13,
-          "points": 34,
-          "net_points": 34,
-          "total_points": 689,
-          "overall_rank": 2679995,
+          "points": 37,
+          "net_points": 37,
+          "total_points": 723,
+          "overall_rank": 3018146,
           "transfer_cost": 0,
           "points_on_bench": 27,
           "chip": null
@@ -4627,9 +4627,9 @@
       "total_points": 710,
       "overall_rank": 3649781,
       "latest_gameweek": 13,
-      "gameweek_points": 33,
+      "gameweek_points": 35,
       "transfer_cost": 0,
-      "net_gameweek_points": 33,
+      "net_gameweek_points": 35,
       "points_on_bench": 14,
       "captain": {
         "player": "Isak",
@@ -4859,7 +4859,7 @@
         ],
         "still_to_play": [],
         "captain": "Isak",
-        "gameweek_points": 33,
+        "gameweek_points": 35,
         "bench_points": 14,
         "starters_played": 0,
         "starters_playing_now": 11,
@@ -5303,7 +5303,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 13,
-        "average_net_gw_score": 54.5,
+        "average_net_gw_score": 54.6,
         "best_gameweek": {
           "gameweek": 2,
           "points": 103,
@@ -5311,10 +5311,10 @@
           "net_points": 103
         },
         "worst_gameweek": {
-          "gameweek": 13,
-          "points": 33,
+          "gameweek": 5,
+          "points": 35,
           "hit": 0,
-          "net_points": 33
+          "net_points": 35
         },
         "total_bench_points": 87,
         "average_bench_points": 6.7,
@@ -5792,8 +5792,8 @@
         },
         {
           "gameweek": 13,
-          "points": 33,
-          "net_points": 33,
+          "points": 35,
+          "net_points": 35,
           "total_points": 708,
           "overall_rank": 3702730,
           "transfer_cost": 0,
@@ -6818,8 +6818,8 @@
           "gameweek": 13,
           "points": 45,
           "net_points": 45,
-          "total_points": 660,
-          "overall_rank": 4067323,
+          "total_points": 705,
+          "overall_rank": 3837765,
           "transfer_cost": 0,
           "points_on_bench": 7,
           "chip": null
@@ -6834,9 +6834,9 @@
       "total_points": 649,
       "overall_rank": 6432849,
       "latest_gameweek": 13,
-      "gameweek_points": 28,
+      "gameweek_points": 38,
       "transfer_cost": 0,
-      "net_gameweek_points": 28,
+      "net_gameweek_points": 38,
       "points_on_bench": 6,
       "captain": {
         "player": "Rogers",
@@ -7066,7 +7066,7 @@
         ],
         "still_to_play": [],
         "captain": "Rogers",
-        "gameweek_points": 28,
+        "gameweek_points": 38,
         "bench_points": 6,
         "starters_played": 0,
         "starters_playing_now": 11,
@@ -7566,7 +7566,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 13,
-        "average_net_gw_score": 49.2,
+        "average_net_gw_score": 49.9,
         "best_gameweek": {
           "gameweek": 4,
           "points": 70,
@@ -7574,10 +7574,10 @@
           "net_points": 70
         },
         "worst_gameweek": {
-          "gameweek": 13,
-          "points": 28,
-          "hit": 0,
-          "net_points": 28
+          "gameweek": 6,
+          "points": 33,
+          "hit": 4,
+          "net_points": 29
         },
         "total_bench_points": 128,
         "average_bench_points": 9.8,
@@ -8050,10 +8050,10 @@
         },
         {
           "gameweek": 13,
-          "points": 28,
-          "net_points": 28,
-          "total_points": 611,
-          "overall_rank": 6443826,
+          "points": 38,
+          "net_points": 38,
+          "total_points": 639,
+          "overall_rank": 6800762,
           "transfer_cost": 0,
           "points_on_bench": 6,
           "chip": null
