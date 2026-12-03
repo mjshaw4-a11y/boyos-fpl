@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-03T01:25:27.850Z",
+  "generated_at": "2026-12-03T01:30:46.591Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -842,8 +842,8 @@
           "home": true,
           "kickoff_time": "2026-12-02T19:30:00Z",
           "minutes": 90,
-          "points": 3,
-          "counted_points": 3
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Groß",
@@ -4703,8 +4703,8 @@
             "home": true,
             "kickoff_time": "2026-12-02T19:30:00Z",
             "minutes": 90,
-            "points": 3,
-            "counted_points": 3
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Groß",
@@ -5483,9 +5483,9 @@
           "player_id": 154,
           "team": "CHE",
           "position": 5,
-          "raw_points": 3,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 3,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
@@ -5493,7 +5493,7 @@
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 0
         },
         {
           "player": "Groß",
