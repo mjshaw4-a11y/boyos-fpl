@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-03T19:55:22.518Z",
+  "generated_at": "2026-12-03T20:00:56.729Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -567,6 +567,20 @@
       "played": [],
       "playing_now": [
         {
+          "player": "Kinsky",
+          "team": "TOT",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "FUL",
+          "home": true,
+          "kickoff_time": "2026-12-03T20:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "De Cuyper",
           "team": "BHA",
           "bench": false,
@@ -579,6 +593,20 @@
           "minutes": 69,
           "points": 5,
           "counted_points": 5
+        },
+        {
+          "player": "Van Hecke",
+          "team": "TOT",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "FUL",
+          "home": true,
+          "kickoff_time": "2026-12-03T20:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Muharemović",
@@ -749,14 +777,24 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
+      "still_to_play": [],
+      "captain": "N.Jackson",
+      "gameweek_points": 34,
+      "bench_points": 27,
+      "starters_played": 0,
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
+    },
+    "Manny": {
+      "played": [],
+      "playing_now": [
         {
           "player": "Kinsky",
           "team": "TOT",
           "bench": false,
           "captain": false,
           "vice_captain": false,
-          "status": "to_play",
+          "status": "playing",
           "opponent": "FUL",
           "home": true,
           "kickoff_time": "2026-12-03T20:00:00Z",
@@ -764,31 +802,6 @@
           "points": 0,
           "counted_points": 0
         },
-        {
-          "player": "Van Hecke",
-          "team": "TOT",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "FUL",
-          "home": true,
-          "kickoff_time": "2026-12-03T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
-      "captain": "N.Jackson",
-      "gameweek_points": 34,
-      "bench_points": 27,
-      "starters_played": 0,
-      "starters_playing_now": 9,
-      "starters_still_to_play": 2
-    },
-    "Manny": {
-      "played": [],
-      "playing_now": [
         {
           "player": "Silva",
           "team": "BOU",
@@ -986,28 +999,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Kinsky",
-          "team": "TOT",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "FUL",
-          "home": true,
-          "kickoff_time": "2026-12-03T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Isak",
       "gameweek_points": 33,
       "bench_points": 14,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Ben": {
       "played": [],
@@ -1235,6 +1233,20 @@
       "played": [],
       "playing_now": [
         {
+          "player": "Kinsky",
+          "team": "TOT",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "FUL",
+          "home": true,
+          "kickoff_time": "2026-12-03T20:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Calafiori",
           "team": "ARS",
           "bench": false,
@@ -1258,6 +1270,20 @@
           "opponent": "BRE",
           "home": false,
           "kickoff_time": "2026-12-02T20:15:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "Robinson",
+          "team": "FUL",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "TOT",
+          "home": false,
+          "kickoff_time": "2026-12-03T20:00:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -1417,42 +1443,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Kinsky",
-          "team": "TOT",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "FUL",
-          "home": true,
-          "kickoff_time": "2026-12-03T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Robinson",
-          "team": "FUL",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "TOT",
-          "home": false,
-          "kickoff_time": "2026-12-03T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Rogers",
       "gameweek_points": 28,
       "bench_points": 6,
       "starters_played": 0,
-      "starters_playing_now": 9,
-      "starters_still_to_play": 2
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     }
   },
   "league_insights": {
@@ -3411,6 +3408,20 @@
         "played": [],
         "playing_now": [
           {
+            "player": "Kinsky",
+            "team": "TOT",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "FUL",
+            "home": true,
+            "kickoff_time": "2026-12-03T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "De Cuyper",
             "team": "BHA",
             "bench": false,
@@ -3423,6 +3434,20 @@
             "minutes": 69,
             "points": 5,
             "counted_points": 5
+          },
+          {
+            "player": "Van Hecke",
+            "team": "TOT",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "FUL",
+            "home": true,
+            "kickoff_time": "2026-12-03T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Muharemović",
@@ -3593,42 +3618,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Kinsky",
-            "team": "TOT",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "FUL",
-            "home": true,
-            "kickoff_time": "2026-12-03T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Van Hecke",
-            "team": "TOT",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "FUL",
-            "home": true,
-            "kickoff_time": "2026-12-03T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "N.Jackson",
         "gameweek_points": 34,
         "bench_points": 27,
         "starters_played": 0,
-        "starters_playing_now": 9,
-        "starters_still_to_play": 2
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [],
       "transfer_history": [
@@ -4651,6 +4647,20 @@
         "played": [],
         "playing_now": [
           {
+            "player": "Kinsky",
+            "team": "TOT",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "FUL",
+            "home": true,
+            "kickoff_time": "2026-12-03T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Silva",
             "team": "BOU",
             "bench": false,
@@ -4847,28 +4857,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Kinsky",
-            "team": "TOT",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "FUL",
-            "home": true,
-            "kickoff_time": "2026-12-03T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Isak",
         "gameweek_points": 33,
         "bench_points": 14,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [],
       "transfer_history": [
@@ -6859,6 +6854,20 @@
         "played": [],
         "playing_now": [
           {
+            "player": "Kinsky",
+            "team": "TOT",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "FUL",
+            "home": true,
+            "kickoff_time": "2026-12-03T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Calafiori",
             "team": "ARS",
             "bench": false,
@@ -6882,6 +6891,20 @@
             "opponent": "BRE",
             "home": false,
             "kickoff_time": "2026-12-02T20:15:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "Robinson",
+            "team": "FUL",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "TOT",
+            "home": false,
+            "kickoff_time": "2026-12-03T20:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -7041,42 +7064,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Kinsky",
-            "team": "TOT",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "FUL",
-            "home": true,
-            "kickoff_time": "2026-12-03T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Robinson",
-            "team": "FUL",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "TOT",
-            "home": false,
-            "kickoff_time": "2026-12-03T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Rogers",
         "gameweek_points": 28,
         "bench_points": 6,
         "starters_played": 0,
-        "starters_playing_now": 9,
-        "starters_still_to_play": 2
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [],
       "transfer_history": [
