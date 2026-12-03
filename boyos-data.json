@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-03T20:00:56.729Z",
+  "generated_at": "2026-12-03T20:05:24.251Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 63,
       "total_points": 801,
-      "overall_rank": 495003,
+      "overall_rank": 511087,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 34,
       "transfer_cost": 0,
       "net_gameweek_points": 34,
-      "total_points": 723,
-      "overall_rank": 3021817,
+      "total_points": 725,
+      "overall_rank": 2959162,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 33,
       "transfer_cost": 0,
       "net_gameweek_points": 33,
-      "total_points": 707,
-      "overall_rank": 3753122,
+      "total_points": 708,
+      "overall_rank": 3732041,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 45,
       "total_points": 705,
-      "overall_rank": 3841210,
+      "overall_rank": 3866391,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -334,8 +334,8 @@
       "gameweek_points": 28,
       "transfer_cost": 0,
       "net_gameweek_points": 28,
-      "total_points": 639,
-      "overall_rank": 6801632,
+      "total_points": 641,
+      "overall_rank": 6739778,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -576,9 +576,9 @@
           "opponent": "FUL",
           "home": true,
           "kickoff_time": "2026-12-03T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 4,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "De Cuyper",
@@ -604,9 +604,9 @@
           "opponent": "FUL",
           "home": true,
           "kickoff_time": "2026-12-03T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 4,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Muharemović",
@@ -798,9 +798,9 @@
           "opponent": "FUL",
           "home": true,
           "kickoff_time": "2026-12-03T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 4,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Silva",
@@ -1242,9 +1242,9 @@
           "opponent": "FUL",
           "home": true,
           "kickoff_time": "2026-12-03T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 4,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Calafiori",
@@ -1284,9 +1284,9 @@
           "opponent": "TOT",
           "home": false,
           "kickoff_time": "2026-12-03T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 4,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Groß",
@@ -1973,7 +1973,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 801,
-      "overall_rank": 495003,
+      "overall_rank": 511087,
       "latest_gameweek": 13,
       "gameweek_points": 63,
       "transfer_cost": 0,
@@ -3385,8 +3385,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 723,
-      "overall_rank": 3021817,
+      "total_points": 725,
+      "overall_rank": 2959162,
       "latest_gameweek": 13,
       "gameweek_points": 34,
       "transfer_cost": 0,
@@ -3417,9 +3417,9 @@
             "opponent": "FUL",
             "home": true,
             "kickoff_time": "2026-12-03T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 4,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "De Cuyper",
@@ -3445,9 +3445,9 @@
             "opponent": "FUL",
             "home": true,
             "kickoff_time": "2026-12-03T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 4,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Muharemović",
@@ -4227,13 +4227,13 @@
           "player_id": 496,
           "team": "TOT",
           "position": 1,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4261,13 +4261,13 @@
           "player_id": 112,
           "team": "TOT",
           "position": 3,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4624,8 +4624,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 707,
-      "overall_rank": 3753122,
+      "total_points": 708,
+      "overall_rank": 3732041,
       "latest_gameweek": 13,
       "gameweek_points": 33,
       "transfer_cost": 0,
@@ -4656,9 +4656,9 @@
             "opponent": "FUL",
             "home": true,
             "kickoff_time": "2026-12-03T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 4,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Silva",
@@ -5410,13 +5410,13 @@
           "player_id": 496,
           "team": "TOT",
           "position": 1,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5808,7 +5808,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 705,
-      "overall_rank": 3841210,
+      "overall_rank": 3866391,
       "latest_gameweek": 13,
       "gameweek_points": 45,
       "transfer_cost": 0,
@@ -6831,8 +6831,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 639,
-      "overall_rank": 6801632,
+      "total_points": 641,
+      "overall_rank": 6739778,
       "latest_gameweek": 13,
       "gameweek_points": 28,
       "transfer_cost": 0,
@@ -6863,9 +6863,9 @@
             "opponent": "FUL",
             "home": true,
             "kickoff_time": "2026-12-03T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 4,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Calafiori",
@@ -6905,9 +6905,9 @@
             "opponent": "TOT",
             "home": false,
             "kickoff_time": "2026-12-03T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 4,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Groß",
@@ -7668,13 +7668,13 @@
           "player_id": 496,
           "team": "TOT",
           "position": 1,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7719,13 +7719,13 @@
           "player_id": 254,
           "team": "FUL",
           "position": 4,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
