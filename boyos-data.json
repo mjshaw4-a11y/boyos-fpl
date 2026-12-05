@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-05T06:50:44.197Z",
+  "generated_at": "2026-12-05T06:55:21.057Z",
   "latest_gameweek": 13,
   "events": [
     {
@@ -1574,7 +1574,7 @@
       },
       {
         "name": "Manny",
-        "value": 47.6
+        "value": 46.5
       },
       {
         "name": "Joe",
@@ -1592,7 +1592,7 @@
       },
       {
         "name": "Manny",
-        "value": 77
+        "value": 83
       },
       {
         "name": "Curlo",
@@ -5266,14 +5266,14 @@
         },
         {
           "gameweek": 11,
-          "captain": null,
-          "captain_points": null,
-          "captain_minutes": null,
-          "vice_captain": null,
-          "vice_points": null,
-          "best_starting_player": null,
-          "best_starting_points": null,
-          "captain_points_missed_vs_best_starter": null,
+          "captain": "Haaland",
+          "captain_points": 2,
+          "captain_minutes": 90,
+          "vice_captain": "Isak",
+          "vice_points": 5,
+          "best_starting_player": "Silva",
+          "best_starting_points": 8,
+          "captain_points_missed_vs_best_starter": 6,
           "chip": null
         },
         {
@@ -5318,9 +5318,9 @@
         },
         "total_bench_points": 84,
         "average_bench_points": 6.5,
-        "captain_raw_points": 70,
-        "captain_efficiency_pct_vs_best_starter": 47.6,
-        "captain_points_missed_vs_best_starter": 77,
+        "captain_raw_points": 72,
+        "captain_efficiency_pct_vs_best_starter": 46.5,
+        "captain_points_missed_vs_best_starter": 83,
         "chips_used": [
           {
             "name": "3xc",
