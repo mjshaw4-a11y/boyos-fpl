@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-05T13:50:28.815Z",
+  "generated_at": "2026-12-05T13:55:22.433Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 805,
-      "overall_rank": 525389,
+      "total_points": 806,
+      "overall_rank": 538458,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 731,
-      "overall_rank": 2950704,
+      "total_points": 732,
+      "overall_rank": 2995267,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 715,
-      "overall_rank": 3687272,
+      "total_points": 717,
+      "overall_rank": 3688510,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -321,8 +321,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 711,
-      "overall_rank": 3882735,
+      "total_points": 716,
+      "overall_rank": 3741769,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -334,8 +334,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 653,
-      "overall_rank": 6536045,
+      "total_points": 654,
+      "overall_rank": 6584217,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -354,9 +354,9 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 58,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 62,
+          "points": 2,
+          "counted_points": 2
         }
       ],
       "still_to_play": [
@@ -577,9 +577,9 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 58,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 62,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Isak",
@@ -591,7 +591,7 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 58,
+          "minutes": 62,
           "points": 2,
           "counted_points": 2
         }
@@ -800,9 +800,9 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 58,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 62,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Wirtz",
@@ -814,9 +814,9 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 58,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 62,
+          "points": 2,
+          "counted_points": 2
         }
       ],
       "still_to_play": [
@@ -1023,9 +1023,9 @@
           "opponent": "LIV",
           "home": true,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 58,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 62,
+          "points": 3,
+          "counted_points": 3
         },
         {
           "player": "Wirtz",
@@ -1037,9 +1037,9 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 58,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 62,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "A.Becker",
@@ -1051,9 +1051,9 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 58,
-          "points": 2,
-          "counted_points": 2
+          "minutes": 62,
+          "points": 3,
+          "counted_points": 3
         }
       ],
       "still_to_play": [
@@ -1246,9 +1246,9 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 58,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 62,
+          "points": 2,
+          "counted_points": 2
         }
       ],
       "still_to_play": [
@@ -1513,7 +1513,7 @@
       },
       {
         "name": "Joe",
-        "value": 30
+        "value": 28
       },
       {
         "name": "Manny",
@@ -1571,7 +1571,7 @@
     "captain_efficiency": [
       {
         "name": "Ben",
-        "value": 56.3
+        "value": 55.6
       },
       {
         "name": "Dave",
@@ -1579,29 +1579,29 @@
       },
       {
         "name": "Manny",
-        "value": 46.2
+        "value": 45.9
       },
       {
         "name": "Joe",
-        "value": 44.6
+        "value": 44.3
       },
       {
         "name": "Curlo",
-        "value": 44.1
+        "value": 43.8
       }
     ],
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 87
+        "value": 88
       },
       {
         "name": "Manny",
-        "value": 84
+        "value": 85
       },
       {
         "name": "Curlo",
-        "value": 76
+        "value": 77
       },
       {
         "name": "Dave",
@@ -1609,7 +1609,7 @@
       },
       {
         "name": "Ben",
-        "value": 66
+        "value": 68
       }
     ],
     "weekly_wins": [
@@ -2003,8 +2003,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 805,
-      "overall_rank": 525389,
+      "total_points": 806,
+      "overall_rank": 538458,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2035,9 +2035,9 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 58,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 62,
+            "points": 2,
+            "counted_points": 2
           }
         ],
         "still_to_play": [
@@ -2255,9 +2255,9 @@
           "in_minutes": 0,
           "out": "Rogers",
           "out_id": 40,
-          "out_points": 1,
-          "out_minutes": 58,
-          "gross_pl": -1,
+          "out_points": 3,
+          "out_minutes": 62,
+          "gross_pl": -3,
           "time": "2026-12-05T10:52:00.226354Z"
         }
       ],
@@ -2747,9 +2747,9 @@
           "in_minutes": 0,
           "out": "Rogers",
           "out_id": 40,
-          "out_points": 1,
-          "out_minutes": 58,
-          "gross_pl": -1,
+          "out_points": 3,
+          "out_minutes": 62,
+          "gross_pl": -3,
           "time": "2026-12-05T10:52:00.226354Z"
         }
       ],
@@ -2757,10 +2757,10 @@
         "total_transfers": 35,
         "normal_transfers": 11,
         "hit_cost": 0,
-        "gross_player_points_all": 57,
-        "gross_player_points_normal": 30,
-        "net_pl_all": 57,
-        "net_pl_normal": 30
+        "gross_player_points_all": 55,
+        "gross_player_points_normal": 28,
+        "net_pl_all": 55,
+        "net_pl_normal": 28
       },
       "captain_history": [
         {
@@ -2927,8 +2927,8 @@
           "vice_captain": "Trafford",
           "vice_points": 0,
           "best_starting_player": "Wirtz",
-          "best_starting_points": 1,
-          "captain_points_missed_vs_best_starter": 1,
+          "best_starting_points": 2,
+          "captain_points_missed_vs_best_starter": 2,
           "chip": null
         }
       ],
@@ -2950,8 +2950,8 @@
         "total_bench_points": 121,
         "average_bench_points": 8.6,
         "captain_raw_points": 70,
-        "captain_efficiency_pct_vs_best_starter": 44.6,
-        "captain_points_missed_vs_best_starter": 87,
+        "captain_efficiency_pct_vs_best_starter": 44.3,
+        "captain_points_missed_vs_best_starter": 88,
         "chips_used": [
           {
             "name": "3xc",
@@ -3131,13 +3131,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 6,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 58,
+          "minutes": 62,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3453,8 +3453,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 731,
-      "overall_rank": 2950704,
+      "total_points": 732,
+      "overall_rank": 2995267,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3485,9 +3485,9 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 58,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 62,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Isak",
@@ -3499,7 +3499,7 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 58,
+            "minutes": 62,
             "points": 2,
             "counted_points": 2
           }
@@ -4193,7 +4193,7 @@
           "captain_minutes": 0,
           "vice_captain": "N.Jackson",
           "vice_points": 0,
-          "best_starting_player": "Isak",
+          "best_starting_player": "Wirtz",
           "best_starting_points": 2,
           "captain_points_missed_vs_best_starter": 2,
           "chip": null
@@ -4393,13 +4393,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 6,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 58,
+          "minutes": 62,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4450,11 +4450,11 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 58,
+          "minutes": 62,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 0
         },
         {
           "player": "Haaland",
@@ -4715,8 +4715,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 715,
-      "overall_rank": 3687272,
+      "total_points": 717,
+      "overall_rank": 3688510,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4747,9 +4747,9 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 58,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 62,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Wirtz",
@@ -4761,9 +4761,9 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 58,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 62,
+            "points": 2,
+            "counted_points": 2
           }
         ],
         "still_to_play": [
@@ -4968,7 +4968,7 @@
           "out": "Isak",
           "out_id": 379,
           "out_points": 2,
-          "out_minutes": 58,
+          "out_minutes": 62,
           "gross_pl": -2,
           "time": "2026-12-05T07:34:10.989577Z"
         },
@@ -4977,13 +4977,13 @@
           "chip": "wildcard",
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 1,
-          "in_minutes": 58,
+          "in_points": 2,
+          "in_minutes": 62,
           "out": "Palmer",
           "out_id": 154,
-          "out_points": 0,
-          "out_minutes": 58,
-          "gross_pl": 1,
+          "out_points": 2,
+          "out_minutes": 62,
+          "gross_pl": 0,
           "time": "2026-12-05T07:34:10.989725Z"
         },
         {
@@ -4995,9 +4995,9 @@
           "in_minutes": 0,
           "out": "Rogers",
           "out_id": 40,
-          "out_points": 1,
-          "out_minutes": 58,
-          "gross_pl": -1,
+          "out_points": 3,
+          "out_minutes": 62,
+          "gross_pl": -3,
           "time": "2026-12-05T07:34:10.989835Z"
         },
         {
@@ -5334,7 +5334,7 @@
           "out": "Isak",
           "out_id": 379,
           "out_points": 2,
-          "out_minutes": 58,
+          "out_minutes": 62,
           "gross_pl": -2,
           "time": "2026-12-05T07:34:10.989577Z"
         },
@@ -5343,13 +5343,13 @@
           "chip": "wildcard",
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 1,
-          "in_minutes": 58,
+          "in_points": 2,
+          "in_minutes": 62,
           "out": "Palmer",
           "out_id": 154,
-          "out_points": 0,
-          "out_minutes": 58,
-          "gross_pl": 1,
+          "out_points": 2,
+          "out_minutes": 62,
+          "gross_pl": 0,
           "time": "2026-12-05T07:34:10.989725Z"
         },
         {
@@ -5361,9 +5361,9 @@
           "in_minutes": 0,
           "out": "Rogers",
           "out_id": 40,
-          "out_points": 1,
-          "out_minutes": 58,
-          "gross_pl": -1,
+          "out_points": 3,
+          "out_minutes": 62,
+          "gross_pl": -3,
           "time": "2026-12-05T07:34:10.989835Z"
         },
         {
@@ -5427,9 +5427,9 @@
         "total_transfers": 26,
         "normal_transfers": 11,
         "hit_cost": 4,
-        "gross_player_points_all": 25,
+        "gross_player_points_all": 22,
         "gross_player_points_normal": 28,
-        "net_pl_all": 21,
+        "net_pl_all": 18,
         "net_pl_normal": 24
       },
       "captain_history": [
@@ -5597,8 +5597,8 @@
           "vice_captain": "Calvert-Lewin",
           "vice_points": 0,
           "best_starting_player": "Szoboszlai",
-          "best_starting_points": 1,
-          "captain_points_missed_vs_best_starter": 1,
+          "best_starting_points": 2,
+          "captain_points_missed_vs_best_starter": 2,
           "chip": "wildcard"
         }
       ],
@@ -5620,8 +5620,8 @@
         "total_bench_points": 84,
         "average_bench_points": 6,
         "captain_raw_points": 72,
-        "captain_efficiency_pct_vs_best_starter": 46.2,
-        "captain_points_missed_vs_best_starter": 84,
+        "captain_efficiency_pct_vs_best_starter": 45.9,
+        "captain_points_missed_vs_best_starter": 85,
         "chips_used": [
           {
             "name": "3xc",
@@ -5818,13 +5818,13 @@
           "player_id": 368,
           "team": "LIV",
           "position": 7,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 58,
+          "minutes": 62,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5835,13 +5835,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 8,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 58,
+          "minutes": 62,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6123,8 +6123,8 @@
       "manager": "Ben Burt",
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
-      "total_points": 711,
-      "overall_rank": 3882735,
+      "total_points": 716,
+      "overall_rank": 3741769,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -6155,9 +6155,9 @@
             "opponent": "LIV",
             "home": true,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 58,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 62,
+            "points": 3,
+            "counted_points": 3
           },
           {
             "player": "Wirtz",
@@ -6169,9 +6169,9 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 58,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 62,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "A.Becker",
@@ -6183,9 +6183,9 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 58,
-            "points": 2,
-            "counted_points": 2
+            "minutes": 62,
+            "points": 3,
+            "counted_points": 3
           }
         ],
         "still_to_play": [
@@ -6376,7 +6376,7 @@
           "out": "Isak",
           "out_id": 379,
           "out_points": 2,
-          "out_minutes": 58,
+          "out_minutes": 62,
           "gross_pl": -2,
           "time": "2026-12-05T08:13:54.261684Z"
         },
@@ -6546,7 +6546,7 @@
           "out": "Isak",
           "out_id": 379,
           "out_points": 2,
-          "out_minutes": 58,
+          "out_minutes": 62,
           "gross_pl": -2,
           "time": "2026-12-05T08:13:54.261684Z"
         },
@@ -6727,8 +6727,8 @@
           "vice_captain": "Haaland",
           "vice_points": 0,
           "best_starting_player": "Rogers",
-          "best_starting_points": 1,
-          "captain_points_missed_vs_best_starter": 1,
+          "best_starting_points": 3,
+          "captain_points_missed_vs_best_starter": 3,
           "chip": "bboost"
         }
       ],
@@ -6750,8 +6750,8 @@
         "total_bench_points": 110,
         "average_bench_points": 8.5,
         "captain_raw_points": 85,
-        "captain_efficiency_pct_vs_best_starter": 56.3,
-        "captain_points_missed_vs_best_starter": 66,
+        "captain_efficiency_pct_vs_best_starter": 55.6,
+        "captain_points_missed_vs_best_starter": 68,
         "chips_used": [
           {
             "name": "bboost",
@@ -6766,17 +6766,17 @@
           "player_id": 350,
           "team": "LIV",
           "position": 12,
-          "raw_points": 2,
+          "raw_points": 3,
           "multiplier": 1,
-          "counted_points": 2,
+          "counted_points": 3,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 58,
+          "minutes": 62,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 0
         },
         {
           "player": "O'Nien",
@@ -6904,16 +6904,16 @@
           "player_id": 40,
           "team": "CHE",
           "position": 5,
-          "raw_points": 1,
+          "raw_points": 3,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 3,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 58,
+          "minutes": 62,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         },
         {
@@ -6955,13 +6955,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 8,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 58,
+          "minutes": 62,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7023,17 +7023,17 @@
           "player_id": 350,
           "team": "LIV",
           "position": 12,
-          "raw_points": 2,
+          "raw_points": 3,
           "multiplier": 1,
-          "counted_points": 2,
+          "counted_points": 3,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 58,
+          "minutes": 62,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 0
         },
         {
           "player": "O'Nien",
@@ -7233,8 +7233,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 653,
-      "overall_rank": 6536045,
+      "total_points": 654,
+      "overall_rank": 6584217,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -7265,9 +7265,9 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 58,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 62,
+            "points": 2,
+            "counted_points": 2
           }
         ],
         "still_to_play": [
@@ -7523,13 +7523,13 @@
           "chip": "freehit",
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 1,
-          "in_minutes": 58,
+          "in_points": 2,
+          "in_minutes": 62,
           "out": "Groß",
           "out_id": 124,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 2,
           "time": "2026-12-04T18:43:34.562671Z"
         },
         {
@@ -7555,9 +7555,9 @@
           "in_minutes": 0,
           "out": "Rogers",
           "out_id": 40,
-          "out_points": 1,
-          "out_minutes": 58,
-          "gross_pl": -1,
+          "out_points": 3,
+          "out_minutes": 62,
+          "gross_pl": -3,
           "time": "2026-12-04T18:43:34.562877Z"
         },
         {
@@ -7569,9 +7569,9 @@
           "in_minutes": 0,
           "out": "Barcola",
           "out_id": 627,
-          "out_points": 0,
-          "out_minutes": 58,
-          "gross_pl": 0,
+          "out_points": -2,
+          "out_minutes": 59,
+          "gross_pl": 2,
           "time": "2026-12-04T18:43:34.562975Z"
         },
         {
@@ -8043,13 +8043,13 @@
           "chip": "freehit",
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 1,
-          "in_minutes": 58,
+          "in_points": 2,
+          "in_minutes": 62,
           "out": "Groß",
           "out_id": 124,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 2,
           "time": "2026-12-04T18:43:34.562671Z"
         },
         {
@@ -8075,9 +8075,9 @@
           "in_minutes": 0,
           "out": "Rogers",
           "out_id": 40,
-          "out_points": 1,
-          "out_minutes": 58,
-          "gross_pl": -1,
+          "out_points": 3,
+          "out_minutes": 62,
+          "gross_pl": -3,
           "time": "2026-12-04T18:43:34.562877Z"
         },
         {
@@ -8089,9 +8089,9 @@
           "in_minutes": 0,
           "out": "Barcola",
           "out_id": 627,
-          "out_points": 0,
-          "out_minutes": 58,
-          "gross_pl": 0,
+          "out_points": -2,
+          "out_minutes": 59,
+          "gross_pl": 2,
           "time": "2026-12-04T18:43:34.562975Z"
         },
         {
@@ -8197,9 +8197,9 @@
         "total_transfers": 37,
         "normal_transfers": 12,
         "hit_cost": 8,
-        "gross_player_points_all": 7,
+        "gross_player_points_all": 8,
         "gross_player_points_normal": 17,
-        "net_pl_all": -1,
+        "net_pl_all": 0,
         "net_pl_normal": 9
       },
       "captain_history": [
@@ -8367,8 +8367,8 @@
           "vice_captain": "Haaland",
           "vice_points": 0,
           "best_starting_player": "Wirtz",
-          "best_starting_points": 1,
-          "captain_points_missed_vs_best_starter": 1,
+          "best_starting_points": 2,
+          "captain_points_missed_vs_best_starter": 2,
           "chip": "freehit"
         }
       ],
@@ -8390,8 +8390,8 @@
         "total_bench_points": 125,
         "average_bench_points": 8.9,
         "captain_raw_points": 60,
-        "captain_efficiency_pct_vs_best_starter": 44.1,
-        "captain_points_missed_vs_best_starter": 76,
+        "captain_efficiency_pct_vs_best_starter": 43.8,
+        "captain_points_missed_vs_best_starter": 77,
         "chips_used": [
           {
             "name": "wildcard",
@@ -8549,13 +8549,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 5,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 58,
+          "minutes": 62,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
