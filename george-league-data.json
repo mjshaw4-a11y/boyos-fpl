@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-05T21:15:28.443Z",
+  "generated_at": "2026-12-05T21:20:31.301Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 861,
-      "overall_rank": 340187,
+      "total_points": 859,
+      "overall_rank": 332334,
       "previous_league_rank": 2,
       "rank_change": 1
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 858,
-      "overall_rank": 374123,
+      "total_points": 856,
+      "overall_rank": 365681,
       "previous_league_rank": 1,
       "rank_change": -1
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 721,
-      "overall_rank": 5080430,
+      "total_points": 719,
+      "overall_rank": 5108826,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -688,8 +688,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 861,
-      "overall_rank": 340187,
+      "total_points": 859,
+      "overall_rank": 332334,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2047,7 +2047,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 55,
+          "minutes": 59,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -2274,8 +2274,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 858,
-      "overall_rank": 374123,
+      "total_points": 856,
+      "overall_rank": 365681,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2290,7 +2290,7 @@
       "vice_captain": {
         "player": "Haaland",
         "raw_points": 8,
-        "minutes": 55
+        "minutes": 59
       },
       "active_chip": null,
       "transfers": [],
@@ -2881,7 +2881,7 @@
           "captain_minutes": 90,
           "vice_captain": "Haaland",
           "vice_points": 8,
-          "vice_minutes": 55,
+          "vice_minutes": 59,
           "best_starting_player": "Haaland",
           "best_starting_points": 8,
           "captain_points_missed_vs_best_starter": 6,
@@ -3126,7 +3126,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 55,
+          "minutes": 59,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -3385,8 +3385,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 721,
-      "overall_rank": 5080430,
+      "total_points": 719,
+      "overall_rank": 5108826,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3401,7 +3401,7 @@
       "vice_captain": {
         "player": "Haaland",
         "raw_points": 8,
-        "minutes": 55
+        "minutes": 59
       },
       "active_chip": "freehit",
       "transfers": [
@@ -4690,7 +4690,7 @@
           "captain_minutes": 90,
           "vice_captain": "Haaland",
           "vice_points": 8,
-          "vice_minutes": 55,
+          "vice_minutes": 59,
           "best_starting_player": "B.Fernandes",
           "best_starting_points": 16,
           "captain_points_missed_vs_best_starter": 3,
@@ -4951,7 +4951,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 55,
+          "minutes": 59,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
