@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-05T17:20:29.656Z",
+  "generated_at": "2026-12-05T17:25:29.959Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 850,
-      "overall_rank": 223647,
+      "overall_rank": 223614,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 837,
-      "overall_rank": 359850,
+      "overall_rank": 359793,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 706,
-      "overall_rank": 4819361,
+      "overall_rank": 4817569,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -689,7 +689,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 850,
-      "overall_rank": 223647,
+      "overall_rank": 223614,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1800,7 +1800,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 837,
-      "overall_rank": 359850,
+      "overall_rank": 359793,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3110,7 +3110,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 40,
+          "minutes": 45,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3386,7 +3386,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 706,
-      "overall_rank": 4819361,
+      "overall_rank": 4817569,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3494,13 +3494,13 @@
           "chip": "freehit",
           "in": "Cunha",
           "in_id": 428,
-          "in_points": 14,
-          "in_minutes": 40,
+          "in_points": 13,
+          "in_minutes": 45,
           "out": "Barcola",
           "out_id": 627,
           "out_points": -2,
           "out_minutes": 59,
-          "gross_pl": 16,
+          "gross_pl": 15,
           "time": "2026-12-04T18:43:34.562975Z"
         },
         {
@@ -3568,9 +3568,9 @@
           "in_minutes": 0,
           "out": "Cunha",
           "out_id": 428,
-          "out_points": 14,
-          "out_minutes": 40,
-          "gross_pl": -14,
+          "out_points": 13,
+          "out_minutes": 45,
+          "gross_pl": -13,
           "time": "2026-12-04T19:39:56.153397Z"
         },
         {
@@ -3593,7 +3593,7 @@
           "in": "B.Fernandes",
           "in_id": 426,
           "in_points": 15,
-          "in_minutes": 40,
+          "in_minutes": 45,
           "out": "Gibbs-White",
           "out_id": 480,
           "out_points": 0,
@@ -4014,13 +4014,13 @@
           "chip": "freehit",
           "in": "Cunha",
           "in_id": 428,
-          "in_points": 14,
-          "in_minutes": 40,
+          "in_points": 13,
+          "in_minutes": 45,
           "out": "Barcola",
           "out_id": 627,
           "out_points": -2,
           "out_minutes": 59,
-          "gross_pl": 16,
+          "gross_pl": 15,
           "time": "2026-12-04T18:43:34.562975Z"
         },
         {
@@ -4088,9 +4088,9 @@
           "in_minutes": 0,
           "out": "Cunha",
           "out_id": 428,
-          "out_points": 14,
-          "out_minutes": 40,
-          "gross_pl": -14,
+          "out_points": 13,
+          "out_minutes": 45,
+          "gross_pl": -13,
           "time": "2026-12-04T19:39:56.153397Z"
         },
         {
@@ -4113,7 +4113,7 @@
           "in": "B.Fernandes",
           "in_id": 426,
           "in_points": 15,
-          "in_minutes": 40,
+          "in_minutes": 45,
           "out": "Gibbs-White",
           "out_id": 480,
           "out_points": 0,
@@ -4374,7 +4374,7 @@
               {
                 "in": "Cunha",
                 "out": "Barcola",
-                "gross_pl": 16
+                "gross_pl": 15
               },
               {
                 "in": "Steele",
@@ -4399,7 +4399,7 @@
               {
                 "in": "Gibbs-White",
                 "out": "Cunha",
-                "gross_pl": -14
+                "gross_pl": -13
               },
               {
                 "in": "Thiaw",
@@ -4919,7 +4919,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 40,
+          "minutes": 45,
           "goals": 1,
           "assists": 2,
           "clean_sheets": 0,
