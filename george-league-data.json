@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-05T19:10:30.391Z",
+  "generated_at": "2026-12-05T19:15:32.123Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 850,
-      "overall_rank": 328894,
+      "overall_rank": 328895,
       "previous_league_rank": 1,
       "rank_change": -1
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 713,
-      "overall_rank": 4884373,
+      "overall_rank": 4884367,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -1821,7 +1821,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 80,
+          "minutes": 84,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -1951,7 +1951,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 80,
+          "minutes": 84,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -2063,7 +2063,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 80,
+          "minutes": 84,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -2275,7 +2275,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 850,
-      "overall_rank": 328894,
+      "overall_rank": 328895,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3386,7 +3386,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 713,
-      "overall_rank": 4884373,
+      "overall_rank": 4884367,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3457,7 +3457,7 @@
           "out": "Groß",
           "out_id": 124,
           "out_points": 3,
-          "out_minutes": 80,
+          "out_minutes": 84,
           "gross_pl": -1,
           "time": "2026-12-04T18:43:34.562671Z"
         },
@@ -3565,7 +3565,7 @@
           "in": "Gibbs-White",
           "in_id": 480,
           "in_points": 3,
-          "in_minutes": 80,
+          "in_minutes": 84,
           "out": "Cunha",
           "out_id": 428,
           "out_points": 14,
@@ -3597,7 +3597,7 @@
           "out": "Gibbs-White",
           "out_id": 480,
           "out_points": 3,
-          "out_minutes": 80,
+          "out_minutes": 84,
           "gross_pl": 13,
           "time": "2026-12-04T23:20:48.059911Z"
         }
@@ -3977,7 +3977,7 @@
           "out": "Groß",
           "out_id": 124,
           "out_points": 3,
-          "out_minutes": 80,
+          "out_minutes": 84,
           "gross_pl": -1,
           "time": "2026-12-04T18:43:34.562671Z"
         },
@@ -4085,7 +4085,7 @@
           "in": "Gibbs-White",
           "in_id": 480,
           "in_points": 3,
-          "in_minutes": 80,
+          "in_minutes": 84,
           "out": "Cunha",
           "out_id": 428,
           "out_points": 14,
@@ -4117,7 +4117,7 @@
           "out": "Gibbs-White",
           "out_id": 480,
           "out_points": 3,
-          "out_minutes": 80,
+          "out_minutes": 84,
           "gross_pl": 13,
           "time": "2026-12-04T23:20:48.059911Z"
         }
