@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-05T19:55:22.066Z",
+  "generated_at": "2026-12-05T20:00:51.189Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 853,
-      "overall_rank": 306658,
+      "overall_rank": 306657,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 757,
-      "overall_rank": 2924932,
+      "overall_rank": 2924931,
       "previous_boyos_rank": 4,
       "rank_change": 2
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 755,
-      "overall_rank": 3010530,
+      "overall_rank": 3010529,
       "previous_boyos_rank": 2,
       "rank_change": -1
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 747,
-      "overall_rank": 3353434,
+      "overall_rank": 3353433,
       "previous_boyos_rank": 3,
       "rank_change": -1
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 713,
-      "overall_rank": 4905585,
+      "overall_rank": 4905584,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -357,6 +357,20 @@
           "minutes": 90,
           "points": 2,
           "counted_points": 2
+        },
+        {
+          "player": "Gvardiol",
+          "team": "MCI",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "BRE",
+          "home": false,
+          "kickoff_time": "2026-12-05T20:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "De Cuyper",
@@ -457,6 +471,20 @@
           "counted_points": 1
         },
         {
+          "player": "Haaland",
+          "team": "MCI",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "BRE",
+          "home": false,
+          "kickoff_time": "2026-12-05T20:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Verbruggen",
           "team": "BHA",
           "bench": true,
@@ -469,23 +497,23 @@
           "minutes": 90,
           "points": 9,
           "counted_points": 0
-        }
-      ],
-      "still_to_play": [
+        },
         {
-          "player": "Gvardiol",
+          "player": "Cherki",
           "team": "MCI",
-          "bench": false,
+          "bench": true,
           "captain": false,
           "vice_captain": false,
-          "status": "to_play",
+          "status": "playing",
           "opponent": "BRE",
           "home": false,
           "kickoff_time": "2026-12-05T20:00:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
-        },
+        }
+      ],
+      "still_to_play": [
         {
           "player": "Mykolenko",
           "team": "EVE",
@@ -496,34 +524,6 @@
           "opponent": "FUL",
           "home": true,
           "kickoff_time": "2026-12-06T14:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Haaland",
-          "team": "MCI",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "BRE",
-          "home": false,
-          "kickoff_time": "2026-12-05T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Cherki",
-          "team": "MCI",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "BRE",
-          "home": false,
-          "kickoff_time": "2026-12-05T20:00:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -561,8 +561,8 @@
       "gameweek_points": 0,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 8,
-      "starters_still_to_play": 3
+      "starters_playing_now": 10,
+      "starters_still_to_play": 1
     },
     "Ben": {
       "played": [],
@@ -650,6 +650,20 @@
           "minutes": 82,
           "points": 2,
           "counted_points": 2
+        },
+        {
+          "player": "Haaland",
+          "team": "MCI",
+          "bench": false,
+          "captain": false,
+          "vice_captain": true,
+          "status": "playing",
+          "opponent": "BRE",
+          "home": false,
+          "kickoff_time": "2026-12-05T20:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "N.Jackson",
@@ -752,20 +766,6 @@
           "counted_points": 0
         },
         {
-          "player": "Haaland",
-          "team": "MCI",
-          "bench": false,
-          "captain": false,
-          "vice_captain": true,
-          "status": "to_play",
-          "opponent": "BRE",
-          "home": false,
-          "kickoff_time": "2026-12-05T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "O'Nien",
           "team": "SUN",
           "bench": true,
@@ -784,8 +784,8 @@
       "gameweek_points": 0,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 8,
-      "starters_still_to_play": 3
+      "starters_playing_now": 9,
+      "starters_still_to_play": 2
     },
     "Dave": {
       "played": [],
@@ -889,6 +889,20 @@
           "counted_points": 2
         },
         {
+          "player": "Haaland",
+          "team": "MCI",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "BRE",
+          "home": false,
+          "kickoff_time": "2026-12-05T20:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "N.Jackson",
           "team": "AVL",
           "bench": false,
@@ -947,20 +961,6 @@
           "counted_points": 0
         },
         {
-          "player": "Haaland",
-          "team": "MCI",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "BRE",
-          "home": false,
-          "kickoff_time": "2026-12-05T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Kinsky",
           "team": "TOT",
           "bench": true,
@@ -1007,8 +1007,8 @@
       "gameweek_points": 0,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 8,
-      "starters_still_to_play": 3
+      "starters_playing_now": 9,
+      "starters_still_to_play": 2
     },
     "Manny": {
       "played": [],
@@ -1098,6 +1098,20 @@
           "counted_points": 2
         },
         {
+          "player": "Haaland",
+          "team": "MCI",
+          "bench": false,
+          "captain": true,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "BRE",
+          "home": false,
+          "kickoff_time": "2026-12-05T20:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "N.Jackson",
           "team": "AVL",
           "bench": false,
@@ -1138,6 +1152,20 @@
           "minutes": 90,
           "points": 3,
           "counted_points": 0
+        },
+        {
+          "player": "Ajer",
+          "team": "BRE",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MCI",
+          "home": true,
+          "kickoff_time": "2026-12-05T20:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         }
       ],
       "still_to_play": [
@@ -1170,20 +1198,6 @@
           "counted_points": 0
         },
         {
-          "player": "Haaland",
-          "team": "MCI",
-          "bench": false,
-          "captain": true,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "BRE",
-          "home": false,
-          "kickoff_time": "2026-12-05T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Kinsky",
           "team": "TOT",
           "bench": true,
@@ -1210,28 +1224,14 @@
           "minutes": 0,
           "points": 0,
           "counted_points": 0
-        },
-        {
-          "player": "Ajer",
-          "team": "BRE",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MCI",
-          "home": true,
-          "kickoff_time": "2026-12-05T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
         }
       ],
       "captain": "Haaland",
       "gameweek_points": 0,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 8,
-      "starters_still_to_play": 3
+      "starters_playing_now": 9,
+      "starters_still_to_play": 2
     },
     "Curlo": {
       "played": [],
@@ -1349,6 +1349,20 @@
           "counted_points": 2
         },
         {
+          "player": "Haaland",
+          "team": "MCI",
+          "bench": false,
+          "captain": false,
+          "vice_captain": true,
+          "status": "playing",
+          "opponent": "BRE",
+          "home": false,
+          "kickoff_time": "2026-12-05T20:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Calvert-Lewin",
           "team": "LEE",
           "bench": false,
@@ -1421,20 +1435,6 @@
           "counted_points": 0
         },
         {
-          "player": "Haaland",
-          "team": "MCI",
-          "bench": false,
-          "captain": false,
-          "vice_captain": true,
-          "status": "to_play",
-          "opponent": "BRE",
-          "home": false,
-          "kickoff_time": "2026-12-05T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Thiaw",
           "team": "NEW",
           "bench": true,
@@ -1453,8 +1453,8 @@
       "gameweek_points": 0,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 9,
-      "starters_still_to_play": 2
+      "starters_playing_now": 10,
+      "starters_still_to_play": 1
     }
   },
   "league_insights": {
@@ -2004,7 +2004,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 853,
-      "overall_rank": 306658,
+      "overall_rank": 306657,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2038,6 +2038,20 @@
             "minutes": 90,
             "points": 2,
             "counted_points": 2
+          },
+          {
+            "player": "Gvardiol",
+            "team": "MCI",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "BRE",
+            "home": false,
+            "kickoff_time": "2026-12-05T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "De Cuyper",
@@ -2138,6 +2152,20 @@
             "counted_points": 1
           },
           {
+            "player": "Haaland",
+            "team": "MCI",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "BRE",
+            "home": false,
+            "kickoff_time": "2026-12-05T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Verbruggen",
             "team": "BHA",
             "bench": true,
@@ -2150,23 +2178,23 @@
             "minutes": 90,
             "points": 9,
             "counted_points": 0
-          }
-        ],
-        "still_to_play": [
+          },
           {
-            "player": "Gvardiol",
+            "player": "Cherki",
             "team": "MCI",
-            "bench": false,
+            "bench": true,
             "captain": false,
             "vice_captain": false,
-            "status": "to_play",
+            "status": "playing",
             "opponent": "BRE",
             "home": false,
             "kickoff_time": "2026-12-05T20:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
-          },
+          }
+        ],
+        "still_to_play": [
           {
             "player": "Mykolenko",
             "team": "EVE",
@@ -2177,34 +2205,6 @@
             "opponent": "FUL",
             "home": true,
             "kickoff_time": "2026-12-06T14:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Haaland",
-            "team": "MCI",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "BRE",
-            "home": false,
-            "kickoff_time": "2026-12-05T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Cherki",
-            "team": "MCI",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "BRE",
-            "home": false,
-            "kickoff_time": "2026-12-05T20:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -2242,8 +2242,8 @@
         "gameweek_points": 0,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 8,
-        "starters_still_to_play": 3
+        "starters_playing_now": 10,
+        "starters_still_to_play": 1
       },
       "transfers": [
         {
@@ -3454,7 +3454,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 757,
-      "overall_rank": 2924932,
+      "overall_rank": 2924931,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3560,6 +3560,20 @@
             "counted_points": 2
           },
           {
+            "player": "Haaland",
+            "team": "MCI",
+            "bench": false,
+            "captain": false,
+            "vice_captain": true,
+            "status": "playing",
+            "opponent": "BRE",
+            "home": false,
+            "kickoff_time": "2026-12-05T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "N.Jackson",
             "team": "AVL",
             "bench": false,
@@ -3660,20 +3674,6 @@
             "counted_points": 0
           },
           {
-            "player": "Haaland",
-            "team": "MCI",
-            "bench": false,
-            "captain": false,
-            "vice_captain": true,
-            "status": "to_play",
-            "opponent": "BRE",
-            "home": false,
-            "kickoff_time": "2026-12-05T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "O'Nien",
             "team": "SUN",
             "bench": true,
@@ -3692,8 +3692,8 @@
         "gameweek_points": 0,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 8,
-        "starters_still_to_play": 3
+        "starters_playing_now": 9,
+        "starters_still_to_play": 2
       },
       "transfers": [
         {
@@ -4564,7 +4564,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 755,
-      "overall_rank": 3010530,
+      "overall_rank": 3010529,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4684,6 +4684,20 @@
             "counted_points": 2
           },
           {
+            "player": "Haaland",
+            "team": "MCI",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "BRE",
+            "home": false,
+            "kickoff_time": "2026-12-05T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "N.Jackson",
             "team": "AVL",
             "bench": false,
@@ -4742,20 +4756,6 @@
             "counted_points": 0
           },
           {
-            "player": "Haaland",
-            "team": "MCI",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "BRE",
-            "home": false,
-            "kickoff_time": "2026-12-05T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Kinsky",
             "team": "TOT",
             "bench": true,
@@ -4802,8 +4802,8 @@
         "gameweek_points": 0,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 8,
-        "starters_still_to_play": 3
+        "starters_playing_now": 9,
+        "starters_still_to_play": 2
       },
       "transfers": [],
       "transfer_history": [
@@ -5826,7 +5826,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 747,
-      "overall_rank": 3353434,
+      "overall_rank": 3353433,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5932,6 +5932,20 @@
             "counted_points": 2
           },
           {
+            "player": "Haaland",
+            "team": "MCI",
+            "bench": false,
+            "captain": true,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "BRE",
+            "home": false,
+            "kickoff_time": "2026-12-05T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "N.Jackson",
             "team": "AVL",
             "bench": false,
@@ -5972,6 +5986,20 @@
             "minutes": 90,
             "points": 3,
             "counted_points": 0
+          },
+          {
+            "player": "Ajer",
+            "team": "BRE",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MCI",
+            "home": true,
+            "kickoff_time": "2026-12-05T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           }
         ],
         "still_to_play": [
@@ -6004,20 +6032,6 @@
             "counted_points": 0
           },
           {
-            "player": "Haaland",
-            "team": "MCI",
-            "bench": false,
-            "captain": true,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "BRE",
-            "home": false,
-            "kickoff_time": "2026-12-05T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Kinsky",
             "team": "TOT",
             "bench": true,
@@ -6044,28 +6058,14 @@
             "minutes": 0,
             "points": 0,
             "counted_points": 0
-          },
-          {
-            "player": "Ajer",
-            "team": "BRE",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MCI",
-            "home": true,
-            "kickoff_time": "2026-12-05T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
           }
         ],
         "captain": "Haaland",
         "gameweek_points": 0,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 8,
-        "starters_still_to_play": 3
+        "starters_playing_now": 9,
+        "starters_still_to_play": 2
       },
       "transfers": [
         {
@@ -7234,7 +7234,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 713,
-      "overall_rank": 4905585,
+      "overall_rank": 4905584,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -7368,6 +7368,20 @@
             "counted_points": 2
           },
           {
+            "player": "Haaland",
+            "team": "MCI",
+            "bench": false,
+            "captain": false,
+            "vice_captain": true,
+            "status": "playing",
+            "opponent": "BRE",
+            "home": false,
+            "kickoff_time": "2026-12-05T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Calvert-Lewin",
             "team": "LEE",
             "bench": false,
@@ -7440,20 +7454,6 @@
             "counted_points": 0
           },
           {
-            "player": "Haaland",
-            "team": "MCI",
-            "bench": false,
-            "captain": false,
-            "vice_captain": true,
-            "status": "to_play",
-            "opponent": "BRE",
-            "home": false,
-            "kickoff_time": "2026-12-05T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Thiaw",
             "team": "NEW",
             "bench": true,
@@ -7472,8 +7472,8 @@
         "gameweek_points": 0,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 9,
-        "starters_still_to_play": 2
+        "starters_playing_now": 10,
+        "starters_still_to_play": 1
       },
       "transfers": [
         {
