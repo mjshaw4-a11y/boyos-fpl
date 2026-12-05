@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-05T20:45:31.628Z",
+  "generated_at": "2026-12-05T20:50:28.563Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 854,
-      "overall_rank": 311155,
+      "total_points": 861,
+      "overall_rank": 340161,
       "previous_league_rank": 2,
       "rank_change": 1
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 851,
-      "overall_rank": 342307,
+      "total_points": 858,
+      "overall_rank": 374069,
       "previous_league_rank": 1,
       "rank_change": -1
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 714,
-      "overall_rank": 4952786,
+      "total_points": 721,
+      "overall_rank": 5078659,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -388,7 +388,7 @@
     "captain_efficiency": [
       {
         "name": "George",
-        "value": 56.9
+        "value": 54.8
       },
       {
         "name": "Joe",
@@ -410,7 +410,7 @@
       },
       {
         "name": "George",
-        "value": 69
+        "value": 75
       }
     ],
     "weekly_wins": [
@@ -688,8 +688,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 854,
-      "overall_rank": 311155,
+      "total_points": 861,
+      "overall_rank": 340161,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2041,17 +2041,17 @@
           "player": "Haaland",
           "player_id": 411,
           "position": 11,
-          "raw_points": 1,
+          "raw_points": 8,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 8,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 43,
-          "goals": 0,
+          "minutes": 45,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "player": "Verbruggen",
@@ -2274,8 +2274,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 851,
-      "overall_rank": 342307,
+      "total_points": 858,
+      "overall_rank": 374069,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2289,8 +2289,8 @@
       },
       "vice_captain": {
         "player": "Haaland",
-        "raw_points": 1,
-        "minutes": 43
+        "raw_points": 8,
+        "minutes": 45
       },
       "active_chip": null,
       "transfers": [],
@@ -2880,11 +2880,11 @@
           "captain_points": 2,
           "captain_minutes": 90,
           "vice_captain": "Haaland",
-          "vice_points": 1,
-          "vice_minutes": 43,
-          "best_starting_player": "Tavernier",
-          "best_starting_points": 2,
-          "captain_points_missed_vs_best_starter": 0,
+          "vice_points": 8,
+          "vice_minutes": 45,
+          "best_starting_player": "Haaland",
+          "best_starting_points": 8,
+          "captain_points_missed_vs_best_starter": 6,
           "chip": null
         }
       ],
@@ -2906,8 +2906,8 @@
         "total_bench_points": 173,
         "average_bench_points": 12.4,
         "captain_raw_points": 91,
-        "captain_efficiency_pct_vs_best_starter": 56.9,
-        "captain_points_missed_vs_best_starter": 69,
+        "captain_efficiency_pct_vs_best_starter": 54.8,
+        "captain_points_missed_vs_best_starter": 75,
         "chips_used": [
           {
             "name": "3xc",
@@ -3120,17 +3120,17 @@
           "player": "Haaland",
           "player_id": 411,
           "position": 9,
-          "raw_points": 1,
+          "raw_points": 8,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 8,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 43,
-          "goals": 0,
+          "minutes": 45,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "player": "N.Jackson",
@@ -3385,8 +3385,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 714,
-      "overall_rank": 4952786,
+      "total_points": 721,
+      "overall_rank": 5078659,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3400,8 +3400,8 @@
       },
       "vice_captain": {
         "player": "Haaland",
-        "raw_points": 1,
-        "minutes": 43
+        "raw_points": 8,
+        "minutes": 45
       },
       "active_chip": "freehit",
       "transfers": [
@@ -4689,8 +4689,8 @@
           "captain_points": 13,
           "captain_minutes": 90,
           "vice_captain": "Haaland",
-          "vice_points": 1,
-          "vice_minutes": 43,
+          "vice_points": 8,
+          "vice_minutes": 45,
           "best_starting_player": "B.Fernandes",
           "best_starting_points": 16,
           "captain_points_missed_vs_best_starter": 3,
@@ -4945,17 +4945,17 @@
           "player": "Haaland",
           "player_id": 411,
           "position": 10,
-          "raw_points": 1,
+          "raw_points": 8,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 8,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 43,
-          "goals": 0,
+          "minutes": 45,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "player": "Calvert-Lewin",
