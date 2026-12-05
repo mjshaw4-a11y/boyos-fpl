@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-05T18:00:54.363Z",
+  "generated_at": "2026-12-05T18:05:21.538Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 850,
-      "overall_rank": 254892,
+      "overall_rank": 265267,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 848,
-      "overall_rank": 276713,
+      "total_points": 846,
+      "overall_rank": 309030,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 708,
-      "overall_rank": 4852091,
+      "overall_rank": 4911872,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -689,7 +689,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 850,
-      "overall_rank": 254892,
+      "overall_rank": 265267,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1799,8 +1799,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 848,
-      "overall_rank": 276713,
+      "total_points": 846,
+      "overall_rank": 309030,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2932,7 +2932,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 28,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3030,7 +3030,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 28,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3056,17 +3056,17 @@
           "player": "Gibbs-White",
           "player_id": 480,
           "position": 5,
-          "raw_points": 3,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 3,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 28,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 2
+          "bonus": 0
         },
         {
           "player": "Wirtz",
@@ -3110,7 +3110,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 61,
+          "minutes": 65,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -3174,7 +3174,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 28,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3386,7 +3386,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 708,
-      "overall_rank": 4852091,
+      "overall_rank": 4911872,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3456,9 +3456,9 @@
           "in_minutes": 82,
           "out": "Groß",
           "out_id": 124,
-          "out_points": 1,
-          "out_minutes": 28,
-          "gross_pl": 1,
+          "out_points": 4,
+          "out_minutes": 33,
+          "gross_pl": -2,
           "time": "2026-12-04T18:43:34.562671Z"
         },
         {
@@ -3495,7 +3495,7 @@
           "in": "Cunha",
           "in_id": 428,
           "in_points": 14,
-          "in_minutes": 61,
+          "in_minutes": 65,
           "out": "Barcola",
           "out_id": 627,
           "out_points": -2,
@@ -3551,11 +3551,11 @@
           "in": "De Cuyper",
           "in_id": 115,
           "in_points": 1,
-          "in_minutes": 28,
+          "in_minutes": 33,
           "out": "N.Williams",
           "out_id": 469,
           "out_points": 1,
-          "out_minutes": 28,
+          "out_minutes": 33,
           "gross_pl": 0,
           "time": "2026-12-04T18:43:34.563586Z"
         },
@@ -3564,13 +3564,13 @@
           "chip": "freehit",
           "in": "Gibbs-White",
           "in_id": 480,
-          "in_points": 3,
-          "in_minutes": 28,
+          "in_points": 1,
+          "in_minutes": 33,
           "out": "Cunha",
           "out_id": 428,
           "out_points": 14,
-          "out_minutes": 61,
-          "gross_pl": -11,
+          "out_minutes": 65,
+          "gross_pl": -13,
           "time": "2026-12-04T19:39:56.153397Z"
         },
         {
@@ -3593,12 +3593,12 @@
           "in": "B.Fernandes",
           "in_id": 426,
           "in_points": 16,
-          "in_minutes": 61,
+          "in_minutes": 65,
           "out": "Gibbs-White",
           "out_id": 480,
-          "out_points": 3,
-          "out_minutes": 28,
-          "gross_pl": 13,
+          "out_points": 1,
+          "out_minutes": 33,
+          "gross_pl": 15,
           "time": "2026-12-04T23:20:48.059911Z"
         }
       ],
@@ -3976,9 +3976,9 @@
           "in_minutes": 82,
           "out": "Groß",
           "out_id": 124,
-          "out_points": 1,
-          "out_minutes": 28,
-          "gross_pl": 1,
+          "out_points": 4,
+          "out_minutes": 33,
+          "gross_pl": -2,
           "time": "2026-12-04T18:43:34.562671Z"
         },
         {
@@ -4015,7 +4015,7 @@
           "in": "Cunha",
           "in_id": 428,
           "in_points": 14,
-          "in_minutes": 61,
+          "in_minutes": 65,
           "out": "Barcola",
           "out_id": 627,
           "out_points": -2,
@@ -4071,11 +4071,11 @@
           "in": "De Cuyper",
           "in_id": 115,
           "in_points": 1,
-          "in_minutes": 28,
+          "in_minutes": 33,
           "out": "N.Williams",
           "out_id": 469,
           "out_points": 1,
-          "out_minutes": 28,
+          "out_minutes": 33,
           "gross_pl": 0,
           "time": "2026-12-04T18:43:34.563586Z"
         },
@@ -4084,13 +4084,13 @@
           "chip": "freehit",
           "in": "Gibbs-White",
           "in_id": 480,
-          "in_points": 3,
-          "in_minutes": 28,
+          "in_points": 1,
+          "in_minutes": 33,
           "out": "Cunha",
           "out_id": 428,
           "out_points": 14,
-          "out_minutes": 61,
-          "gross_pl": -11,
+          "out_minutes": 65,
+          "gross_pl": -13,
           "time": "2026-12-04T19:39:56.153397Z"
         },
         {
@@ -4113,12 +4113,12 @@
           "in": "B.Fernandes",
           "in_id": 426,
           "in_points": 16,
-          "in_minutes": 61,
+          "in_minutes": 65,
           "out": "Gibbs-White",
           "out_id": 480,
-          "out_points": 3,
-          "out_minutes": 28,
-          "gross_pl": 13,
+          "out_points": 1,
+          "out_minutes": 33,
+          "gross_pl": 15,
           "time": "2026-12-04T23:20:48.059911Z"
         }
       ],
@@ -4338,8 +4338,8 @@
             "count": 14,
             "chip": "freehit",
             "transfer_cost": 0,
-            "gross_pl": 27,
-            "net_pl": 27,
+            "gross_pl": 24,
+            "net_pl": 24,
             "transfers": [
               {
                 "in": "Trafford",
@@ -4359,7 +4359,7 @@
               {
                 "in": "Wirtz",
                 "out": "Groß",
-                "gross_pl": 1
+                "gross_pl": -2
               },
               {
                 "in": "Barnes",
@@ -4399,7 +4399,7 @@
               {
                 "in": "Gibbs-White",
                 "out": "Cunha",
-                "gross_pl": -11
+                "gross_pl": -13
               },
               {
                 "in": "Thiaw",
@@ -4409,16 +4409,16 @@
               {
                 "in": "B.Fernandes",
                 "out": "Gibbs-White",
-                "gross_pl": 13
+                "gross_pl": 15
               }
             ]
           }
         ],
-        "gross_player_points_all": 34,
+        "gross_player_points_all": 31,
         "gross_player_points_normal": 17,
         "hit_cost": 8,
         "hit_count_equivalent": 2,
-        "net_pl_all": 26,
+        "net_pl_all": 23,
         "net_pl_normal": 9,
         "best_normal_transfer": {
           "gameweek": 4,
@@ -4509,9 +4509,9 @@
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 34,
+        "gross_player_points": 31,
         "hit_cost": 8,
-        "net": 26
+        "net": 23
       },
       "captain_history": [
         {
@@ -4839,7 +4839,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 28,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4919,7 +4919,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 61,
+          "minutes": 65,
           "goals": 1,
           "assists": 2,
           "clean_sheets": 0,
