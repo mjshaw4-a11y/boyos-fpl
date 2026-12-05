@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-05T16:55:23.194Z",
+  "generated_at": "2026-12-05T17:00:55.580Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 850,
-      "overall_rank": 200682,
+      "overall_rank": 206194,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 837,
-      "overall_rank": 332757,
+      "overall_rank": 339402,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 698,
-      "overall_rank": 5108622,
+      "total_points": 700,
+      "overall_rank": 5045766,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -689,7 +689,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 850,
-      "overall_rank": 200682,
+      "overall_rank": 206194,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1372,7 +1372,7 @@
           "player": "O'Shea",
           "player_id": 304,
           "position": 14,
-          "raw_points": 1,
+          "raw_points": 3,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
@@ -1614,7 +1614,7 @@
           "player": "O'Shea",
           "player_id": 304,
           "position": 14,
-          "raw_points": 1,
+          "raw_points": 3,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
@@ -1800,7 +1800,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 837,
-      "overall_rank": 332757,
+      "overall_rank": 339402,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3110,7 +3110,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 16,
+          "minutes": 22,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3385,8 +3385,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 698,
-      "overall_rank": 5108622,
+      "total_points": 700,
+      "overall_rank": 5045766,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3494,13 +3494,13 @@
           "chip": "freehit",
           "in": "Cunha",
           "in_id": 428,
-          "in_points": 11,
-          "in_minutes": 16,
+          "in_points": 14,
+          "in_minutes": 22,
           "out": "Barcola",
           "out_id": 627,
           "out_points": -2,
           "out_minutes": 59,
-          "gross_pl": 13,
+          "gross_pl": 16,
           "time": "2026-12-04T18:43:34.562975Z"
         },
         {
@@ -3568,9 +3568,9 @@
           "in_minutes": 0,
           "out": "Cunha",
           "out_id": 428,
-          "out_points": 11,
-          "out_minutes": 16,
-          "gross_pl": -11,
+          "out_points": 14,
+          "out_minutes": 22,
+          "gross_pl": -14,
           "time": "2026-12-04T19:39:56.153397Z"
         },
         {
@@ -3592,13 +3592,13 @@
           "chip": "freehit",
           "in": "B.Fernandes",
           "in_id": 426,
-          "in_points": 7,
-          "in_minutes": 16,
+          "in_points": 9,
+          "in_minutes": 22,
           "out": "Gibbs-White",
           "out_id": 480,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 7,
+          "gross_pl": 9,
           "time": "2026-12-04T23:20:48.059911Z"
         }
       ],
@@ -4014,13 +4014,13 @@
           "chip": "freehit",
           "in": "Cunha",
           "in_id": 428,
-          "in_points": 11,
-          "in_minutes": 16,
+          "in_points": 14,
+          "in_minutes": 22,
           "out": "Barcola",
           "out_id": 627,
           "out_points": -2,
           "out_minutes": 59,
-          "gross_pl": 13,
+          "gross_pl": 16,
           "time": "2026-12-04T18:43:34.562975Z"
         },
         {
@@ -4088,9 +4088,9 @@
           "in_minutes": 0,
           "out": "Cunha",
           "out_id": 428,
-          "out_points": 11,
-          "out_minutes": 16,
-          "gross_pl": -11,
+          "out_points": 14,
+          "out_minutes": 22,
+          "gross_pl": -14,
           "time": "2026-12-04T19:39:56.153397Z"
         },
         {
@@ -4112,13 +4112,13 @@
           "chip": "freehit",
           "in": "B.Fernandes",
           "in_id": 426,
-          "in_points": 7,
-          "in_minutes": 16,
+          "in_points": 9,
+          "in_minutes": 22,
           "out": "Gibbs-White",
           "out_id": 480,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 7,
+          "gross_pl": 9,
           "time": "2026-12-04T23:20:48.059911Z"
         }
       ],
@@ -4338,8 +4338,8 @@
             "count": 14,
             "chip": "freehit",
             "transfer_cost": 0,
-            "gross_pl": 19,
-            "net_pl": 19,
+            "gross_pl": 21,
+            "net_pl": 21,
             "transfers": [
               {
                 "in": "Trafford",
@@ -4374,7 +4374,7 @@
               {
                 "in": "Cunha",
                 "out": "Barcola",
-                "gross_pl": 13
+                "gross_pl": 16
               },
               {
                 "in": "Steele",
@@ -4399,7 +4399,7 @@
               {
                 "in": "Gibbs-White",
                 "out": "Cunha",
-                "gross_pl": -11
+                "gross_pl": -14
               },
               {
                 "in": "Thiaw",
@@ -4409,16 +4409,16 @@
               {
                 "in": "B.Fernandes",
                 "out": "Gibbs-White",
-                "gross_pl": 7
+                "gross_pl": 9
               }
             ]
           }
         ],
-        "gross_player_points_all": 26,
+        "gross_player_points_all": 28,
         "gross_player_points_normal": 17,
         "hit_cost": 8,
         "hit_count_equivalent": 2,
-        "net_pl_all": 18,
+        "net_pl_all": 20,
         "net_pl_normal": 9,
         "best_normal_transfer": {
           "gameweek": 4,
@@ -4509,9 +4509,9 @@
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 26,
+        "gross_player_points": 28,
         "hit_cost": 8,
-        "net": 18
+        "net": 20
       },
       "captain_history": [
         {
@@ -4913,17 +4913,17 @@
           "player": "B.Fernandes",
           "player_id": 426,
           "position": 8,
-          "raw_points": 7,
+          "raw_points": 9,
           "multiplier": 1,
-          "counted_points": 7,
+          "counted_points": 9,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 16,
+          "minutes": 22,
           "goals": 0,
           "assists": 2,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 2
         },
         {
           "player": "Evanilson",
