@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-05T18:20:29.590Z",
+  "generated_at": "2026-12-05T18:25:21.900Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 848,
-      "overall_rank": 289983,
+      "total_points": 849,
+      "overall_rank": 282060,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 753,
-      "overall_rank": 2843945,
+      "overall_rank": 2849580,
       "previous_boyos_rank": 4,
       "rank_change": 2
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 742,
-      "overall_rank": 3330502,
+      "overall_rank": 3336348,
       "previous_boyos_rank": 2,
       "rank_change": -1
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 739,
-      "overall_rank": 3460900,
+      "overall_rank": 3466762,
       "previous_boyos_rank": 3,
       "rank_change": -1
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 708,
-      "overall_rank": 4914611,
+      "overall_rank": 4920350,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -383,8 +383,8 @@
           "home": true,
           "kickoff_time": "2026-12-05T17:30:00Z",
           "minutes": 45,
-          "points": 3,
-          "counted_points": 3
+          "points": 4,
+          "counted_points": 4
         },
         {
           "player": "Wirtz",
@@ -424,7 +424,7 @@
           "opponent": "MUN",
           "home": false,
           "kickoff_time": "2026-12-05T16:35:00Z",
-          "minutes": 82,
+          "minutes": 86,
           "points": 8,
           "counted_points": 8
         },
@@ -1330,7 +1330,7 @@
           "opponent": "COV",
           "home": true,
           "kickoff_time": "2026-12-05T16:35:00Z",
-          "minutes": 82,
+          "minutes": 86,
           "points": 16,
           "counted_points": 16
         },
@@ -2003,8 +2003,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 848,
-      "overall_rank": 289983,
+      "total_points": 849,
+      "overall_rank": 282060,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2064,8 +2064,8 @@
             "home": true,
             "kickoff_time": "2026-12-05T17:30:00Z",
             "minutes": 45,
-            "points": 3,
-            "counted_points": 3
+            "points": 4,
+            "counted_points": 4
           },
           {
             "player": "Wirtz",
@@ -2105,7 +2105,7 @@
             "opponent": "MUN",
             "home": false,
             "kickoff_time": "2026-12-05T16:35:00Z",
-            "minutes": 82,
+            "minutes": 86,
             "points": 8,
             "counted_points": 8
           },
@@ -3114,9 +3114,9 @@
           "player_id": 480,
           "team": "NFO",
           "position": 5,
-          "raw_points": 3,
+          "raw_points": 4,
           "multiplier": 1,
-          "counted_points": 3,
+          "counted_points": 4,
           "captain": false,
           "vice_captain": false,
           "bench": false,
@@ -3124,7 +3124,7 @@
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 2
+          "bonus": 3
         },
         {
           "player": "Wirtz",
@@ -3171,7 +3171,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 82,
+          "minutes": 86,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -3454,7 +3454,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 753,
-      "overall_rank": 2843945,
+      "overall_rank": 2849580,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4564,7 +4564,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 742,
-      "overall_rank": 3330502,
+      "overall_rank": 3336348,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5826,7 +5826,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 739,
-      "overall_rank": 3460900,
+      "overall_rank": 3466762,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -7234,7 +7234,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 708,
-      "overall_rank": 4914611,
+      "overall_rank": 4920350,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -7349,7 +7349,7 @@
             "opponent": "COV",
             "home": true,
             "kickoff_time": "2026-12-05T16:35:00Z",
-            "minutes": 82,
+            "minutes": 86,
             "points": 16,
             "counted_points": 16
           },
@@ -7635,13 +7635,13 @@
           "chip": "freehit",
           "in": "Gibbs-White",
           "in_id": 480,
-          "in_points": 3,
+          "in_points": 4,
           "in_minutes": 45,
           "out": "Cunha",
           "out_id": 428,
           "out_points": 14,
           "out_minutes": 68,
-          "gross_pl": -11,
+          "gross_pl": -10,
           "time": "2026-12-04T19:39:56.153397Z"
         },
         {
@@ -7664,12 +7664,12 @@
           "in": "B.Fernandes",
           "in_id": 426,
           "in_points": 16,
-          "in_minutes": 82,
+          "in_minutes": 86,
           "out": "Gibbs-White",
           "out_id": 480,
-          "out_points": 3,
+          "out_points": 4,
           "out_minutes": 45,
-          "gross_pl": 13,
+          "gross_pl": 12,
           "time": "2026-12-04T23:20:48.059911Z"
         }
       ],
@@ -8155,13 +8155,13 @@
           "chip": "freehit",
           "in": "Gibbs-White",
           "in_id": 480,
-          "in_points": 3,
+          "in_points": 4,
           "in_minutes": 45,
           "out": "Cunha",
           "out_id": 428,
           "out_points": 14,
           "out_minutes": 68,
-          "gross_pl": -11,
+          "gross_pl": -10,
           "time": "2026-12-04T19:39:56.153397Z"
         },
         {
@@ -8184,12 +8184,12 @@
           "in": "B.Fernandes",
           "in_id": 426,
           "in_points": 16,
-          "in_minutes": 82,
+          "in_minutes": 86,
           "out": "Gibbs-White",
           "out_id": 480,
-          "out_points": 3,
+          "out_points": 4,
           "out_minutes": 45,
-          "gross_pl": 13,
+          "gross_pl": 12,
           "time": "2026-12-04T23:20:48.059911Z"
         }
       ],
@@ -8606,7 +8606,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 82,
+          "minutes": 86,
           "goals": 1,
           "assists": 2,
           "clean_sheets": 0,
