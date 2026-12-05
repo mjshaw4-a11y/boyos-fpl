@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-05T12:35:20.969Z",
+  "generated_at": "2026-12-05T12:40:28.138Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -354,7 +354,7 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 4,
+          "minutes": 8,
           "points": 1,
           "counted_points": 1
         }
@@ -577,7 +577,7 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 4,
+          "minutes": 8,
           "points": 1,
           "counted_points": 1
         },
@@ -591,7 +591,7 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 4,
+          "minutes": 8,
           "points": 1,
           "counted_points": 1
         }
@@ -800,7 +800,7 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 4,
+          "minutes": 8,
           "points": 1,
           "counted_points": 1
         },
@@ -814,7 +814,7 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 4,
+          "minutes": 8,
           "points": 1,
           "counted_points": 1
         }
@@ -1023,7 +1023,7 @@
           "opponent": "LIV",
           "home": true,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 4,
+          "minutes": 8,
           "points": 1,
           "counted_points": 1
         },
@@ -1037,7 +1037,7 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 4,
+          "minutes": 8,
           "points": 1,
           "counted_points": 1
         },
@@ -1051,7 +1051,7 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 4,
+          "minutes": 8,
           "points": 1,
           "counted_points": 1
         }
@@ -1246,7 +1246,7 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-05T12:30:00Z",
-          "minutes": 4,
+          "minutes": 8,
           "points": 1,
           "counted_points": 1
         }
@@ -2035,7 +2035,7 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 4,
+            "minutes": 8,
             "points": 1,
             "counted_points": 1
           }
@@ -2256,7 +2256,7 @@
           "out": "Rogers",
           "out_id": 40,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-05T10:52:00.226354Z"
         }
@@ -2748,7 +2748,7 @@
           "out": "Rogers",
           "out_id": 40,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-05T10:52:00.226354Z"
         }
@@ -3137,7 +3137,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3485,7 +3485,7 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 4,
+            "minutes": 8,
             "points": 1,
             "counted_points": 1
           },
@@ -3499,7 +3499,7 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 4,
+            "minutes": 8,
             "points": 1,
             "counted_points": 1
           }
@@ -4399,7 +4399,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4450,7 +4450,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4747,7 +4747,7 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 4,
+            "minutes": 8,
             "points": 1,
             "counted_points": 1
           },
@@ -4761,7 +4761,7 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 4,
+            "minutes": 8,
             "points": 1,
             "counted_points": 1
           }
@@ -4968,7 +4968,7 @@
           "out": "Isak",
           "out_id": 379,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-05T07:34:10.989577Z"
         },
@@ -4978,11 +4978,11 @@
           "in": "Wirtz",
           "in_id": 366,
           "in_points": 1,
-          "in_minutes": 4,
+          "in_minutes": 8,
           "out": "Palmer",
           "out_id": 154,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": 0,
           "time": "2026-12-05T07:34:10.989725Z"
         },
@@ -4996,7 +4996,7 @@
           "out": "Rogers",
           "out_id": 40,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-05T07:34:10.989835Z"
         },
@@ -5334,7 +5334,7 @@
           "out": "Isak",
           "out_id": 379,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-05T07:34:10.989577Z"
         },
@@ -5344,11 +5344,11 @@
           "in": "Wirtz",
           "in_id": 366,
           "in_points": 1,
-          "in_minutes": 4,
+          "in_minutes": 8,
           "out": "Palmer",
           "out_id": 154,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": 0,
           "time": "2026-12-05T07:34:10.989725Z"
         },
@@ -5362,7 +5362,7 @@
           "out": "Rogers",
           "out_id": 40,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-05T07:34:10.989835Z"
         },
@@ -5824,7 +5824,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5841,7 +5841,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6155,7 +6155,7 @@
             "opponent": "LIV",
             "home": true,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 4,
+            "minutes": 8,
             "points": 1,
             "counted_points": 1
           },
@@ -6169,7 +6169,7 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 4,
+            "minutes": 8,
             "points": 1,
             "counted_points": 1
           },
@@ -6183,7 +6183,7 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 4,
+            "minutes": 8,
             "points": 1,
             "counted_points": 1
           }
@@ -6376,7 +6376,7 @@
           "out": "Isak",
           "out_id": 379,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-05T08:13:54.261684Z"
         },
@@ -6546,7 +6546,7 @@
           "out": "Isak",
           "out_id": 379,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-05T08:13:54.261684Z"
         },
@@ -6772,7 +6772,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6910,7 +6910,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6961,7 +6961,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7029,7 +7029,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7265,7 +7265,7 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-05T12:30:00Z",
-            "minutes": 4,
+            "minutes": 8,
             "points": 1,
             "counted_points": 1
           }
@@ -7524,7 +7524,7 @@
           "in": "Wirtz",
           "in_id": 366,
           "in_points": 1,
-          "in_minutes": 4,
+          "in_minutes": 8,
           "out": "Groß",
           "out_id": 124,
           "out_points": 0,
@@ -7556,7 +7556,7 @@
           "out": "Rogers",
           "out_id": 40,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-04T18:43:34.562877Z"
         },
@@ -7570,7 +7570,7 @@
           "out": "Barcola",
           "out_id": 627,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-04T18:43:34.562975Z"
         },
@@ -8044,7 +8044,7 @@
           "in": "Wirtz",
           "in_id": 366,
           "in_points": 1,
-          "in_minutes": 4,
+          "in_minutes": 8,
           "out": "Groß",
           "out_id": 124,
           "out_points": 0,
@@ -8076,7 +8076,7 @@
           "out": "Rogers",
           "out_id": 40,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-04T18:43:34.562877Z"
         },
@@ -8090,7 +8090,7 @@
           "out": "Barcola",
           "out_id": 627,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-04T18:43:34.562975Z"
         },
@@ -8555,7 +8555,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
