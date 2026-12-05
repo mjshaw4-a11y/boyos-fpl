@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-05T15:00:58.342Z",
+  "generated_at": "2026-12-05T15:05:27.774Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 841,
-      "overall_rank": 121800,
+      "total_points": 846,
+      "overall_rank": 114007,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 806,
-      "overall_rank": 541638,
+      "total_points": 809,
+      "overall_rank": 545722,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 654,
-      "overall_rank": 6600102,
+      "total_points": 661,
+      "overall_rank": 6375164,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -388,29 +388,29 @@
     "captain_efficiency": [
       {
         "name": "George",
-        "value": 55.6
+        "value": 56.3
       },
       {
         "name": "Joe",
-        "value": 44.3
+        "value": 44.9
       },
       {
         "name": "Curlo",
-        "value": 43.8
+        "value": 44.5
       }
     ],
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 88
+        "value": 87
       },
       {
         "name": "Curlo",
-        "value": 77
+        "value": 76
       },
       {
         "name": "George",
-        "value": 71
+        "value": 70
       }
     ],
     "weekly_wins": [
@@ -688,8 +688,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 841,
-      "overall_rank": 121800,
+      "total_points": 846,
+      "overall_rank": 114007,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -697,9 +697,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Evanilson",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 3
       },
       "vice_captain": {
         "player": "Haaland",
@@ -1291,14 +1291,14 @@
         {
           "gameweek": 14,
           "captain": "Evanilson",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 3,
           "vice_captain": "Haaland",
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Szoboszlai",
           "best_starting_points": 2,
-          "captain_points_missed_vs_best_starter": 2,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": null
         }
       ],
@@ -1319,9 +1319,9 @@
         },
         "total_bench_points": 173,
         "average_bench_points": 12.4,
-        "captain_raw_points": 89,
-        "captain_efficiency_pct_vs_best_starter": 55.6,
-        "captain_points_missed_vs_best_starter": 71,
+        "captain_raw_points": 90,
+        "captain_efficiency_pct_vs_best_starter": 56.3,
+        "captain_points_missed_vs_best_starter": 70,
         "chips_used": [
           {
             "name": "3xc",
@@ -1372,13 +1372,13 @@
           "player": "O'Shea",
           "player_id": 304,
           "position": 14,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1422,13 +1422,13 @@
           "player": "Hill",
           "player_id": 60,
           "position": 2,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1454,13 +1454,13 @@
           "player": "Justin",
           "player_id": 332,
           "position": 4,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1470,13 +1470,13 @@
           "player": "Tavernier",
           "player_id": 68,
           "position": 5,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1566,13 +1566,13 @@
           "player": "Evanilson",
           "player_id": 79,
           "position": 11,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1614,13 +1614,13 @@
           "player": "O'Shea",
           "player_id": 304,
           "position": 14,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1799,8 +1799,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 806,
-      "overall_rank": 541638,
+      "total_points": 809,
+      "overall_rank": 545722,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1808,14 +1808,14 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Calvert-Lewin",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 3
       },
       "vice_captain": {
         "player": "Trafford",
-        "raw_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "minutes": 3
       },
       "active_chip": null,
       "transfers": [
@@ -2872,14 +2872,14 @@
         {
           "gameweek": 14,
           "captain": "Calvert-Lewin",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 3,
           "vice_captain": "Trafford",
-          "vice_points": 0,
-          "vice_minutes": 0,
+          "vice_points": 1,
+          "vice_minutes": 3,
           "best_starting_player": "Wirtz",
           "best_starting_points": 2,
-          "captain_points_missed_vs_best_starter": 2,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": null
         }
       ],
@@ -2900,9 +2900,9 @@
         },
         "total_bench_points": 121,
         "average_bench_points": 8.6,
-        "captain_raw_points": 70,
-        "captain_efficiency_pct_vs_best_starter": 44.3,
-        "captain_points_missed_vs_best_starter": 88,
+        "captain_raw_points": 71,
+        "captain_efficiency_pct_vs_best_starter": 44.9,
+        "captain_points_missed_vs_best_starter": 87,
         "chips_used": [
           {
             "name": "3xc",
@@ -2992,13 +2992,13 @@
           "player": "Trafford",
           "player_id": 385,
           "position": 1,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3120,13 +3120,13 @@
           "player": "Calvert-Lewin",
           "player_id": 346,
           "position": 9,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3385,8 +3385,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 654,
-      "overall_rank": 6600102,
+      "total_points": 661,
+      "overall_rank": 6375164,
       "latest_gameweek": 14,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3394,9 +3394,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Calvert-Lewin",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 3
       },
       "vice_captain": {
         "player": "Haaland",
@@ -3410,13 +3410,13 @@
           "chip": "freehit",
           "in": "Trafford",
           "in_id": 385,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Horníček",
           "out_id": 567,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-04T18:43:34.562288Z"
         },
         {
@@ -3438,13 +3438,13 @@
           "chip": "freehit",
           "in": "Silva",
           "in_id": 566,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Konsa",
           "out_id": 31,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-04T18:43:34.562562Z"
         },
         {
@@ -3480,13 +3480,13 @@
           "chip": "freehit",
           "in": "Tavernier",
           "in_id": 68,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Rogers",
           "out_id": 40,
           "out_points": 3,
           "out_minutes": 90,
-          "gross_pl": -3,
+          "gross_pl": -2,
           "time": "2026-12-04T18:43:34.562877Z"
         },
         {
@@ -3536,13 +3536,13 @@
           "chip": "freehit",
           "in": "Diop",
           "in_id": 259,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Robinson",
           "out_id": 254,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-04T18:43:34.563418Z"
         },
         {
@@ -3930,13 +3930,13 @@
           "chip": "freehit",
           "in": "Trafford",
           "in_id": 385,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Horníček",
           "out_id": 567,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-04T18:43:34.562288Z"
         },
         {
@@ -3958,13 +3958,13 @@
           "chip": "freehit",
           "in": "Silva",
           "in_id": 566,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Konsa",
           "out_id": 31,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-04T18:43:34.562562Z"
         },
         {
@@ -4000,13 +4000,13 @@
           "chip": "freehit",
           "in": "Tavernier",
           "in_id": 68,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Rogers",
           "out_id": 40,
           "out_points": 3,
           "out_minutes": 90,
-          "gross_pl": -3,
+          "gross_pl": -2,
           "time": "2026-12-04T18:43:34.562877Z"
         },
         {
@@ -4056,13 +4056,13 @@
           "chip": "freehit",
           "in": "Diop",
           "in_id": 259,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Robinson",
           "out_id": 254,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-04T18:43:34.563418Z"
         },
         {
@@ -4338,13 +4338,13 @@
             "count": 14,
             "chip": "freehit",
             "transfer_cost": 0,
-            "gross_pl": 1,
-            "net_pl": 1,
+            "gross_pl": 5,
+            "net_pl": 5,
             "transfers": [
               {
                 "in": "Trafford",
                 "out": "Horníček",
-                "gross_pl": 0
+                "gross_pl": 1
               },
               {
                 "in": "Gabriel",
@@ -4354,7 +4354,7 @@
               {
                 "in": "Silva",
                 "out": "Konsa",
-                "gross_pl": 0
+                "gross_pl": 1
               },
               {
                 "in": "Wirtz",
@@ -4369,7 +4369,7 @@
               {
                 "in": "Tavernier",
                 "out": "Rogers",
-                "gross_pl": -3
+                "gross_pl": -2
               },
               {
                 "in": "Cunha",
@@ -4389,7 +4389,7 @@
               {
                 "in": "Diop",
                 "out": "Robinson",
-                "gross_pl": 0
+                "gross_pl": 1
               },
               {
                 "in": "De Cuyper",
@@ -4414,11 +4414,11 @@
             ]
           }
         ],
-        "gross_player_points_all": 8,
+        "gross_player_points_all": 12,
         "gross_player_points_normal": 17,
         "hit_cost": 8,
         "hit_count_equivalent": 2,
-        "net_pl_all": 0,
+        "net_pl_all": 4,
         "net_pl_normal": 9,
         "best_normal_transfer": {
           "gameweek": 4,
@@ -4509,9 +4509,9 @@
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 8,
+        "gross_player_points": 12,
         "hit_cost": 8,
-        "net": 0
+        "net": 4
       },
       "captain_history": [
         {
@@ -4686,14 +4686,14 @@
         {
           "gameweek": 14,
           "captain": "Calvert-Lewin",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 3,
           "vice_captain": "Haaland",
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Wirtz",
           "best_starting_points": 2,
-          "captain_points_missed_vs_best_starter": 2,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": "freehit"
         }
       ],
@@ -4714,9 +4714,9 @@
         },
         "total_bench_points": 125,
         "average_bench_points": 8.9,
-        "captain_raw_points": 60,
-        "captain_efficiency_pct_vs_best_starter": 43.8,
-        "captain_points_missed_vs_best_starter": 77,
+        "captain_raw_points": 61,
+        "captain_efficiency_pct_vs_best_starter": 44.5,
+        "captain_points_missed_vs_best_starter": 76,
         "chips_used": [
           {
             "name": "wildcard",
@@ -4783,13 +4783,13 @@
           "player": "Diop",
           "player_id": 259,
           "position": 15,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4801,13 +4801,13 @@
           "player": "Trafford",
           "player_id": 385,
           "position": 1,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4817,13 +4817,13 @@
           "player": "Silva",
           "player_id": 566,
           "position": 2,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4849,13 +4849,13 @@
           "player": "Muharemović",
           "player_id": 334,
           "position": 4,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4897,13 +4897,13 @@
           "player": "Tavernier",
           "player_id": 68,
           "position": 7,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4929,13 +4929,13 @@
           "player": "Evanilson",
           "player_id": 79,
           "position": 9,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4961,13 +4961,13 @@
           "player": "Calvert-Lewin",
           "player_id": 346,
           "position": 11,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5025,13 +5025,13 @@
           "player": "Diop",
           "player_id": 259,
           "position": 15,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
