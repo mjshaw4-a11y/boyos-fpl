@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-05T21:20:31.301Z",
+  "generated_at": "2026-12-05T21:25:21.996Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -388,7 +388,7 @@
     "captain_efficiency": [
       {
         "name": "George",
-        "value": 54.8
+        "value": 55.5
       },
       {
         "name": "Joe",
@@ -410,7 +410,7 @@
       },
       {
         "name": "George",
-        "value": 75
+        "value": 73
       }
     ],
     "weekly_wins": [
@@ -1897,13 +1897,13 @@
           "player": "Gvardiol",
           "player_id": 391,
           "position": 2,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 1,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2041,17 +2041,17 @@
           "player": "Haaland",
           "player_id": 411,
           "position": 11,
-          "raw_points": 8,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 8,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 59,
+          "minutes": 66,
           "goals": 1,
           "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 3
+          "clean_sheets": 1,
+          "bonus": 0
         },
         {
           "player": "Verbruggen",
@@ -2289,8 +2289,8 @@
       },
       "vice_captain": {
         "player": "Haaland",
-        "raw_points": 8,
-        "minutes": 59
+        "raw_points": 6,
+        "minutes": 66
       },
       "active_chip": null,
       "transfers": [],
@@ -2880,11 +2880,11 @@
           "captain_points": 2,
           "captain_minutes": 90,
           "vice_captain": "Haaland",
-          "vice_points": 8,
-          "vice_minutes": 59,
+          "vice_points": 6,
+          "vice_minutes": 66,
           "best_starting_player": "Haaland",
-          "best_starting_points": 8,
-          "captain_points_missed_vs_best_starter": 6,
+          "best_starting_points": 6,
+          "captain_points_missed_vs_best_starter": 4,
           "chip": null
         }
       ],
@@ -2906,8 +2906,8 @@
         "total_bench_points": 173,
         "average_bench_points": 12.4,
         "captain_raw_points": 91,
-        "captain_efficiency_pct_vs_best_starter": 54.8,
-        "captain_points_missed_vs_best_starter": 75,
+        "captain_efficiency_pct_vs_best_starter": 55.5,
+        "captain_points_missed_vs_best_starter": 73,
         "chips_used": [
           {
             "name": "3xc",
@@ -3120,17 +3120,17 @@
           "player": "Haaland",
           "player_id": 411,
           "position": 9,
-          "raw_points": 8,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 8,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 59,
+          "minutes": 66,
           "goals": 1,
           "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 3
+          "clean_sheets": 1,
+          "bonus": 0
         },
         {
           "player": "N.Jackson",
@@ -3400,8 +3400,8 @@
       },
       "vice_captain": {
         "player": "Haaland",
-        "raw_points": 8,
-        "minutes": 59
+        "raw_points": 6,
+        "minutes": 66
       },
       "active_chip": "freehit",
       "transfers": [
@@ -4689,8 +4689,8 @@
           "captain_points": 13,
           "captain_minutes": 90,
           "vice_captain": "Haaland",
-          "vice_points": 8,
-          "vice_minutes": 59,
+          "vice_points": 6,
+          "vice_minutes": 66,
           "best_starting_player": "B.Fernandes",
           "best_starting_points": 16,
           "captain_points_missed_vs_best_starter": 3,
@@ -4945,17 +4945,17 @@
           "player": "Haaland",
           "player_id": 411,
           "position": 10,
-          "raw_points": 8,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 8,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 59,
+          "minutes": 66,
           "goals": 1,
           "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 3
+          "clean_sheets": 1,
+          "bonus": 0
         },
         {
           "player": "Calvert-Lewin",
