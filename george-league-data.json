@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-06T14:00:51.137Z",
+  "generated_at": "2026-12-06T14:05:26.830Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 56,
       "transfer_cost": 0,
       "net_gameweek_points": 56,
-      "total_points": 860,
-      "overall_rank": 320919,
+      "total_points": 861,
+      "overall_rank": 320436,
       "previous_league_rank": 2,
       "rank_change": 1
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 19,
       "transfer_cost": 0,
       "net_gameweek_points": 19,
-      "total_points": 856,
-      "overall_rank": 365966,
+      "total_points": 857,
+      "overall_rank": 365204,
       "previous_league_rank": 1,
       "rank_change": -1
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 67,
       "transfer_cost": 0,
       "net_gameweek_points": 67,
-      "total_points": 719,
-      "overall_rank": 5101917,
+      "total_points": 720,
+      "overall_rank": 5089961,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -688,8 +688,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 860,
-      "overall_rank": 320919,
+      "total_points": 861,
+      "overall_rank": 320436,
       "latest_gameweek": 14,
       "gameweek_points": 56,
       "transfer_cost": 0,
@@ -1929,13 +1929,13 @@
           "player": "Mykolenko",
           "player_id": 233,
           "position": 4,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2274,8 +2274,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 856,
-      "overall_rank": 365966,
+      "total_points": 857,
+      "overall_rank": 365204,
       "latest_gameweek": 14,
       "gameweek_points": 19,
       "transfer_cost": 0,
@@ -3104,13 +3104,13 @@
           "player": "Barnes",
           "player_id": 453,
           "position": 8,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3385,8 +3385,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 719,
-      "overall_rank": 5101917,
+      "total_points": 720,
+      "overall_rank": 5089961,
       "latest_gameweek": 14,
       "gameweek_points": 67,
       "transfer_cost": 0,
@@ -3414,9 +3414,9 @@
           "in_minutes": 90,
           "out": "Horníček",
           "out_id": 567,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 2,
+          "out_points": 1,
+          "out_minutes": 4,
+          "gross_pl": 1,
           "time": "2026-12-04T18:43:34.562288Z"
         },
         {
@@ -3466,13 +3466,13 @@
           "chip": "freehit",
           "in": "Barnes",
           "in_id": 453,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 4,
           "out": "Ødegaard",
           "out_id": 15,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-04T18:43:34.562775Z"
         },
         {
@@ -3540,9 +3540,9 @@
           "in_minutes": 90,
           "out": "Robinson",
           "out_id": 254,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 1,
+          "out_points": 1,
+          "out_minutes": 4,
+          "gross_pl": 0,
           "time": "2026-12-04T18:43:34.563418Z"
         },
         {
@@ -3578,13 +3578,13 @@
           "chip": "freehit",
           "in": "Thiaw",
           "in_id": 445,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 4,
           "out": "Gabriel",
           "out_id": 4,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-04T23:20:48.059765Z"
         },
         {
@@ -3934,9 +3934,9 @@
           "in_minutes": 90,
           "out": "Horníček",
           "out_id": 567,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 2,
+          "out_points": 1,
+          "out_minutes": 4,
+          "gross_pl": 1,
           "time": "2026-12-04T18:43:34.562288Z"
         },
         {
@@ -3986,13 +3986,13 @@
           "chip": "freehit",
           "in": "Barnes",
           "in_id": 453,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 4,
           "out": "Ødegaard",
           "out_id": 15,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-04T18:43:34.562775Z"
         },
         {
@@ -4060,9 +4060,9 @@
           "in_minutes": 90,
           "out": "Robinson",
           "out_id": 254,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 1,
+          "out_points": 1,
+          "out_minutes": 4,
+          "gross_pl": 0,
           "time": "2026-12-04T18:43:34.563418Z"
         },
         {
@@ -4098,13 +4098,13 @@
           "chip": "freehit",
           "in": "Thiaw",
           "in_id": 445,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 4,
           "out": "Gabriel",
           "out_id": 4,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-04T23:20:48.059765Z"
         },
         {
@@ -4344,7 +4344,7 @@
               {
                 "in": "Trafford",
                 "out": "Horníček",
-                "gross_pl": 2
+                "gross_pl": 1
               },
               {
                 "in": "Gabriel",
@@ -4364,7 +4364,7 @@
               {
                 "in": "Barnes",
                 "out": "Ødegaard",
-                "gross_pl": 0
+                "gross_pl": 1
               },
               {
                 "in": "Tavernier",
@@ -4389,7 +4389,7 @@
               {
                 "in": "Diop",
                 "out": "Robinson",
-                "gross_pl": 1
+                "gross_pl": 0
               },
               {
                 "in": "De Cuyper",
@@ -4404,7 +4404,7 @@
               {
                 "in": "Thiaw",
                 "out": "Gabriel",
-                "gross_pl": 0
+                "gross_pl": 1
               },
               {
                 "in": "B.Fernandes",
@@ -4751,13 +4751,13 @@
           "player": "Thiaw",
           "player_id": 445,
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4881,13 +4881,13 @@
           "player": "Barnes",
           "player_id": 453,
           "position": 6,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4993,13 +4993,13 @@
           "player": "Thiaw",
           "player_id": 445,
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
