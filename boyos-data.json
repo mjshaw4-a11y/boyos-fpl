@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-06T15:05:22.288Z",
+  "generated_at": "2026-12-06T15:10:30.862Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 56,
       "total_points": 861,
-      "overall_rank": 328966,
+      "overall_rank": 328959,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 55,
       "total_points": 764,
-      "overall_rank": 3118543,
+      "overall_rank": 3118358,
       "previous_boyos_rank": 4,
       "rank_change": 2
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 33,
       "total_points": 763,
-      "overall_rank": 3162270,
+      "overall_rank": 3162109,
       "previous_boyos_rank": 2,
       "rank_change": -1
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 46,
       "total_points": 760,
-      "overall_rank": 3289555,
+      "overall_rank": 3289376,
       "previous_boyos_rank": 3,
       "rank_change": -1
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 67,
       "total_points": 720,
-      "overall_rank": 5127807,
+      "overall_rank": 5127585,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -396,7 +396,7 @@
           "opponent": "FUL",
           "home": true,
           "kickoff_time": "2026-12-06T14:00:00Z",
-          "minutes": 45,
+          "minutes": 49,
           "points": 1,
           "counted_points": 1
         },
@@ -2003,7 +2003,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 861,
-      "overall_rank": 328966,
+      "overall_rank": 328959,
       "latest_gameweek": 14,
       "gameweek_points": 56,
       "transfer_cost": 0,
@@ -2076,7 +2076,7 @@
             "opponent": "FUL",
             "home": true,
             "kickoff_time": "2026-12-06T14:00:00Z",
-            "minutes": 45,
+            "minutes": 49,
             "points": 1,
             "counted_points": 1
           },
@@ -3102,7 +3102,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 45,
+          "minutes": 49,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3453,7 +3453,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 764,
-      "overall_rank": 3118543,
+      "overall_rank": 3118358,
       "latest_gameweek": 14,
       "gameweek_points": 55,
       "transfer_cost": 0,
@@ -4563,7 +4563,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 763,
-      "overall_rank": 3162270,
+      "overall_rank": 3162109,
       "latest_gameweek": 14,
       "gameweek_points": 33,
       "transfer_cost": 0,
@@ -5825,7 +5825,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 760,
-      "overall_rank": 3289555,
+      "overall_rank": 3289376,
       "latest_gameweek": 14,
       "gameweek_points": 46,
       "transfer_cost": 0,
@@ -7233,7 +7233,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 720,
-      "overall_rank": 5127807,
+      "overall_rank": 5127585,
       "latest_gameweek": 14,
       "gameweek_points": 67,
       "transfer_cost": 0,
@@ -7610,7 +7610,7 @@
           "out": "Robinson",
           "out_id": 254,
           "out_points": 1,
-          "out_minutes": 45,
+          "out_minutes": 49,
           "gross_pl": 0,
           "time": "2026-12-04T18:43:34.563418Z"
         },
@@ -8130,7 +8130,7 @@
           "out": "Robinson",
           "out_id": 254,
           "out_points": 1,
-          "out_minutes": 45,
+          "out_minutes": 49,
           "gross_pl": 0,
           "time": "2026-12-04T18:43:34.563418Z"
         },
