@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-06T16:55:25.046Z",
+  "generated_at": "2026-12-06T17:00:50.099Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 56,
       "total_points": 861,
-      "overall_rank": 377643,
+      "overall_rank": 377505,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 55,
       "transfer_cost": 0,
       "net_gameweek_points": 55,
-      "total_points": 773,
-      "overall_rank": 2951761,
+      "total_points": 776,
+      "overall_rank": 2817730,
       "previous_boyos_rank": 4,
       "rank_change": 2
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 33,
       "transfer_cost": 0,
       "net_gameweek_points": 33,
-      "total_points": 769,
-      "overall_rank": 3127350,
+      "total_points": 768,
+      "overall_rank": 3165247,
       "previous_boyos_rank": 2,
       "rank_change": -1
     },
@@ -321,8 +321,8 @@
       "gameweek_points": 46,
       "transfer_cost": 0,
       "net_gameweek_points": 46,
-      "total_points": 765,
-      "overall_rank": 3300027,
+      "total_points": 764,
+      "overall_rank": 3338012,
       "previous_boyos_rank": 3,
       "rank_change": -1
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 67,
       "total_points": 721,
-      "overall_rank": 5321541,
+      "overall_rank": 5309206,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -536,8 +536,8 @@
           "opponent": "TOT",
           "home": false,
           "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 21,
-          "points": 1,
+          "minutes": 28,
+          "points": 4,
           "counted_points": 0
         },
         {
@@ -550,8 +550,8 @@
           "opponent": "TOT",
           "home": false,
           "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 21,
-          "points": 4,
+          "minutes": 28,
+          "points": 3,
           "counted_points": 0
         }
       ],
@@ -618,9 +618,9 @@
           "opponent": "TOT",
           "home": false,
           "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 21,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 28,
+          "points": 4,
+          "counted_points": 4
         },
         {
           "player": "Rogers",
@@ -646,7 +646,7 @@
           "opponent": "TOT",
           "home": false,
           "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 21,
+          "minutes": 28,
           "points": 1,
           "counted_points": 1
         },
@@ -840,9 +840,9 @@
           "opponent": "TOT",
           "home": false,
           "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 21,
-          "points": 4,
-          "counted_points": 4
+          "minutes": 28,
+          "points": 3,
+          "counted_points": 3
         },
         {
           "player": "Barnes",
@@ -952,7 +952,7 @@
           "opponent": "ARS",
           "home": true,
           "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 21,
+          "minutes": 28,
           "points": 1,
           "counted_points": 0
         },
@@ -980,8 +980,8 @@
           "opponent": "TOT",
           "home": false,
           "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 21,
-          "points": 1,
+          "minutes": 28,
+          "points": 4,
           "counted_points": 0
         },
         {
@@ -994,7 +994,7 @@
           "opponent": "ARS",
           "home": true,
           "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 21,
+          "minutes": 28,
           "points": 1,
           "counted_points": 0
         }
@@ -1062,9 +1062,9 @@
           "opponent": "TOT",
           "home": false,
           "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 21,
-          "points": 4,
-          "counted_points": 4
+          "minutes": 28,
+          "points": 3,
+          "counted_points": 3
         },
         {
           "player": "Kluivert",
@@ -1174,7 +1174,7 @@
           "opponent": "ARS",
           "home": true,
           "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 21,
+          "minutes": 28,
           "points": 1,
           "counted_points": 0
         },
@@ -1202,8 +1202,8 @@
           "opponent": "TOT",
           "home": false,
           "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 21,
-          "points": 1,
+          "minutes": 28,
+          "points": 4,
           "counted_points": 0
         },
         {
@@ -1999,7 +1999,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 861,
-      "overall_rank": 377643,
+      "overall_rank": 377505,
       "latest_gameweek": 14,
       "gameweek_points": 56,
       "transfer_cost": 0,
@@ -2212,8 +2212,8 @@
             "opponent": "TOT",
             "home": false,
             "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 21,
-            "points": 1,
+            "minutes": 28,
+            "points": 4,
             "counted_points": 0
           },
           {
@@ -2226,8 +2226,8 @@
             "opponent": "TOT",
             "home": false,
             "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 21,
-            "points": 4,
+            "minutes": 28,
+            "points": 3,
             "counted_points": 0
           }
         ],
@@ -3004,34 +3004,34 @@
           "player_id": 31,
           "team": "ARS",
           "position": 14,
-          "raw_points": 1,
-          "multiplier": 0,
-          "counted_points": 0,
-          "captain": false,
-          "vice_captain": false,
-          "bench": true,
-          "minutes": 21,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Calafiori",
-          "player_id": 8,
-          "team": "ARS",
-          "position": 15,
           "raw_points": 4,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 3
+        },
+        {
+          "player": "Calafiori",
+          "player_id": 8,
+          "team": "ARS",
+          "position": 15,
+          "raw_points": 3,
+          "multiplier": 0,
+          "counted_points": 0,
+          "captain": false,
+          "vice_captain": false,
+          "bench": true,
+          "minutes": 28,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 2
         }
       ],
       "squad": [
@@ -3261,34 +3261,34 @@
           "player_id": 31,
           "team": "ARS",
           "position": 14,
-          "raw_points": 1,
-          "multiplier": 0,
-          "counted_points": 0,
-          "captain": false,
-          "vice_captain": false,
-          "bench": true,
-          "minutes": 21,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Calafiori",
-          "player_id": 8,
-          "team": "ARS",
-          "position": 15,
           "raw_points": 4,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 3
+        },
+        {
+          "player": "Calafiori",
+          "player_id": 8,
+          "team": "ARS",
+          "position": 15,
+          "raw_points": 3,
+          "multiplier": 0,
+          "counted_points": 0,
+          "captain": false,
+          "vice_captain": false,
+          "bench": true,
+          "minutes": 28,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 2
         }
       ],
       "previous_gameweek": {
@@ -3447,8 +3447,8 @@
       "manager": "Ben Burt",
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
-      "total_points": 773,
-      "overall_rank": 2951761,
+      "total_points": 776,
+      "overall_rank": 2817730,
       "latest_gameweek": 14,
       "gameweek_points": 55,
       "transfer_cost": 0,
@@ -3521,9 +3521,9 @@
             "opponent": "TOT",
             "home": false,
             "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 21,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 28,
+            "points": 4,
+            "counted_points": 4
           },
           {
             "player": "Rogers",
@@ -3549,7 +3549,7 @@
             "opponent": "TOT",
             "home": false,
             "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 21,
+            "minutes": 28,
             "points": 1,
             "counted_points": 1
           },
@@ -4210,17 +4210,17 @@
           "player_id": 31,
           "team": "ARS",
           "position": 4,
-          "raw_points": 1,
+          "raw_points": 4,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 4,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "player": "Rogers",
@@ -4250,7 +4250,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4556,8 +4556,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 769,
-      "overall_rank": 3127350,
+      "total_points": 768,
+      "overall_rank": 3165247,
       "latest_gameweek": 14,
       "gameweek_points": 33,
       "transfer_cost": 0,
@@ -4630,9 +4630,9 @@
             "opponent": "TOT",
             "home": false,
             "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 21,
-            "points": 4,
-            "counted_points": 4
+            "minutes": 28,
+            "points": 3,
+            "counted_points": 3
           },
           {
             "player": "Barnes",
@@ -4742,7 +4742,7 @@
             "opponent": "ARS",
             "home": true,
             "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 21,
+            "minutes": 28,
             "points": 1,
             "counted_points": 0
           },
@@ -4770,8 +4770,8 @@
             "opponent": "TOT",
             "home": false,
             "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 21,
-            "points": 1,
+            "minutes": 28,
+            "points": 4,
             "counted_points": 0
           },
           {
@@ -4784,7 +4784,7 @@
             "opponent": "ARS",
             "home": true,
             "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 21,
+            "minutes": 28,
             "points": 1,
             "counted_points": 0
           }
@@ -5346,7 +5346,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5374,17 +5374,17 @@
           "player_id": 31,
           "team": "ARS",
           "position": 14,
-          "raw_points": 1,
+          "raw_points": 4,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "player": "Van Hecke",
@@ -5397,7 +5397,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5461,17 +5461,17 @@
           "player_id": 8,
           "team": "ARS",
           "position": 4,
-          "raw_points": 4,
+          "raw_points": 3,
           "multiplier": 1,
-          "counted_points": 4,
+          "counted_points": 3,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 2
         },
         {
           "player": "Barnes",
@@ -5603,7 +5603,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5631,17 +5631,17 @@
           "player_id": 31,
           "team": "ARS",
           "position": 14,
-          "raw_points": 1,
+          "raw_points": 4,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "player": "Van Hecke",
@@ -5654,7 +5654,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5817,8 +5817,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 765,
-      "overall_rank": 3300027,
+      "total_points": 764,
+      "overall_rank": 3338012,
       "latest_gameweek": 14,
       "gameweek_points": 46,
       "transfer_cost": 0,
@@ -5891,9 +5891,9 @@
             "opponent": "TOT",
             "home": false,
             "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 21,
-            "points": 4,
-            "counted_points": 4
+            "minutes": 28,
+            "points": 3,
+            "counted_points": 3
           },
           {
             "player": "Kluivert",
@@ -6003,7 +6003,7 @@
             "opponent": "ARS",
             "home": true,
             "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 21,
+            "minutes": 28,
             "points": 1,
             "counted_points": 0
           },
@@ -6031,8 +6031,8 @@
             "opponent": "TOT",
             "home": false,
             "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 21,
-            "points": 1,
+            "minutes": 28,
+            "points": 4,
             "counted_points": 0
           },
           {
@@ -6120,12 +6120,12 @@
           "chip": "wildcard",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 4,
-          "in_minutes": 21,
+          "in_points": 3,
+          "in_minutes": 28,
           "out": "Calafiori",
           "out_id": 8,
-          "out_points": 4,
-          "out_minutes": 21,
+          "out_points": 3,
+          "out_minutes": 28,
           "gross_pl": 0,
           "time": "2026-12-05T07:34:10.990049Z"
         },
@@ -6486,12 +6486,12 @@
           "chip": "wildcard",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 4,
-          "in_minutes": 21,
+          "in_points": 3,
+          "in_minutes": 28,
           "out": "Calafiori",
           "out_id": 8,
-          "out_points": 4,
-          "out_minutes": 21,
+          "out_points": 3,
+          "out_minutes": 28,
           "gross_pl": 0,
           "time": "2026-12-05T07:34:10.990049Z"
         },
@@ -6753,7 +6753,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6781,17 +6781,17 @@
           "player_id": 31,
           "team": "ARS",
           "position": 14,
-          "raw_points": 1,
+          "raw_points": 4,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "player": "Ajer",
@@ -6868,17 +6868,17 @@
           "player_id": 4,
           "team": "ARS",
           "position": 4,
-          "raw_points": 4,
+          "raw_points": 3,
           "multiplier": 1,
-          "counted_points": 4,
+          "counted_points": 3,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 2
         },
         {
           "player": "Kluivert",
@@ -7010,7 +7010,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7038,17 +7038,17 @@
           "player_id": 31,
           "team": "ARS",
           "position": 14,
-          "raw_points": 1,
+          "raw_points": 4,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 21,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 3
         },
         {
           "player": "Ajer",
@@ -7225,7 +7225,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 721,
-      "overall_rank": 5321541,
+      "overall_rank": 5309206,
       "latest_gameweek": 14,
       "gameweek_points": 67,
       "transfer_cost": 0,
@@ -7485,12 +7485,12 @@
           "chip": "freehit",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 4,
-          "in_minutes": 21,
+          "in_points": 3,
+          "in_minutes": 28,
           "out": "Calafiori",
           "out_id": 8,
-          "out_points": 4,
-          "out_minutes": 21,
+          "out_points": 3,
+          "out_minutes": 28,
           "gross_pl": 0,
           "time": "2026-12-04T18:43:34.562447Z"
         },
@@ -7503,9 +7503,9 @@
           "in_minutes": 90,
           "out": "Konsa",
           "out_id": 31,
-          "out_points": 1,
-          "out_minutes": 21,
-          "gross_pl": 0,
+          "out_points": 4,
+          "out_minutes": 28,
+          "gross_pl": -3,
           "time": "2026-12-04T18:43:34.562562Z"
         },
         {
@@ -7532,7 +7532,7 @@
           "out": "Ødegaard",
           "out_id": 15,
           "out_points": 1,
-          "out_minutes": 21,
+          "out_minutes": 28,
           "gross_pl": 1,
           "time": "2026-12-04T18:43:34.562775Z"
         },
@@ -7574,7 +7574,7 @@
           "out": "Kinsky",
           "out_id": 496,
           "out_points": 1,
-          "out_minutes": 21,
+          "out_minutes": 28,
           "gross_pl": -1,
           "time": "2026-12-04T18:43:34.563093Z"
         },
@@ -7643,9 +7643,9 @@
           "in_minutes": 90,
           "out": "Gabriel",
           "out_id": 4,
-          "out_points": 4,
-          "out_minutes": 21,
-          "gross_pl": -2,
+          "out_points": 3,
+          "out_minutes": 28,
+          "gross_pl": -1,
           "time": "2026-12-04T23:20:48.059765Z"
         },
         {
@@ -8005,12 +8005,12 @@
           "chip": "freehit",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 4,
-          "in_minutes": 21,
+          "in_points": 3,
+          "in_minutes": 28,
           "out": "Calafiori",
           "out_id": 8,
-          "out_points": 4,
-          "out_minutes": 21,
+          "out_points": 3,
+          "out_minutes": 28,
           "gross_pl": 0,
           "time": "2026-12-04T18:43:34.562447Z"
         },
@@ -8023,9 +8023,9 @@
           "in_minutes": 90,
           "out": "Konsa",
           "out_id": 31,
-          "out_points": 1,
-          "out_minutes": 21,
-          "gross_pl": 0,
+          "out_points": 4,
+          "out_minutes": 28,
+          "gross_pl": -3,
           "time": "2026-12-04T18:43:34.562562Z"
         },
         {
@@ -8052,7 +8052,7 @@
           "out": "Ødegaard",
           "out_id": 15,
           "out_points": 1,
-          "out_minutes": 21,
+          "out_minutes": 28,
           "gross_pl": 1,
           "time": "2026-12-04T18:43:34.562775Z"
         },
@@ -8094,7 +8094,7 @@
           "out": "Kinsky",
           "out_id": 496,
           "out_points": 1,
-          "out_minutes": 21,
+          "out_minutes": 28,
           "gross_pl": -1,
           "time": "2026-12-04T18:43:34.563093Z"
         },
@@ -8163,9 +8163,9 @@
           "in_minutes": 90,
           "out": "Gabriel",
           "out_id": 4,
-          "out_points": 4,
-          "out_minutes": 21,
-          "gross_pl": -2,
+          "out_points": 3,
+          "out_minutes": 28,
+          "gross_pl": -1,
           "time": "2026-12-04T23:20:48.059765Z"
         },
         {
@@ -8187,9 +8187,9 @@
         "total_transfers": 37,
         "normal_transfers": 12,
         "hit_cost": 8,
-        "gross_player_points_all": 26,
+        "gross_player_points_all": 24,
         "gross_player_points_normal": 17,
-        "net_pl_all": 18,
+        "net_pl_all": 16,
         "net_pl_normal": 9
       },
       "captain_history": [
