@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-06T14:55:27.768Z",
+  "generated_at": "2026-12-06T15:00:51.533Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 56,
       "total_points": 861,
-      "overall_rank": 328978,
+      "overall_rank": 328966,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 55,
       "transfer_cost": 0,
       "net_gameweek_points": 55,
-      "total_points": 766,
-      "overall_rank": 3031733,
+      "total_points": 764,
+      "overall_rank": 3118544,
       "previous_boyos_rank": 4,
       "rank_change": 2
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 33,
       "total_points": 763,
-      "overall_rank": 3162523,
+      "overall_rank": 3162271,
       "previous_boyos_rank": 2,
       "rank_change": -1
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 46,
       "total_points": 760,
-      "overall_rank": 3289787,
+      "overall_rank": 3289556,
       "previous_boyos_rank": 3,
       "rank_change": -1
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 67,
       "total_points": 720,
-      "overall_rank": 5128078,
+      "overall_rank": 5127809,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -718,8 +718,8 @@
           "home": false,
           "kickoff_time": "2026-12-06T14:00:00Z",
           "minutes": 45,
-          "points": 3,
-          "counted_points": 3
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Rodon",
@@ -2003,7 +2003,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 861,
-      "overall_rank": 328978,
+      "overall_rank": 328966,
       "latest_gameweek": 14,
       "gameweek_points": 56,
       "transfer_cost": 0,
@@ -3452,8 +3452,8 @@
       "manager": "Ben Burt",
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
-      "total_points": 766,
-      "overall_rank": 3031733,
+      "total_points": 764,
+      "overall_rank": 3118544,
       "latest_gameweek": 14,
       "gameweek_points": 55,
       "transfer_cost": 0,
@@ -3625,8 +3625,8 @@
             "home": false,
             "kickoff_time": "2026-12-06T14:00:00Z",
             "minutes": 45,
-            "points": 3,
-            "counted_points": 3
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Rodon",
@@ -4112,9 +4112,9 @@
           "player_id": 539,
           "team": "SUN",
           "position": 13,
-          "raw_points": 3,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 3,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": true,
@@ -4122,7 +4122,7 @@
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 2
+          "bonus": 0
         },
         {
           "player": "Rodon",
@@ -4369,9 +4369,9 @@
           "player_id": 539,
           "team": "SUN",
           "position": 13,
-          "raw_points": 3,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 3,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": true,
@@ -4379,7 +4379,7 @@
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 2
+          "bonus": 0
         },
         {
           "player": "Rodon",
@@ -4563,7 +4563,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 763,
-      "overall_rank": 3162523,
+      "overall_rank": 3162271,
       "latest_gameweek": 14,
       "gameweek_points": 33,
       "transfer_cost": 0,
@@ -5825,7 +5825,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 760,
-      "overall_rank": 3289787,
+      "overall_rank": 3289556,
       "latest_gameweek": 14,
       "gameweek_points": 46,
       "transfer_cost": 0,
@@ -7233,7 +7233,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 720,
-      "overall_rank": 5128078,
+      "overall_rank": 5127809,
       "latest_gameweek": 14,
       "gameweek_points": 67,
       "transfer_cost": 0,
