@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-06T17:10:28.003Z",
+  "generated_at": "2026-12-06T17:15:31.503Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -276,19 +276,6 @@
   "standings": [
     {
       "rank": 1,
-      "name": "George",
-      "manager": "George Lane",
-      "team_name": "TheRoseGardeb",
-      "gameweek_points": 19,
-      "transfer_cost": 0,
-      "net_gameweek_points": 19,
-      "total_points": 864,
-      "overall_rank": 335324,
-      "previous_league_rank": 1,
-      "rank_change": 0
-    },
-    {
-      "rank": 2,
       "name": "Joe",
       "manager": "Joe Burke",
       "team_name": "Roper To Beat",
@@ -296,9 +283,22 @@
       "transfer_cost": 0,
       "net_gameweek_points": 56,
       "total_points": 861,
-      "overall_rank": 376122,
+      "overall_rank": 359809,
       "previous_league_rank": 2,
-      "rank_change": 0
+      "rank_change": 1
+    },
+    {
+      "rank": 2,
+      "name": "George",
+      "manager": "George Lane",
+      "team_name": "TheRoseGardeb",
+      "gameweek_points": 19,
+      "transfer_cost": 0,
+      "net_gameweek_points": 19,
+      "total_points": 860,
+      "overall_rank": 369214,
+      "previous_league_rank": 1,
+      "rank_change": -1
     },
     {
       "rank": 3,
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 67,
       "total_points": 721,
-      "overall_rank": 5304934,
+      "overall_rank": 5238602,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -363,11 +363,11 @@
         "value": 8
       },
       {
-        "name": "George",
+        "name": "Joe",
         "value": 0
       },
       {
-        "name": "Joe",
+        "name": "George",
         "value": 0
       }
     ],
@@ -415,11 +415,11 @@
     ],
     "weekly_wins": [
       {
-        "name": "George",
+        "name": "Joe",
         "wins": 6
       },
       {
-        "name": "Joe",
+        "name": "George",
         "wins": 6
       },
       {
@@ -684,1123 +684,12 @@
   },
   "managers": [
     {
-      "name": "George",
-      "manager": "George Lane",
-      "entry_id": 8848218,
-      "team_name": "TheRoseGardeb",
-      "total_points": 864,
-      "overall_rank": 335324,
-      "latest_gameweek": 14,
-      "gameweek_points": 19,
-      "transfer_cost": 0,
-      "net_gameweek_points": 19,
-      "points_on_bench": 10,
-      "captain": {
-        "player": "Evanilson",
-        "raw_points": 2,
-        "counted_points": 4,
-        "minutes": 90
-      },
-      "vice_captain": {
-        "player": "Haaland",
-        "raw_points": 6,
-        "minutes": 90
-      },
-      "active_chip": null,
-      "transfers": [],
-      "transfer_history": [
-        {
-          "gameweek": 3,
-          "chip": null,
-          "in": "Strand Larsen",
-          "in_id": 222,
-          "in_points": 1,
-          "in_minutes": 45,
-          "out": "Mateta",
-          "out_id": 223,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 1,
-          "time": "2026-09-02T05:49:09.304050Z"
-        },
-        {
-          "gameweek": 3,
-          "chip": null,
-          "in": "Cherki",
-          "in_id": 399,
-          "in_points": 3,
-          "in_minutes": 65,
-          "out": "Tzolis",
-          "out_id": 557,
-          "out_points": 5,
-          "out_minutes": 90,
-          "gross_pl": -2,
-          "time": "2026-09-02T05:49:09.309664Z"
-        },
-        {
-          "gameweek": 8,
-          "chip": null,
-          "in": "Palmer",
-          "in_id": 154,
-          "in_points": -1,
-          "in_minutes": 79,
-          "out": "Semenyo",
-          "out_id": 397,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": -1,
-          "time": "2026-10-20T15:40:43.436551Z"
-        },
-        {
-          "gameweek": 8,
-          "chip": null,
-          "in": "King",
-          "in_id": 268,
-          "in_points": 6,
-          "in_minutes": 80,
-          "out": "Szoboszlai",
-          "out_id": 368,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 6,
-          "time": "2026-10-20T15:40:43.440371Z"
-        },
-        {
-          "gameweek": 9,
-          "chip": "wildcard",
-          "in": "Yalcouyé",
-          "in_id": 605,
-          "in_points": 1,
-          "in_minutes": 18,
-          "out": "Mbeumo",
-          "out_id": 427,
-          "out_points": 1,
-          "out_minutes": 90,
-          "gross_pl": 0,
-          "time": "2026-10-31T09:37:00.870512Z"
-        },
-        {
-          "gameweek": 9,
-          "chip": "wildcard",
-          "in": "Neto",
-          "in_id": 156,
-          "in_points": 3,
-          "in_minutes": 86,
-          "out": "Cherki",
-          "out_id": 399,
-          "out_points": 1,
-          "out_minutes": 35,
-          "gross_pl": 2,
-          "time": "2026-10-31T09:37:00.870663Z"
-        },
-        {
-          "gameweek": 9,
-          "chip": "wildcard",
-          "in": "Barnes",
-          "in_id": 453,
-          "in_points": 2,
-          "in_minutes": 90,
-          "out": "Groß",
-          "out_id": 124,
-          "out_points": 2,
-          "out_minutes": 90,
-          "gross_pl": 0,
-          "time": "2026-10-31T09:37:00.870775Z"
-        },
-        {
-          "gameweek": 9,
-          "chip": "wildcard",
-          "in": "Tavernier",
-          "in_id": 68,
-          "in_points": 3,
-          "in_minutes": 90,
-          "out": "King",
-          "out_id": 268,
-          "out_points": 2,
-          "out_minutes": 78,
-          "gross_pl": 1,
-          "time": "2026-10-31T09:37:00.870878Z"
-        },
-        {
-          "gameweek": 9,
-          "chip": "wildcard",
-          "in": "Gabriel",
-          "in_id": 4,
-          "in_points": 6,
-          "in_minutes": 90,
-          "out": "Virgil",
-          "out_id": 356,
-          "out_points": 1,
-          "out_minutes": 90,
-          "gross_pl": 5,
-          "time": "2026-10-31T09:37:00.870979Z"
-        },
-        {
-          "gameweek": 9,
-          "chip": "wildcard",
-          "in": "Hill",
-          "in_id": 60,
-          "in_points": 6,
-          "in_minutes": 90,
-          "out": "Calafiori",
-          "out_id": 8,
-          "out_points": 6,
-          "out_minutes": 90,
-          "gross_pl": 0,
-          "time": "2026-10-31T09:37:00.871082Z"
-        },
-        {
-          "gameweek": 9,
-          "chip": "wildcard",
-          "in": "Van Hecke",
-          "in_id": 112,
-          "in_points": 15,
-          "in_minutes": 90,
-          "out": "Ajer",
-          "out_id": 87,
-          "out_points": 8,
-          "out_minutes": 90,
-          "gross_pl": 7,
-          "time": "2026-10-31T09:37:00.871181Z"
-        },
-        {
-          "gameweek": 9,
-          "chip": "wildcard",
-          "in": "Justin",
-          "in_id": 332,
-          "in_points": 2,
-          "in_minutes": 83,
-          "out": "Shaw",
-          "out_id": 423,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 2,
-          "time": "2026-10-31T09:37:00.871289Z"
-        },
-        {
-          "gameweek": 9,
-          "chip": "wildcard",
-          "in": "Evanilson",
-          "in_id": 79,
-          "in_points": 9,
-          "in_minutes": 75,
-          "out": "Calvert-Lewin",
-          "out_id": 346,
-          "out_points": 2,
-          "out_minutes": 90,
-          "gross_pl": 7,
-          "time": "2026-10-31T09:37:00.871389Z"
-        },
-        {
-          "gameweek": 9,
-          "chip": "wildcard",
-          "in": "N.Jackson",
-          "in_id": 166,
-          "in_points": 9,
-          "in_minutes": 90,
-          "out": "Strand Larsen",
-          "out_id": 222,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 9,
-          "time": "2026-10-31T09:37:00.871489Z"
-        },
-        {
-          "gameweek": 12,
-          "chip": null,
-          "in": "Szoboszlai",
-          "in_id": 368,
-          "in_points": 10,
-          "in_minutes": 90,
-          "out": "Yalcouyé",
-          "out_id": 605,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 10,
-          "time": "2026-11-24T12:14:15.811650Z"
-        },
-        {
-          "gameweek": 12,
-          "chip": null,
-          "in": "Wirtz",
-          "in_id": 366,
-          "in_points": 7,
-          "in_minutes": 88,
-          "out": "Palmer",
-          "out_id": 154,
-          "out_points": 2,
-          "out_minutes": 90,
-          "gross_pl": 5,
-          "time": "2026-11-24T12:14:15.816080Z"
-        }
-      ],
-      "transfer_summary": {
-        "total_transfers": 16,
-        "normal_transfers": 6,
-        "wildcard_freehit_transfers": 10,
-        "active_transfer_gameweeks": 4,
-        "transfer_gameweeks": [
-          {
-            "gameweek": 3,
-            "count": 2,
-            "chip": null,
-            "transfer_cost": 0,
-            "gross_pl": -1,
-            "net_pl": -1,
-            "transfers": [
-              {
-                "in": "Strand Larsen",
-                "out": "Mateta",
-                "gross_pl": 1
-              },
-              {
-                "in": "Cherki",
-                "out": "Tzolis",
-                "gross_pl": -2
-              }
-            ]
-          },
-          {
-            "gameweek": 8,
-            "count": 2,
-            "chip": null,
-            "transfer_cost": 0,
-            "gross_pl": 5,
-            "net_pl": 5,
-            "transfers": [
-              {
-                "in": "Palmer",
-                "out": "Semenyo",
-                "gross_pl": -1
-              },
-              {
-                "in": "King",
-                "out": "Szoboszlai",
-                "gross_pl": 6
-              }
-            ]
-          },
-          {
-            "gameweek": 9,
-            "count": 10,
-            "chip": "wildcard",
-            "transfer_cost": 0,
-            "gross_pl": 33,
-            "net_pl": 33,
-            "transfers": [
-              {
-                "in": "Yalcouyé",
-                "out": "Mbeumo",
-                "gross_pl": 0
-              },
-              {
-                "in": "Neto",
-                "out": "Cherki",
-                "gross_pl": 2
-              },
-              {
-                "in": "Barnes",
-                "out": "Groß",
-                "gross_pl": 0
-              },
-              {
-                "in": "Tavernier",
-                "out": "King",
-                "gross_pl": 1
-              },
-              {
-                "in": "Gabriel",
-                "out": "Virgil",
-                "gross_pl": 5
-              },
-              {
-                "in": "Hill",
-                "out": "Calafiori",
-                "gross_pl": 0
-              },
-              {
-                "in": "Van Hecke",
-                "out": "Ajer",
-                "gross_pl": 7
-              },
-              {
-                "in": "Justin",
-                "out": "Shaw",
-                "gross_pl": 2
-              },
-              {
-                "in": "Evanilson",
-                "out": "Calvert-Lewin",
-                "gross_pl": 7
-              },
-              {
-                "in": "N.Jackson",
-                "out": "Strand Larsen",
-                "gross_pl": 9
-              }
-            ]
-          },
-          {
-            "gameweek": 12,
-            "count": 2,
-            "chip": null,
-            "transfer_cost": 0,
-            "gross_pl": 15,
-            "net_pl": 15,
-            "transfers": [
-              {
-                "in": "Szoboszlai",
-                "out": "Yalcouyé",
-                "gross_pl": 10
-              },
-              {
-                "in": "Wirtz",
-                "out": "Palmer",
-                "gross_pl": 5
-              }
-            ]
-          }
-        ],
-        "gross_player_points_all": 52,
-        "gross_player_points_normal": 19,
-        "hit_cost": 0,
-        "hit_count_equivalent": 0,
-        "net_pl_all": 52,
-        "net_pl_normal": 19,
-        "best_normal_transfer": {
-          "gameweek": 12,
-          "chip": null,
-          "in": "Szoboszlai",
-          "in_id": 368,
-          "in_points": 10,
-          "in_minutes": 90,
-          "out": "Yalcouyé",
-          "out_id": 605,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 10,
-          "time": "2026-11-24T12:14:15.811650Z"
-        },
-        "worst_normal_transfer": {
-          "gameweek": 3,
-          "chip": null,
-          "in": "Cherki",
-          "in_id": 399,
-          "in_points": 3,
-          "in_minutes": 65,
-          "out": "Tzolis",
-          "out_id": 557,
-          "out_points": 5,
-          "out_minutes": 90,
-          "gross_pl": -2,
-          "time": "2026-09-02T05:49:09.309664Z"
-        },
-        "sub_60_minute_buys": 1,
-        "sub_60_minute_buy_details": [
-          {
-            "gameweek": 3,
-            "chip": null,
-            "in": "Strand Larsen",
-            "in_id": 222,
-            "in_points": 1,
-            "in_minutes": 45,
-            "out": "Mateta",
-            "out_id": 223,
-            "out_points": 0,
-            "out_minutes": 0,
-            "gross_pl": 1,
-            "time": "2026-09-02T05:49:09.304050Z"
-          }
-        ]
-      },
-      "transfer_pl": {
-        "gross_player_points": 52,
-        "hit_cost": 0,
-        "net": 52
-      },
-      "captain_history": [
-        {
-          "gameweek": 1,
-          "captain": "Haaland",
-          "captain_points": 2,
-          "captain_minutes": 90,
-          "vice_captain": "Raya",
-          "vice_points": 6,
-          "vice_minutes": 90,
-          "best_starting_player": "Calafiori",
-          "best_starting_points": 9,
-          "captain_points_missed_vs_best_starter": 7,
-          "chip": null
-        },
-        {
-          "gameweek": 2,
-          "captain": "Haaland",
-          "captain_points": 13,
-          "captain_minutes": 90,
-          "vice_captain": "Raya",
-          "vice_points": 6,
-          "vice_minutes": 90,
-          "best_starting_player": "Haaland",
-          "best_starting_points": 13,
-          "captain_points_missed_vs_best_starter": 0,
-          "chip": null
-        },
-        {
-          "gameweek": 3,
-          "captain": "Haaland",
-          "captain_points": 9,
-          "captain_minutes": 90,
-          "vice_captain": "Raya",
-          "vice_points": 3,
-          "vice_minutes": 90,
-          "best_starting_player": "Haaland",
-          "best_starting_points": 9,
-          "captain_points_missed_vs_best_starter": 0,
-          "chip": null
-        },
-        {
-          "gameweek": 4,
-          "captain": "Haaland",
-          "captain_points": 9,
-          "captain_minutes": 90,
-          "vice_captain": "Raya",
-          "vice_points": 14,
-          "vice_minutes": 90,
-          "best_starting_player": "Groß",
-          "best_starting_points": 17,
-          "captain_points_missed_vs_best_starter": 8,
-          "chip": null
-        },
-        {
-          "gameweek": 5,
-          "captain": "Haaland",
-          "captain_points": 6,
-          "captain_minutes": 90,
-          "vice_captain": "Raya",
-          "vice_points": 1,
-          "vice_minutes": 90,
-          "best_starting_player": "Semenyo",
-          "best_starting_points": 17,
-          "captain_points_missed_vs_best_starter": 11,
-          "chip": null
-        },
-        {
-          "gameweek": 6,
-          "captain": "Haaland",
-          "captain_points": 6,
-          "captain_minutes": 79,
-          "vice_captain": "Mbeumo",
-          "vice_points": 8,
-          "vice_minutes": 90,
-          "best_starting_player": "O'Shea",
-          "best_starting_points": 11,
-          "captain_points_missed_vs_best_starter": 5,
-          "chip": null
-        },
-        {
-          "gameweek": 7,
-          "captain": "Haaland",
-          "captain_points": 13,
-          "captain_minutes": 90,
-          "vice_captain": "Mbeumo",
-          "vice_points": 8,
-          "vice_minutes": 90,
-          "best_starting_player": "Haaland",
-          "best_starting_points": 13,
-          "captain_points_missed_vs_best_starter": 0,
-          "chip": "3xc"
-        },
-        {
-          "gameweek": 8,
-          "captain": "Haaland",
-          "captain_points": 8,
-          "captain_minutes": 90,
-          "vice_captain": "Mbeumo",
-          "vice_points": 2,
-          "vice_minutes": 90,
-          "best_starting_player": "Virgil",
-          "best_starting_points": 9,
-          "captain_points_missed_vs_best_starter": 1,
-          "chip": null
-        },
-        {
-          "gameweek": 9,
-          "captain": "Haaland",
-          "captain_points": 2,
-          "captain_minutes": 90,
-          "vice_captain": "Palmer",
-          "vice_points": 8,
-          "vice_minutes": 90,
-          "best_starting_player": "Van Hecke",
-          "best_starting_points": 15,
-          "captain_points_missed_vs_best_starter": 13,
-          "chip": "wildcard"
-        },
-        {
-          "gameweek": 10,
-          "captain": "Haaland",
-          "captain_points": 2,
-          "captain_minutes": 90,
-          "vice_captain": "Palmer",
-          "vice_points": 2,
-          "vice_minutes": 90,
-          "best_starting_player": "N.Jackson",
-          "best_starting_points": 11,
-          "captain_points_missed_vs_best_starter": 9,
-          "chip": null
-        },
-        {
-          "gameweek": 11,
-          "captain": "Haaland",
-          "captain_points": 2,
-          "captain_minutes": 90,
-          "vice_captain": "Palmer",
-          "vice_points": 2,
-          "vice_minutes": 90,
-          "best_starting_player": "Hill",
-          "best_starting_points": 14,
-          "captain_points_missed_vs_best_starter": 12,
-          "chip": null
-        },
-        {
-          "gameweek": 12,
-          "captain": "Haaland",
-          "captain_points": 9,
-          "captain_minutes": 90,
-          "vice_captain": "Wirtz",
-          "vice_points": 7,
-          "vice_minutes": 88,
-          "best_starting_player": "Tavernier",
-          "best_starting_points": 10,
-          "captain_points_missed_vs_best_starter": 1,
-          "chip": null
-        },
-        {
-          "gameweek": 13,
-          "captain": "Haaland",
-          "captain_points": 8,
-          "captain_minutes": 90,
-          "vice_captain": "Wirtz",
-          "vice_points": 10,
-          "vice_minutes": 90,
-          "best_starting_player": "Wirtz",
-          "best_starting_points": 10,
-          "captain_points_missed_vs_best_starter": 2,
-          "chip": null
-        },
-        {
-          "gameweek": 14,
-          "captain": "Evanilson",
-          "captain_points": 2,
-          "captain_minutes": 90,
-          "vice_captain": "Haaland",
-          "vice_points": 6,
-          "vice_minutes": 90,
-          "best_starting_player": "Haaland",
-          "best_starting_points": 6,
-          "captain_points_missed_vs_best_starter": 4,
-          "chip": null
-        }
-      ],
-      "season_insights": {
-        "gameweeks_played": 14,
-        "average_net_gw_score": 61.1,
-        "best_gameweek": {
-          "gameweek": 7,
-          "points": 87,
-          "hit": 0,
-          "net_points": 87
-        },
-        "worst_gameweek": {
-          "gameweek": 14,
-          "points": 19,
-          "hit": 0,
-          "net_points": 19
-        },
-        "total_bench_points": 183,
-        "average_bench_points": 13.1,
-        "captain_raw_points": 91,
-        "captain_efficiency_pct_vs_best_starter": 55.5,
-        "captain_points_missed_vs_best_starter": 73,
-        "chips_used": [
-          {
-            "name": "3xc",
-            "time": "2026-10-12T20:58:24.905258Z",
-            "event": 7
-          },
-          {
-            "name": "wildcard",
-            "time": "2026-10-31T09:30:54.845681Z",
-            "event": 9
-          }
-        ]
-      },
-      "bench": [
-        {
-          "player": "Kinsky",
-          "player_id": 496,
-          "position": 12,
-          "raw_points": 1,
-          "multiplier": 0,
-          "counted_points": 0,
-          "captain": false,
-          "vice_captain": false,
-          "bench": true,
-          "minutes": 36,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Van Hecke",
-          "player_id": 112,
-          "position": 13,
-          "raw_points": 1,
-          "multiplier": 0,
-          "counted_points": 0,
-          "captain": false,
-          "vice_captain": false,
-          "bench": true,
-          "minutes": 36,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "O'Shea",
-          "player_id": 304,
-          "position": 14,
-          "raw_points": 3,
-          "multiplier": 0,
-          "counted_points": 0,
-          "captain": false,
-          "vice_captain": false,
-          "bench": true,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Neto",
-          "player_id": 156,
-          "position": 15,
-          "raw_points": 7,
-          "multiplier": 0,
-          "counted_points": 0,
-          "captain": false,
-          "vice_captain": false,
-          "bench": true,
-          "minutes": 82,
-          "goals": 0,
-          "assists": 1,
-          "clean_sheets": 1,
-          "bonus": 1
-        }
-      ],
-      "squad": [
-        {
-          "player": "Raya",
-          "player_id": 1,
-          "position": 1,
-          "raw_points": 2,
-          "multiplier": 1,
-          "counted_points": 2,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 36,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 1
-        },
-        {
-          "player": "Hill",
-          "player_id": 60,
-          "position": 2,
-          "raw_points": 1,
-          "multiplier": 1,
-          "counted_points": 1,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Gabriel",
-          "player_id": 4,
-          "position": 3,
-          "raw_points": 4,
-          "multiplier": 1,
-          "counted_points": 4,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 36,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 3
-        },
-        {
-          "player": "Justin",
-          "player_id": 332,
-          "position": 4,
-          "raw_points": 1,
-          "multiplier": 1,
-          "counted_points": 1,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 75,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Tavernier",
-          "player_id": 68,
-          "position": 5,
-          "raw_points": 2,
-          "multiplier": 1,
-          "counted_points": 2,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 75,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Szoboszlai",
-          "player_id": 368,
-          "position": 6,
-          "raw_points": 2,
-          "multiplier": 1,
-          "counted_points": 2,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Wirtz",
-          "player_id": 366,
-          "position": 7,
-          "raw_points": 2,
-          "multiplier": 1,
-          "counted_points": 2,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 82,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Barnes",
-          "player_id": 453,
-          "position": 8,
-          "raw_points": 2,
-          "multiplier": 1,
-          "counted_points": 2,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Haaland",
-          "player_id": 411,
-          "position": 9,
-          "raw_points": 6,
-          "multiplier": 1,
-          "counted_points": 6,
-          "captain": false,
-          "vice_captain": true,
-          "bench": false,
-          "minutes": 90,
-          "goals": 1,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "N.Jackson",
-          "player_id": 166,
-          "position": 10,
-          "raw_points": 1,
-          "multiplier": 1,
-          "counted_points": 1,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 59,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Evanilson",
-          "player_id": 79,
-          "position": 11,
-          "raw_points": 2,
-          "multiplier": 2,
-          "counted_points": 4,
-          "captain": true,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Kinsky",
-          "player_id": 496,
-          "position": 12,
-          "raw_points": 1,
-          "multiplier": 0,
-          "counted_points": 0,
-          "captain": false,
-          "vice_captain": false,
-          "bench": true,
-          "minutes": 36,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Van Hecke",
-          "player_id": 112,
-          "position": 13,
-          "raw_points": 1,
-          "multiplier": 0,
-          "counted_points": 0,
-          "captain": false,
-          "vice_captain": false,
-          "bench": true,
-          "minutes": 36,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "O'Shea",
-          "player_id": 304,
-          "position": 14,
-          "raw_points": 3,
-          "multiplier": 0,
-          "counted_points": 0,
-          "captain": false,
-          "vice_captain": false,
-          "bench": true,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Neto",
-          "player_id": 156,
-          "position": 15,
-          "raw_points": 7,
-          "multiplier": 0,
-          "counted_points": 0,
-          "captain": false,
-          "vice_captain": false,
-          "bench": true,
-          "minutes": 82,
-          "goals": 0,
-          "assists": 1,
-          "clean_sheets": 1,
-          "bonus": 1
-        }
-      ],
-      "previous_gameweek": {
-        "gameweek": 13,
-        "points": 46,
-        "total_points": 837,
-        "overall_rank": 126904,
-        "transfer_cost": 0,
-        "points_on_bench": 24
-      },
-      "gameweek_history": [
-        {
-          "gameweek": 1,
-          "points": 49,
-          "net_points": 49,
-          "total_points": 49,
-          "overall_rank": 4673927,
-          "transfer_cost": 0,
-          "points_on_bench": 10,
-          "chip": null
-        },
-        {
-          "gameweek": 2,
-          "points": 77,
-          "net_points": 77,
-          "total_points": 126,
-          "overall_rank": 5164662,
-          "transfer_cost": 0,
-          "points_on_bench": 14,
-          "chip": null
-        },
-        {
-          "gameweek": 3,
-          "points": 56,
-          "net_points": 56,
-          "total_points": 182,
-          "overall_rank": 4628571,
-          "transfer_cost": 0,
-          "points_on_bench": 11,
-          "chip": null
-        },
-        {
-          "gameweek": 4,
-          "points": 83,
-          "net_points": 83,
-          "total_points": 265,
-          "overall_rank": 3240522,
-          "transfer_cost": 0,
-          "points_on_bench": 16,
-          "chip": null
-        },
-        {
-          "gameweek": 5,
-          "points": 74,
-          "net_points": 74,
-          "total_points": 339,
-          "overall_rank": 1276195,
-          "transfer_cost": 0,
-          "points_on_bench": 8,
-          "chip": null
-        },
-        {
-          "gameweek": 6,
-          "points": 73,
-          "net_points": 73,
-          "total_points": 412,
-          "overall_rank": 976197,
-          "transfer_cost": 0,
-          "points_on_bench": 8,
-          "chip": null
-        },
-        {
-          "gameweek": 7,
-          "points": 87,
-          "net_points": 87,
-          "total_points": 499,
-          "overall_rank": 418224,
-          "transfer_cost": 0,
-          "points_on_bench": 5,
-          "chip": "3xc"
-        },
-        {
-          "gameweek": 8,
-          "points": 44,
-          "net_points": 44,
-          "total_points": 543,
-          "overall_rank": 501871,
-          "transfer_cost": 0,
-          "points_on_bench": 11,
-          "chip": null
-        },
-        {
-          "gameweek": 9,
-          "points": 63,
-          "net_points": 63,
-          "total_points": 606,
-          "overall_rank": 404804,
-          "transfer_cost": 0,
-          "points_on_bench": 17,
-          "chip": "wildcard"
-        },
-        {
-          "gameweek": 10,
-          "points": 53,
-          "net_points": 53,
-          "total_points": 659,
-          "overall_rank": 632228,
-          "transfer_cost": 0,
-          "points_on_bench": 14,
-          "chip": null
-        },
-        {
-          "gameweek": 11,
-          "points": 54,
-          "net_points": 54,
-          "total_points": 713,
-          "overall_rank": 325511,
-          "transfer_cost": 0,
-          "points_on_bench": 12,
-          "chip": null
-        },
-        {
-          "gameweek": 12,
-          "points": 78,
-          "net_points": 78,
-          "total_points": 791,
-          "overall_rank": 98283,
-          "transfer_cost": 0,
-          "points_on_bench": 23,
-          "chip": null
-        },
-        {
-          "gameweek": 13,
-          "points": 46,
-          "net_points": 46,
-          "total_points": 837,
-          "overall_rank": 126904,
-          "transfer_cost": 0,
-          "points_on_bench": 24,
-          "chip": null
-        },
-        {
-          "gameweek": 14,
-          "points": 19,
-          "net_points": 19,
-          "total_points": 837,
-          "overall_rank": 126904,
-          "transfer_cost": 0,
-          "points_on_bench": 10,
-          "chip": null
-        }
-      ]
-    },
-    {
       "name": "Joe",
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 861,
-      "overall_rank": 376122,
+      "overall_rank": 359809,
       "latest_gameweek": 14,
       "gameweek_points": 56,
       "transfer_cost": 0,
@@ -2958,17 +1847,17 @@
           "player": "Konsa",
           "player_id": 31,
           "position": 14,
-          "raw_points": 4,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 36,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 0
         },
         {
           "player": "Calafiori",
@@ -2980,7 +1869,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 36,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3200,17 +2089,17 @@
           "player": "Konsa",
           "player_id": 31,
           "position": 14,
-          "raw_points": 4,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 36,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 0
         },
         {
           "player": "Calafiori",
@@ -3222,7 +2111,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 36,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3381,12 +2270,1123 @@
       ]
     },
     {
+      "name": "George",
+      "manager": "George Lane",
+      "entry_id": 8848218,
+      "team_name": "TheRoseGardeb",
+      "total_points": 860,
+      "overall_rank": 369214,
+      "latest_gameweek": 14,
+      "gameweek_points": 19,
+      "transfer_cost": 0,
+      "net_gameweek_points": 19,
+      "points_on_bench": 10,
+      "captain": {
+        "player": "Evanilson",
+        "raw_points": 2,
+        "counted_points": 4,
+        "minutes": 90
+      },
+      "vice_captain": {
+        "player": "Haaland",
+        "raw_points": 6,
+        "minutes": 90
+      },
+      "active_chip": null,
+      "transfers": [],
+      "transfer_history": [
+        {
+          "gameweek": 3,
+          "chip": null,
+          "in": "Strand Larsen",
+          "in_id": 222,
+          "in_points": 1,
+          "in_minutes": 45,
+          "out": "Mateta",
+          "out_id": 223,
+          "out_points": 0,
+          "out_minutes": 0,
+          "gross_pl": 1,
+          "time": "2026-09-02T05:49:09.304050Z"
+        },
+        {
+          "gameweek": 3,
+          "chip": null,
+          "in": "Cherki",
+          "in_id": 399,
+          "in_points": 3,
+          "in_minutes": 65,
+          "out": "Tzolis",
+          "out_id": 557,
+          "out_points": 5,
+          "out_minutes": 90,
+          "gross_pl": -2,
+          "time": "2026-09-02T05:49:09.309664Z"
+        },
+        {
+          "gameweek": 8,
+          "chip": null,
+          "in": "Palmer",
+          "in_id": 154,
+          "in_points": -1,
+          "in_minutes": 79,
+          "out": "Semenyo",
+          "out_id": 397,
+          "out_points": 0,
+          "out_minutes": 0,
+          "gross_pl": -1,
+          "time": "2026-10-20T15:40:43.436551Z"
+        },
+        {
+          "gameweek": 8,
+          "chip": null,
+          "in": "King",
+          "in_id": 268,
+          "in_points": 6,
+          "in_minutes": 80,
+          "out": "Szoboszlai",
+          "out_id": 368,
+          "out_points": 0,
+          "out_minutes": 0,
+          "gross_pl": 6,
+          "time": "2026-10-20T15:40:43.440371Z"
+        },
+        {
+          "gameweek": 9,
+          "chip": "wildcard",
+          "in": "Yalcouyé",
+          "in_id": 605,
+          "in_points": 1,
+          "in_minutes": 18,
+          "out": "Mbeumo",
+          "out_id": 427,
+          "out_points": 1,
+          "out_minutes": 90,
+          "gross_pl": 0,
+          "time": "2026-10-31T09:37:00.870512Z"
+        },
+        {
+          "gameweek": 9,
+          "chip": "wildcard",
+          "in": "Neto",
+          "in_id": 156,
+          "in_points": 3,
+          "in_minutes": 86,
+          "out": "Cherki",
+          "out_id": 399,
+          "out_points": 1,
+          "out_minutes": 35,
+          "gross_pl": 2,
+          "time": "2026-10-31T09:37:00.870663Z"
+        },
+        {
+          "gameweek": 9,
+          "chip": "wildcard",
+          "in": "Barnes",
+          "in_id": 453,
+          "in_points": 2,
+          "in_minutes": 90,
+          "out": "Groß",
+          "out_id": 124,
+          "out_points": 2,
+          "out_minutes": 90,
+          "gross_pl": 0,
+          "time": "2026-10-31T09:37:00.870775Z"
+        },
+        {
+          "gameweek": 9,
+          "chip": "wildcard",
+          "in": "Tavernier",
+          "in_id": 68,
+          "in_points": 3,
+          "in_minutes": 90,
+          "out": "King",
+          "out_id": 268,
+          "out_points": 2,
+          "out_minutes": 78,
+          "gross_pl": 1,
+          "time": "2026-10-31T09:37:00.870878Z"
+        },
+        {
+          "gameweek": 9,
+          "chip": "wildcard",
+          "in": "Gabriel",
+          "in_id": 4,
+          "in_points": 6,
+          "in_minutes": 90,
+          "out": "Virgil",
+          "out_id": 356,
+          "out_points": 1,
+          "out_minutes": 90,
+          "gross_pl": 5,
+          "time": "2026-10-31T09:37:00.870979Z"
+        },
+        {
+          "gameweek": 9,
+          "chip": "wildcard",
+          "in": "Hill",
+          "in_id": 60,
+          "in_points": 6,
+          "in_minutes": 90,
+          "out": "Calafiori",
+          "out_id": 8,
+          "out_points": 6,
+          "out_minutes": 90,
+          "gross_pl": 0,
+          "time": "2026-10-31T09:37:00.871082Z"
+        },
+        {
+          "gameweek": 9,
+          "chip": "wildcard",
+          "in": "Van Hecke",
+          "in_id": 112,
+          "in_points": 15,
+          "in_minutes": 90,
+          "out": "Ajer",
+          "out_id": 87,
+          "out_points": 8,
+          "out_minutes": 90,
+          "gross_pl": 7,
+          "time": "2026-10-31T09:37:00.871181Z"
+        },
+        {
+          "gameweek": 9,
+          "chip": "wildcard",
+          "in": "Justin",
+          "in_id": 332,
+          "in_points": 2,
+          "in_minutes": 83,
+          "out": "Shaw",
+          "out_id": 423,
+          "out_points": 0,
+          "out_minutes": 0,
+          "gross_pl": 2,
+          "time": "2026-10-31T09:37:00.871289Z"
+        },
+        {
+          "gameweek": 9,
+          "chip": "wildcard",
+          "in": "Evanilson",
+          "in_id": 79,
+          "in_points": 9,
+          "in_minutes": 75,
+          "out": "Calvert-Lewin",
+          "out_id": 346,
+          "out_points": 2,
+          "out_minutes": 90,
+          "gross_pl": 7,
+          "time": "2026-10-31T09:37:00.871389Z"
+        },
+        {
+          "gameweek": 9,
+          "chip": "wildcard",
+          "in": "N.Jackson",
+          "in_id": 166,
+          "in_points": 9,
+          "in_minutes": 90,
+          "out": "Strand Larsen",
+          "out_id": 222,
+          "out_points": 0,
+          "out_minutes": 0,
+          "gross_pl": 9,
+          "time": "2026-10-31T09:37:00.871489Z"
+        },
+        {
+          "gameweek": 12,
+          "chip": null,
+          "in": "Szoboszlai",
+          "in_id": 368,
+          "in_points": 10,
+          "in_minutes": 90,
+          "out": "Yalcouyé",
+          "out_id": 605,
+          "out_points": 0,
+          "out_minutes": 0,
+          "gross_pl": 10,
+          "time": "2026-11-24T12:14:15.811650Z"
+        },
+        {
+          "gameweek": 12,
+          "chip": null,
+          "in": "Wirtz",
+          "in_id": 366,
+          "in_points": 7,
+          "in_minutes": 88,
+          "out": "Palmer",
+          "out_id": 154,
+          "out_points": 2,
+          "out_minutes": 90,
+          "gross_pl": 5,
+          "time": "2026-11-24T12:14:15.816080Z"
+        }
+      ],
+      "transfer_summary": {
+        "total_transfers": 16,
+        "normal_transfers": 6,
+        "wildcard_freehit_transfers": 10,
+        "active_transfer_gameweeks": 4,
+        "transfer_gameweeks": [
+          {
+            "gameweek": 3,
+            "count": 2,
+            "chip": null,
+            "transfer_cost": 0,
+            "gross_pl": -1,
+            "net_pl": -1,
+            "transfers": [
+              {
+                "in": "Strand Larsen",
+                "out": "Mateta",
+                "gross_pl": 1
+              },
+              {
+                "in": "Cherki",
+                "out": "Tzolis",
+                "gross_pl": -2
+              }
+            ]
+          },
+          {
+            "gameweek": 8,
+            "count": 2,
+            "chip": null,
+            "transfer_cost": 0,
+            "gross_pl": 5,
+            "net_pl": 5,
+            "transfers": [
+              {
+                "in": "Palmer",
+                "out": "Semenyo",
+                "gross_pl": -1
+              },
+              {
+                "in": "King",
+                "out": "Szoboszlai",
+                "gross_pl": 6
+              }
+            ]
+          },
+          {
+            "gameweek": 9,
+            "count": 10,
+            "chip": "wildcard",
+            "transfer_cost": 0,
+            "gross_pl": 33,
+            "net_pl": 33,
+            "transfers": [
+              {
+                "in": "Yalcouyé",
+                "out": "Mbeumo",
+                "gross_pl": 0
+              },
+              {
+                "in": "Neto",
+                "out": "Cherki",
+                "gross_pl": 2
+              },
+              {
+                "in": "Barnes",
+                "out": "Groß",
+                "gross_pl": 0
+              },
+              {
+                "in": "Tavernier",
+                "out": "King",
+                "gross_pl": 1
+              },
+              {
+                "in": "Gabriel",
+                "out": "Virgil",
+                "gross_pl": 5
+              },
+              {
+                "in": "Hill",
+                "out": "Calafiori",
+                "gross_pl": 0
+              },
+              {
+                "in": "Van Hecke",
+                "out": "Ajer",
+                "gross_pl": 7
+              },
+              {
+                "in": "Justin",
+                "out": "Shaw",
+                "gross_pl": 2
+              },
+              {
+                "in": "Evanilson",
+                "out": "Calvert-Lewin",
+                "gross_pl": 7
+              },
+              {
+                "in": "N.Jackson",
+                "out": "Strand Larsen",
+                "gross_pl": 9
+              }
+            ]
+          },
+          {
+            "gameweek": 12,
+            "count": 2,
+            "chip": null,
+            "transfer_cost": 0,
+            "gross_pl": 15,
+            "net_pl": 15,
+            "transfers": [
+              {
+                "in": "Szoboszlai",
+                "out": "Yalcouyé",
+                "gross_pl": 10
+              },
+              {
+                "in": "Wirtz",
+                "out": "Palmer",
+                "gross_pl": 5
+              }
+            ]
+          }
+        ],
+        "gross_player_points_all": 52,
+        "gross_player_points_normal": 19,
+        "hit_cost": 0,
+        "hit_count_equivalent": 0,
+        "net_pl_all": 52,
+        "net_pl_normal": 19,
+        "best_normal_transfer": {
+          "gameweek": 12,
+          "chip": null,
+          "in": "Szoboszlai",
+          "in_id": 368,
+          "in_points": 10,
+          "in_minutes": 90,
+          "out": "Yalcouyé",
+          "out_id": 605,
+          "out_points": 0,
+          "out_minutes": 0,
+          "gross_pl": 10,
+          "time": "2026-11-24T12:14:15.811650Z"
+        },
+        "worst_normal_transfer": {
+          "gameweek": 3,
+          "chip": null,
+          "in": "Cherki",
+          "in_id": 399,
+          "in_points": 3,
+          "in_minutes": 65,
+          "out": "Tzolis",
+          "out_id": 557,
+          "out_points": 5,
+          "out_minutes": 90,
+          "gross_pl": -2,
+          "time": "2026-09-02T05:49:09.309664Z"
+        },
+        "sub_60_minute_buys": 1,
+        "sub_60_minute_buy_details": [
+          {
+            "gameweek": 3,
+            "chip": null,
+            "in": "Strand Larsen",
+            "in_id": 222,
+            "in_points": 1,
+            "in_minutes": 45,
+            "out": "Mateta",
+            "out_id": 223,
+            "out_points": 0,
+            "out_minutes": 0,
+            "gross_pl": 1,
+            "time": "2026-09-02T05:49:09.304050Z"
+          }
+        ]
+      },
+      "transfer_pl": {
+        "gross_player_points": 52,
+        "hit_cost": 0,
+        "net": 52
+      },
+      "captain_history": [
+        {
+          "gameweek": 1,
+          "captain": "Haaland",
+          "captain_points": 2,
+          "captain_minutes": 90,
+          "vice_captain": "Raya",
+          "vice_points": 6,
+          "vice_minutes": 90,
+          "best_starting_player": "Calafiori",
+          "best_starting_points": 9,
+          "captain_points_missed_vs_best_starter": 7,
+          "chip": null
+        },
+        {
+          "gameweek": 2,
+          "captain": "Haaland",
+          "captain_points": 13,
+          "captain_minutes": 90,
+          "vice_captain": "Raya",
+          "vice_points": 6,
+          "vice_minutes": 90,
+          "best_starting_player": "Haaland",
+          "best_starting_points": 13,
+          "captain_points_missed_vs_best_starter": 0,
+          "chip": null
+        },
+        {
+          "gameweek": 3,
+          "captain": "Haaland",
+          "captain_points": 9,
+          "captain_minutes": 90,
+          "vice_captain": "Raya",
+          "vice_points": 3,
+          "vice_minutes": 90,
+          "best_starting_player": "Haaland",
+          "best_starting_points": 9,
+          "captain_points_missed_vs_best_starter": 0,
+          "chip": null
+        },
+        {
+          "gameweek": 4,
+          "captain": "Haaland",
+          "captain_points": 9,
+          "captain_minutes": 90,
+          "vice_captain": "Raya",
+          "vice_points": 14,
+          "vice_minutes": 90,
+          "best_starting_player": "Groß",
+          "best_starting_points": 17,
+          "captain_points_missed_vs_best_starter": 8,
+          "chip": null
+        },
+        {
+          "gameweek": 5,
+          "captain": "Haaland",
+          "captain_points": 6,
+          "captain_minutes": 90,
+          "vice_captain": "Raya",
+          "vice_points": 1,
+          "vice_minutes": 90,
+          "best_starting_player": "Semenyo",
+          "best_starting_points": 17,
+          "captain_points_missed_vs_best_starter": 11,
+          "chip": null
+        },
+        {
+          "gameweek": 6,
+          "captain": "Haaland",
+          "captain_points": 6,
+          "captain_minutes": 79,
+          "vice_captain": "Mbeumo",
+          "vice_points": 8,
+          "vice_minutes": 90,
+          "best_starting_player": "O'Shea",
+          "best_starting_points": 11,
+          "captain_points_missed_vs_best_starter": 5,
+          "chip": null
+        },
+        {
+          "gameweek": 7,
+          "captain": "Haaland",
+          "captain_points": 13,
+          "captain_minutes": 90,
+          "vice_captain": "Mbeumo",
+          "vice_points": 8,
+          "vice_minutes": 90,
+          "best_starting_player": "Haaland",
+          "best_starting_points": 13,
+          "captain_points_missed_vs_best_starter": 0,
+          "chip": "3xc"
+        },
+        {
+          "gameweek": 8,
+          "captain": "Haaland",
+          "captain_points": 8,
+          "captain_minutes": 90,
+          "vice_captain": "Mbeumo",
+          "vice_points": 2,
+          "vice_minutes": 90,
+          "best_starting_player": "Virgil",
+          "best_starting_points": 9,
+          "captain_points_missed_vs_best_starter": 1,
+          "chip": null
+        },
+        {
+          "gameweek": 9,
+          "captain": "Haaland",
+          "captain_points": 2,
+          "captain_minutes": 90,
+          "vice_captain": "Palmer",
+          "vice_points": 8,
+          "vice_minutes": 90,
+          "best_starting_player": "Van Hecke",
+          "best_starting_points": 15,
+          "captain_points_missed_vs_best_starter": 13,
+          "chip": "wildcard"
+        },
+        {
+          "gameweek": 10,
+          "captain": "Haaland",
+          "captain_points": 2,
+          "captain_minutes": 90,
+          "vice_captain": "Palmer",
+          "vice_points": 2,
+          "vice_minutes": 90,
+          "best_starting_player": "N.Jackson",
+          "best_starting_points": 11,
+          "captain_points_missed_vs_best_starter": 9,
+          "chip": null
+        },
+        {
+          "gameweek": 11,
+          "captain": "Haaland",
+          "captain_points": 2,
+          "captain_minutes": 90,
+          "vice_captain": "Palmer",
+          "vice_points": 2,
+          "vice_minutes": 90,
+          "best_starting_player": "Hill",
+          "best_starting_points": 14,
+          "captain_points_missed_vs_best_starter": 12,
+          "chip": null
+        },
+        {
+          "gameweek": 12,
+          "captain": "Haaland",
+          "captain_points": 9,
+          "captain_minutes": 90,
+          "vice_captain": "Wirtz",
+          "vice_points": 7,
+          "vice_minutes": 88,
+          "best_starting_player": "Tavernier",
+          "best_starting_points": 10,
+          "captain_points_missed_vs_best_starter": 1,
+          "chip": null
+        },
+        {
+          "gameweek": 13,
+          "captain": "Haaland",
+          "captain_points": 8,
+          "captain_minutes": 90,
+          "vice_captain": "Wirtz",
+          "vice_points": 10,
+          "vice_minutes": 90,
+          "best_starting_player": "Wirtz",
+          "best_starting_points": 10,
+          "captain_points_missed_vs_best_starter": 2,
+          "chip": null
+        },
+        {
+          "gameweek": 14,
+          "captain": "Evanilson",
+          "captain_points": 2,
+          "captain_minutes": 90,
+          "vice_captain": "Haaland",
+          "vice_points": 6,
+          "vice_minutes": 90,
+          "best_starting_player": "Haaland",
+          "best_starting_points": 6,
+          "captain_points_missed_vs_best_starter": 4,
+          "chip": null
+        }
+      ],
+      "season_insights": {
+        "gameweeks_played": 14,
+        "average_net_gw_score": 61.1,
+        "best_gameweek": {
+          "gameweek": 7,
+          "points": 87,
+          "hit": 0,
+          "net_points": 87
+        },
+        "worst_gameweek": {
+          "gameweek": 14,
+          "points": 19,
+          "hit": 0,
+          "net_points": 19
+        },
+        "total_bench_points": 183,
+        "average_bench_points": 13.1,
+        "captain_raw_points": 91,
+        "captain_efficiency_pct_vs_best_starter": 55.5,
+        "captain_points_missed_vs_best_starter": 73,
+        "chips_used": [
+          {
+            "name": "3xc",
+            "time": "2026-10-12T20:58:24.905258Z",
+            "event": 7
+          },
+          {
+            "name": "wildcard",
+            "time": "2026-10-31T09:30:54.845681Z",
+            "event": 9
+          }
+        ]
+      },
+      "bench": [
+        {
+          "player": "Kinsky",
+          "player_id": 496,
+          "position": 12,
+          "raw_points": 1,
+          "multiplier": 0,
+          "counted_points": 0,
+          "captain": false,
+          "vice_captain": false,
+          "bench": true,
+          "minutes": 43,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Van Hecke",
+          "player_id": 112,
+          "position": 13,
+          "raw_points": 1,
+          "multiplier": 0,
+          "counted_points": 0,
+          "captain": false,
+          "vice_captain": false,
+          "bench": true,
+          "minutes": 43,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "O'Shea",
+          "player_id": 304,
+          "position": 14,
+          "raw_points": 3,
+          "multiplier": 0,
+          "counted_points": 0,
+          "captain": false,
+          "vice_captain": false,
+          "bench": true,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Neto",
+          "player_id": 156,
+          "position": 15,
+          "raw_points": 7,
+          "multiplier": 0,
+          "counted_points": 0,
+          "captain": false,
+          "vice_captain": false,
+          "bench": true,
+          "minutes": 82,
+          "goals": 0,
+          "assists": 1,
+          "clean_sheets": 1,
+          "bonus": 1
+        }
+      ],
+      "squad": [
+        {
+          "player": "Raya",
+          "player_id": 1,
+          "position": 1,
+          "raw_points": 1,
+          "multiplier": 1,
+          "counted_points": 1,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 43,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Hill",
+          "player_id": 60,
+          "position": 2,
+          "raw_points": 1,
+          "multiplier": 1,
+          "counted_points": 1,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Gabriel",
+          "player_id": 4,
+          "position": 3,
+          "raw_points": 1,
+          "multiplier": 1,
+          "counted_points": 1,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 43,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Justin",
+          "player_id": 332,
+          "position": 4,
+          "raw_points": 1,
+          "multiplier": 1,
+          "counted_points": 1,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 75,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Tavernier",
+          "player_id": 68,
+          "position": 5,
+          "raw_points": 2,
+          "multiplier": 1,
+          "counted_points": 2,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 75,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Szoboszlai",
+          "player_id": 368,
+          "position": 6,
+          "raw_points": 2,
+          "multiplier": 1,
+          "counted_points": 2,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Wirtz",
+          "player_id": 366,
+          "position": 7,
+          "raw_points": 2,
+          "multiplier": 1,
+          "counted_points": 2,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 82,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Barnes",
+          "player_id": 453,
+          "position": 8,
+          "raw_points": 2,
+          "multiplier": 1,
+          "counted_points": 2,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Haaland",
+          "player_id": 411,
+          "position": 9,
+          "raw_points": 6,
+          "multiplier": 1,
+          "counted_points": 6,
+          "captain": false,
+          "vice_captain": true,
+          "bench": false,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "N.Jackson",
+          "player_id": 166,
+          "position": 10,
+          "raw_points": 1,
+          "multiplier": 1,
+          "counted_points": 1,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 59,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Evanilson",
+          "player_id": 79,
+          "position": 11,
+          "raw_points": 2,
+          "multiplier": 2,
+          "counted_points": 4,
+          "captain": true,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Kinsky",
+          "player_id": 496,
+          "position": 12,
+          "raw_points": 1,
+          "multiplier": 0,
+          "counted_points": 0,
+          "captain": false,
+          "vice_captain": false,
+          "bench": true,
+          "minutes": 43,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Van Hecke",
+          "player_id": 112,
+          "position": 13,
+          "raw_points": 1,
+          "multiplier": 0,
+          "counted_points": 0,
+          "captain": false,
+          "vice_captain": false,
+          "bench": true,
+          "minutes": 43,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "O'Shea",
+          "player_id": 304,
+          "position": 14,
+          "raw_points": 3,
+          "multiplier": 0,
+          "counted_points": 0,
+          "captain": false,
+          "vice_captain": false,
+          "bench": true,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Neto",
+          "player_id": 156,
+          "position": 15,
+          "raw_points": 7,
+          "multiplier": 0,
+          "counted_points": 0,
+          "captain": false,
+          "vice_captain": false,
+          "bench": true,
+          "minutes": 82,
+          "goals": 0,
+          "assists": 1,
+          "clean_sheets": 1,
+          "bonus": 1
+        }
+      ],
+      "previous_gameweek": {
+        "gameweek": 13,
+        "points": 46,
+        "total_points": 837,
+        "overall_rank": 126904,
+        "transfer_cost": 0,
+        "points_on_bench": 24
+      },
+      "gameweek_history": [
+        {
+          "gameweek": 1,
+          "points": 49,
+          "net_points": 49,
+          "total_points": 49,
+          "overall_rank": 4673927,
+          "transfer_cost": 0,
+          "points_on_bench": 10,
+          "chip": null
+        },
+        {
+          "gameweek": 2,
+          "points": 77,
+          "net_points": 77,
+          "total_points": 126,
+          "overall_rank": 5164662,
+          "transfer_cost": 0,
+          "points_on_bench": 14,
+          "chip": null
+        },
+        {
+          "gameweek": 3,
+          "points": 56,
+          "net_points": 56,
+          "total_points": 182,
+          "overall_rank": 4628571,
+          "transfer_cost": 0,
+          "points_on_bench": 11,
+          "chip": null
+        },
+        {
+          "gameweek": 4,
+          "points": 83,
+          "net_points": 83,
+          "total_points": 265,
+          "overall_rank": 3240522,
+          "transfer_cost": 0,
+          "points_on_bench": 16,
+          "chip": null
+        },
+        {
+          "gameweek": 5,
+          "points": 74,
+          "net_points": 74,
+          "total_points": 339,
+          "overall_rank": 1276195,
+          "transfer_cost": 0,
+          "points_on_bench": 8,
+          "chip": null
+        },
+        {
+          "gameweek": 6,
+          "points": 73,
+          "net_points": 73,
+          "total_points": 412,
+          "overall_rank": 976197,
+          "transfer_cost": 0,
+          "points_on_bench": 8,
+          "chip": null
+        },
+        {
+          "gameweek": 7,
+          "points": 87,
+          "net_points": 87,
+          "total_points": 499,
+          "overall_rank": 418224,
+          "transfer_cost": 0,
+          "points_on_bench": 5,
+          "chip": "3xc"
+        },
+        {
+          "gameweek": 8,
+          "points": 44,
+          "net_points": 44,
+          "total_points": 543,
+          "overall_rank": 501871,
+          "transfer_cost": 0,
+          "points_on_bench": 11,
+          "chip": null
+        },
+        {
+          "gameweek": 9,
+          "points": 63,
+          "net_points": 63,
+          "total_points": 606,
+          "overall_rank": 404804,
+          "transfer_cost": 0,
+          "points_on_bench": 17,
+          "chip": "wildcard"
+        },
+        {
+          "gameweek": 10,
+          "points": 53,
+          "net_points": 53,
+          "total_points": 659,
+          "overall_rank": 632228,
+          "transfer_cost": 0,
+          "points_on_bench": 14,
+          "chip": null
+        },
+        {
+          "gameweek": 11,
+          "points": 54,
+          "net_points": 54,
+          "total_points": 713,
+          "overall_rank": 325511,
+          "transfer_cost": 0,
+          "points_on_bench": 12,
+          "chip": null
+        },
+        {
+          "gameweek": 12,
+          "points": 78,
+          "net_points": 78,
+          "total_points": 791,
+          "overall_rank": 98283,
+          "transfer_cost": 0,
+          "points_on_bench": 23,
+          "chip": null
+        },
+        {
+          "gameweek": 13,
+          "points": 46,
+          "net_points": 46,
+          "total_points": 837,
+          "overall_rank": 126904,
+          "transfer_cost": 0,
+          "points_on_bench": 24,
+          "chip": null
+        },
+        {
+          "gameweek": 14,
+          "points": 19,
+          "net_points": 19,
+          "total_points": 837,
+          "overall_rank": 126904,
+          "transfer_cost": 0,
+          "points_on_bench": 10,
+          "chip": null
+        }
+      ]
+    },
+    {
       "name": "Curlo",
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 721,
-      "overall_rank": 5304934,
+      "overall_rank": 5238602,
       "latest_gameweek": 14,
       "gameweek_points": 67,
       "transfer_cost": 0,
@@ -3424,13 +3424,13 @@
           "chip": "freehit",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 4,
-          "in_minutes": 36,
+          "in_points": 1,
+          "in_minutes": 43,
           "out": "Calafiori",
           "out_id": 8,
           "out_points": 1,
-          "out_minutes": 36,
-          "gross_pl": 3,
+          "out_minutes": 43,
+          "gross_pl": 0,
           "time": "2026-12-04T18:43:34.562447Z"
         },
         {
@@ -3442,9 +3442,9 @@
           "in_minutes": 90,
           "out": "Konsa",
           "out_id": 31,
-          "out_points": 4,
-          "out_minutes": 36,
-          "gross_pl": -3,
+          "out_points": 1,
+          "out_minutes": 43,
+          "gross_pl": 0,
           "time": "2026-12-04T18:43:34.562562Z"
         },
         {
@@ -3471,7 +3471,7 @@
           "out": "Ødegaard",
           "out_id": 15,
           "out_points": 1,
-          "out_minutes": 36,
+          "out_minutes": 43,
           "gross_pl": 1,
           "time": "2026-12-04T18:43:34.562775Z"
         },
@@ -3513,7 +3513,7 @@
           "out": "Kinsky",
           "out_id": 496,
           "out_points": 1,
-          "out_minutes": 36,
+          "out_minutes": 43,
           "gross_pl": -1,
           "time": "2026-12-04T18:43:34.563093Z"
         },
@@ -3582,9 +3582,9 @@
           "in_minutes": 90,
           "out": "Gabriel",
           "out_id": 4,
-          "out_points": 4,
-          "out_minutes": 36,
-          "gross_pl": -2,
+          "out_points": 1,
+          "out_minutes": 43,
+          "gross_pl": 1,
           "time": "2026-12-04T23:20:48.059765Z"
         },
         {
@@ -3944,13 +3944,13 @@
           "chip": "freehit",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 4,
-          "in_minutes": 36,
+          "in_points": 1,
+          "in_minutes": 43,
           "out": "Calafiori",
           "out_id": 8,
           "out_points": 1,
-          "out_minutes": 36,
-          "gross_pl": 3,
+          "out_minutes": 43,
+          "gross_pl": 0,
           "time": "2026-12-04T18:43:34.562447Z"
         },
         {
@@ -3962,9 +3962,9 @@
           "in_minutes": 90,
           "out": "Konsa",
           "out_id": 31,
-          "out_points": 4,
-          "out_minutes": 36,
-          "gross_pl": -3,
+          "out_points": 1,
+          "out_minutes": 43,
+          "gross_pl": 0,
           "time": "2026-12-04T18:43:34.562562Z"
         },
         {
@@ -3991,7 +3991,7 @@
           "out": "Ødegaard",
           "out_id": 15,
           "out_points": 1,
-          "out_minutes": 36,
+          "out_minutes": 43,
           "gross_pl": 1,
           "time": "2026-12-04T18:43:34.562775Z"
         },
@@ -4033,7 +4033,7 @@
           "out": "Kinsky",
           "out_id": 496,
           "out_points": 1,
-          "out_minutes": 36,
+          "out_minutes": 43,
           "gross_pl": -1,
           "time": "2026-12-04T18:43:34.563093Z"
         },
@@ -4102,9 +4102,9 @@
           "in_minutes": 90,
           "out": "Gabriel",
           "out_id": 4,
-          "out_points": 4,
-          "out_minutes": 36,
-          "gross_pl": -2,
+          "out_points": 1,
+          "out_minutes": 43,
+          "gross_pl": 1,
           "time": "2026-12-04T23:20:48.059765Z"
         },
         {
@@ -4338,8 +4338,8 @@
             "count": 14,
             "chip": "freehit",
             "transfer_cost": 0,
-            "gross_pl": 19,
-            "net_pl": 19,
+            "gross_pl": 22,
+            "net_pl": 22,
             "transfers": [
               {
                 "in": "Trafford",
@@ -4349,12 +4349,12 @@
               {
                 "in": "Gabriel",
                 "out": "Calafiori",
-                "gross_pl": 3
+                "gross_pl": 0
               },
               {
                 "in": "Silva",
                 "out": "Konsa",
-                "gross_pl": -3
+                "gross_pl": 0
               },
               {
                 "in": "Wirtz",
@@ -4404,7 +4404,7 @@
               {
                 "in": "Thiaw",
                 "out": "Gabriel",
-                "gross_pl": -2
+                "gross_pl": 1
               },
               {
                 "in": "B.Fernandes",
@@ -4414,11 +4414,11 @@
             ]
           }
         ],
-        "gross_player_points_all": 26,
+        "gross_player_points_all": 29,
         "gross_player_points_normal": 17,
         "hit_cost": 8,
         "hit_count_equivalent": 2,
-        "net_pl_all": 18,
+        "net_pl_all": 21,
         "net_pl_normal": 9,
         "best_normal_transfer": {
           "gameweek": 4,
@@ -4509,9 +4509,9 @@
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 26,
+        "gross_player_points": 29,
         "hit_cost": 8,
-        "net": 18
+        "net": 21
       },
       "captain_history": [
         {
