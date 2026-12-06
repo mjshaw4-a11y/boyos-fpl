@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-06T16:25:31.393Z",
+  "generated_at": "2026-12-06T16:30:41.040Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 56,
       "total_points": 861,
-      "overall_rank": 345300,
+      "overall_rank": 345301,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 55,
       "total_points": 771,
-      "overall_rank": 2874282,
+      "overall_rank": 2874283,
       "previous_boyos_rank": 4,
       "rank_change": 2
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 33,
       "total_points": 765,
-      "overall_rank": 3134457,
+      "overall_rank": 3134458,
       "previous_boyos_rank": 2,
       "rank_change": -1
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 46,
       "total_points": 761,
-      "overall_rank": 3305292,
+      "overall_rank": 3305293,
       "previous_boyos_rank": 3,
       "rank_change": -1
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 67,
       "total_points": 721,
-      "overall_rank": 5141279,
+      "overall_rank": 5141280,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -525,16 +525,14 @@
           "minutes": 13,
           "points": 1,
           "counted_points": 0
-        }
-      ],
-      "still_to_play": [
+        },
         {
           "player": "Konsa",
           "team": "ARS",
           "bench": true,
           "captain": false,
           "vice_captain": false,
-          "status": "to_play",
+          "status": "playing",
           "opponent": "TOT",
           "home": false,
           "kickoff_time": "2026-12-06T16:30:00Z",
@@ -548,7 +546,7 @@
           "bench": true,
           "captain": false,
           "vice_captain": false,
-          "status": "to_play",
+          "status": "playing",
           "opponent": "TOT",
           "home": false,
           "kickoff_time": "2026-12-06T16:30:00Z",
@@ -557,6 +555,7 @@
           "counted_points": 0
         }
       ],
+      "still_to_play": [],
       "captain": "Calvert-Lewin",
       "gameweek_points": 56,
       "bench_points": 10,
@@ -610,6 +609,20 @@
           "counted_points": 1
         },
         {
+          "player": "Konsa",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "TOT",
+          "home": false,
+          "kickoff_time": "2026-12-06T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Rogers",
           "team": "CHE",
           "bench": false,
@@ -622,6 +635,20 @@
           "minutes": 90,
           "points": 3,
           "counted_points": 3
+        },
+        {
+          "player": "Ødegaard",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "TOT",
+          "home": false,
+          "kickoff_time": "2026-12-06T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Groß",
@@ -750,42 +777,13 @@
           "counted_points": 2
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Konsa",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "TOT",
-          "home": false,
-          "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Ødegaard",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "TOT",
-          "home": false,
-          "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Calvert-Lewin",
       "gameweek_points": 55,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 9,
-      "starters_still_to_play": 2
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Dave": {
       "played": [],
@@ -831,6 +829,20 @@
           "minutes": 90,
           "points": 4,
           "counted_points": 4
+        },
+        {
+          "player": "Calafiori",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "TOT",
+          "home": false,
+          "kickoff_time": "2026-12-06T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Barnes",
@@ -931,6 +943,20 @@
           "counted_points": 1
         },
         {
+          "player": "Kinsky",
+          "team": "TOT",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "ARS",
+          "home": true,
+          "kickoff_time": "2026-12-06T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Groß",
           "team": "BHA",
           "bench": true,
@@ -943,36 +969,6 @@
           "minutes": 90,
           "points": 3,
           "counted_points": 0
-        }
-      ],
-      "still_to_play": [
-        {
-          "player": "Calafiori",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "TOT",
-          "home": false,
-          "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Kinsky",
-          "team": "TOT",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "ARS",
-          "home": true,
-          "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
         },
         {
           "player": "Konsa",
@@ -980,7 +976,7 @@
           "bench": true,
           "captain": false,
           "vice_captain": false,
-          "status": "to_play",
+          "status": "playing",
           "opponent": "TOT",
           "home": false,
           "kickoff_time": "2026-12-06T16:30:00Z",
@@ -994,7 +990,7 @@
           "bench": true,
           "captain": false,
           "vice_captain": false,
-          "status": "to_play",
+          "status": "playing",
           "opponent": "ARS",
           "home": true,
           "kickoff_time": "2026-12-06T16:30:00Z",
@@ -1003,12 +999,13 @@
           "counted_points": 0
         }
       ],
+      "still_to_play": [],
       "captain": "Barnes",
       "gameweek_points": 33,
       "bench_points": 3,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Manny": {
       "played": [],
@@ -1054,6 +1051,20 @@
           "minutes": 90,
           "points": 4,
           "counted_points": 4
+        },
+        {
+          "player": "Gabriel",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "TOT",
+          "home": false,
+          "kickoff_time": "2026-12-06T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Kluivert",
@@ -1154,6 +1165,20 @@
           "counted_points": 13
         },
         {
+          "player": "Kinsky",
+          "team": "TOT",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "ARS",
+          "home": true,
+          "kickoff_time": "2026-12-06T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Groß",
           "team": "BHA",
           "bench": true,
@@ -1165,6 +1190,20 @@
           "kickoff_time": "2026-12-05T17:30:00Z",
           "minutes": 90,
           "points": 3,
+          "counted_points": 0
+        },
+        {
+          "player": "Konsa",
+          "team": "ARS",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "TOT",
+          "home": false,
+          "kickoff_time": "2026-12-06T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
           "counted_points": 0
         },
         {
@@ -1182,56 +1221,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Gabriel",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "TOT",
-          "home": false,
-          "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Kinsky",
-          "team": "TOT",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "ARS",
-          "home": true,
-          "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Konsa",
-          "team": "ARS",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "TOT",
-          "home": false,
-          "kickoff_time": "2026-12-06T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Haaland",
       "gameweek_points": 46,
       "bench_points": 5,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Curlo": {
       "played": [],
@@ -2003,7 +1999,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 861,
-      "overall_rank": 345300,
+      "overall_rank": 345301,
       "latest_gameweek": 14,
       "gameweek_points": 56,
       "transfer_cost": 0,
@@ -2205,16 +2201,14 @@
             "minutes": 13,
             "points": 1,
             "counted_points": 0
-          }
-        ],
-        "still_to_play": [
+          },
           {
             "player": "Konsa",
             "team": "ARS",
             "bench": true,
             "captain": false,
             "vice_captain": false,
-            "status": "to_play",
+            "status": "playing",
             "opponent": "TOT",
             "home": false,
             "kickoff_time": "2026-12-06T16:30:00Z",
@@ -2228,7 +2222,7 @@
             "bench": true,
             "captain": false,
             "vice_captain": false,
-            "status": "to_play",
+            "status": "playing",
             "opponent": "TOT",
             "home": false,
             "kickoff_time": "2026-12-06T16:30:00Z",
@@ -2237,6 +2231,7 @@
             "counted_points": 0
           }
         ],
+        "still_to_play": [],
         "captain": "Calvert-Lewin",
         "gameweek_points": 56,
         "bench_points": 10,
@@ -3453,7 +3448,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 771,
-      "overall_rank": 2874282,
+      "overall_rank": 2874283,
       "latest_gameweek": 14,
       "gameweek_points": 55,
       "transfer_cost": 0,
@@ -3517,6 +3512,20 @@
             "counted_points": 1
           },
           {
+            "player": "Konsa",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "TOT",
+            "home": false,
+            "kickoff_time": "2026-12-06T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Rogers",
             "team": "CHE",
             "bench": false,
@@ -3529,6 +3538,20 @@
             "minutes": 90,
             "points": 3,
             "counted_points": 3
+          },
+          {
+            "player": "Ødegaard",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "TOT",
+            "home": false,
+            "kickoff_time": "2026-12-06T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Groß",
@@ -3657,42 +3680,13 @@
             "counted_points": 2
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Konsa",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "TOT",
-            "home": false,
-            "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Ødegaard",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "TOT",
-            "home": false,
-            "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Calvert-Lewin",
         "gameweek_points": 55,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 9,
-        "starters_still_to_play": 2
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
@@ -4563,7 +4557,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 765,
-      "overall_rank": 3134457,
+      "overall_rank": 3134458,
       "latest_gameweek": 14,
       "gameweek_points": 33,
       "transfer_cost": 0,
@@ -4625,6 +4619,20 @@
             "minutes": 90,
             "points": 4,
             "counted_points": 4
+          },
+          {
+            "player": "Calafiori",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "TOT",
+            "home": false,
+            "kickoff_time": "2026-12-06T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Barnes",
@@ -4725,6 +4733,20 @@
             "counted_points": 1
           },
           {
+            "player": "Kinsky",
+            "team": "TOT",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "ARS",
+            "home": true,
+            "kickoff_time": "2026-12-06T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Groß",
             "team": "BHA",
             "bench": true,
@@ -4737,36 +4759,6 @@
             "minutes": 90,
             "points": 3,
             "counted_points": 0
-          }
-        ],
-        "still_to_play": [
-          {
-            "player": "Calafiori",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "TOT",
-            "home": false,
-            "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Kinsky",
-            "team": "TOT",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "ARS",
-            "home": true,
-            "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
           },
           {
             "player": "Konsa",
@@ -4774,7 +4766,7 @@
             "bench": true,
             "captain": false,
             "vice_captain": false,
-            "status": "to_play",
+            "status": "playing",
             "opponent": "TOT",
             "home": false,
             "kickoff_time": "2026-12-06T16:30:00Z",
@@ -4788,7 +4780,7 @@
             "bench": true,
             "captain": false,
             "vice_captain": false,
-            "status": "to_play",
+            "status": "playing",
             "opponent": "ARS",
             "home": true,
             "kickoff_time": "2026-12-06T16:30:00Z",
@@ -4797,12 +4789,13 @@
             "counted_points": 0
           }
         ],
+        "still_to_play": [],
         "captain": "Barnes",
         "gameweek_points": 33,
         "bench_points": 3,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [],
       "transfer_history": [
@@ -5825,7 +5818,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 761,
-      "overall_rank": 3305292,
+      "overall_rank": 3305293,
       "latest_gameweek": 14,
       "gameweek_points": 46,
       "transfer_cost": 0,
@@ -5887,6 +5880,20 @@
             "minutes": 90,
             "points": 4,
             "counted_points": 4
+          },
+          {
+            "player": "Gabriel",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "TOT",
+            "home": false,
+            "kickoff_time": "2026-12-06T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Kluivert",
@@ -5987,6 +5994,20 @@
             "counted_points": 13
           },
           {
+            "player": "Kinsky",
+            "team": "TOT",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "ARS",
+            "home": true,
+            "kickoff_time": "2026-12-06T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Groß",
             "team": "BHA",
             "bench": true,
@@ -5998,6 +6019,20 @@
             "kickoff_time": "2026-12-05T17:30:00Z",
             "minutes": 90,
             "points": 3,
+            "counted_points": 0
+          },
+          {
+            "player": "Konsa",
+            "team": "ARS",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "TOT",
+            "home": false,
+            "kickoff_time": "2026-12-06T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
             "counted_points": 0
           },
           {
@@ -6015,56 +6050,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Gabriel",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "TOT",
-            "home": false,
-            "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Kinsky",
-            "team": "TOT",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "ARS",
-            "home": true,
-            "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Konsa",
-            "team": "ARS",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "TOT",
-            "home": false,
-            "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Haaland",
         "gameweek_points": 46,
         "bench_points": 5,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
@@ -7233,7 +7225,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 721,
-      "overall_rank": 5141279,
+      "overall_rank": 5141280,
       "latest_gameweek": 14,
       "gameweek_points": 67,
       "transfer_cost": 0,
