@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-06T13:55:20.440Z",
+  "generated_at": "2026-12-06T14:00:50.551Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -387,6 +387,20 @@
           "counted_points": 6
         },
         {
+          "player": "Mykolenko",
+          "team": "EVE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "FUL",
+          "home": true,
+          "kickoff_time": "2026-12-06T14:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Gibbs-White",
           "team": "NFO",
           "bench": false,
@@ -515,20 +529,6 @@
       ],
       "still_to_play": [
         {
-          "player": "Mykolenko",
-          "team": "EVE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "FUL",
-          "home": true,
-          "kickoff_time": "2026-12-06T14:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Konsa",
           "team": "ARS",
           "bench": true,
@@ -561,8 +561,8 @@
       "gameweek_points": 56,
       "bench_points": 10,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Ben": {
       "played": [],
@@ -708,6 +708,20 @@
           "counted_points": 3
         },
         {
+          "player": "O'Nien",
+          "team": "SUN",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "NEW",
+          "home": false,
+          "kickoff_time": "2026-12-06T14:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Rodon",
           "team": "LEE",
           "bench": true,
@@ -764,20 +778,6 @@
           "minutes": 0,
           "points": 0,
           "counted_points": 0
-        },
-        {
-          "player": "O'Nien",
-          "team": "SUN",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "NEW",
-          "home": false,
-          "kickoff_time": "2026-12-06T14:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
         }
       ],
       "captain": "Calvert-Lewin",
@@ -831,6 +831,20 @@
           "minutes": 90,
           "points": 4,
           "counted_points": 4
+        },
+        {
+          "player": "Barnes",
+          "team": "NEW",
+          "bench": false,
+          "captain": true,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "SUN",
+          "home": true,
+          "kickoff_time": "2026-12-06T14:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Wirtz",
@@ -947,20 +961,6 @@
           "counted_points": 0
         },
         {
-          "player": "Barnes",
-          "team": "NEW",
-          "bench": false,
-          "captain": true,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "SUN",
-          "home": true,
-          "kickoff_time": "2026-12-06T14:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Kinsky",
           "team": "TOT",
           "bench": true,
@@ -1007,8 +1007,8 @@
       "gameweek_points": 33,
       "bench_points": 3,
       "starters_played": 0,
-      "starters_playing_now": 9,
-      "starters_still_to_play": 2
+      "starters_playing_now": 10,
+      "starters_still_to_play": 1
     },
     "Manny": {
       "played": [],
@@ -1068,6 +1068,20 @@
           "minutes": 90,
           "points": 2,
           "counted_points": 2
+        },
+        {
+          "player": "Barnes",
+          "team": "NEW",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "SUN",
+          "home": true,
+          "kickoff_time": "2026-12-06T14:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Szoboszlai",
@@ -1184,20 +1198,6 @@
           "counted_points": 0
         },
         {
-          "player": "Barnes",
-          "team": "NEW",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "SUN",
-          "home": true,
-          "kickoff_time": "2026-12-06T14:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Kinsky",
           "team": "TOT",
           "bench": true,
@@ -1230,8 +1230,8 @@
       "gameweek_points": 46,
       "bench_points": 5,
       "starters_played": 0,
-      "starters_playing_now": 9,
-      "starters_still_to_play": 2
+      "starters_playing_now": 10,
+      "starters_still_to_play": 1
     },
     "Curlo": {
       "played": [],
@@ -1305,6 +1305,20 @@
           "minutes": 82,
           "points": 2,
           "counted_points": 2
+        },
+        {
+          "player": "Barnes",
+          "team": "NEW",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "SUN",
+          "home": true,
+          "kickoff_time": "2026-12-06T14:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Tavernier",
@@ -1391,6 +1405,20 @@
           "counted_points": 0
         },
         {
+          "player": "Thiaw",
+          "team": "NEW",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "SUN",
+          "home": true,
+          "kickoff_time": "2026-12-06T14:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Alysson",
           "team": "AVL",
           "bench": true,
@@ -1419,42 +1447,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Barnes",
-          "team": "NEW",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "SUN",
-          "home": true,
-          "kickoff_time": "2026-12-06T14:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Thiaw",
-          "team": "NEW",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "SUN",
-          "home": true,
-          "kickoff_time": "2026-12-06T14:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Calvert-Lewin",
       "gameweek_points": 67,
       "bench_points": 7,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     }
   },
   "league_insights": {
@@ -2068,6 +2067,20 @@
             "counted_points": 6
           },
           {
+            "player": "Mykolenko",
+            "team": "EVE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "FUL",
+            "home": true,
+            "kickoff_time": "2026-12-06T14:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Gibbs-White",
             "team": "NFO",
             "bench": false,
@@ -2196,20 +2209,6 @@
         ],
         "still_to_play": [
           {
-            "player": "Mykolenko",
-            "team": "EVE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "FUL",
-            "home": true,
-            "kickoff_time": "2026-12-06T14:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Konsa",
             "team": "ARS",
             "bench": true,
@@ -2242,8 +2241,8 @@
         "gameweek_points": 56,
         "bench_points": 10,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
@@ -3616,6 +3615,20 @@
             "counted_points": 3
           },
           {
+            "player": "O'Nien",
+            "team": "SUN",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "NEW",
+            "home": false,
+            "kickoff_time": "2026-12-06T14:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Rodon",
             "team": "LEE",
             "bench": true,
@@ -3669,20 +3682,6 @@
             "opponent": "TOT",
             "home": false,
             "kickoff_time": "2026-12-06T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "O'Nien",
-            "team": "SUN",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "NEW",
-            "home": false,
-            "kickoff_time": "2026-12-06T14:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -4628,6 +4627,20 @@
             "counted_points": 4
           },
           {
+            "player": "Barnes",
+            "team": "NEW",
+            "bench": false,
+            "captain": true,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "SUN",
+            "home": true,
+            "kickoff_time": "2026-12-06T14:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Wirtz",
             "team": "LIV",
             "bench": false,
@@ -4742,20 +4755,6 @@
             "counted_points": 0
           },
           {
-            "player": "Barnes",
-            "team": "NEW",
-            "bench": false,
-            "captain": true,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "SUN",
-            "home": true,
-            "kickoff_time": "2026-12-06T14:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Kinsky",
             "team": "TOT",
             "bench": true,
@@ -4802,8 +4801,8 @@
         "gameweek_points": 33,
         "bench_points": 3,
         "starters_played": 0,
-        "starters_playing_now": 9,
-        "starters_still_to_play": 2
+        "starters_playing_now": 10,
+        "starters_still_to_play": 1
       },
       "transfers": [],
       "transfer_history": [
@@ -5904,6 +5903,20 @@
             "counted_points": 2
           },
           {
+            "player": "Barnes",
+            "team": "NEW",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "SUN",
+            "home": true,
+            "kickoff_time": "2026-12-06T14:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Szoboszlai",
             "team": "LIV",
             "bench": false,
@@ -6018,20 +6031,6 @@
             "counted_points": 0
           },
           {
-            "player": "Barnes",
-            "team": "NEW",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "SUN",
-            "home": true,
-            "kickoff_time": "2026-12-06T14:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Kinsky",
             "team": "TOT",
             "bench": true,
@@ -6064,8 +6063,8 @@
         "gameweek_points": 46,
         "bench_points": 5,
         "starters_played": 0,
-        "starters_playing_now": 9,
-        "starters_still_to_play": 2
+        "starters_playing_now": 10,
+        "starters_still_to_play": 1
       },
       "transfers": [
         {
@@ -7326,6 +7325,20 @@
             "counted_points": 2
           },
           {
+            "player": "Barnes",
+            "team": "NEW",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "SUN",
+            "home": true,
+            "kickoff_time": "2026-12-06T14:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Tavernier",
             "team": "BOU",
             "bench": false,
@@ -7410,6 +7423,20 @@
             "counted_points": 0
           },
           {
+            "player": "Thiaw",
+            "team": "NEW",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "SUN",
+            "home": true,
+            "kickoff_time": "2026-12-06T14:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Alysson",
             "team": "AVL",
             "bench": true,
@@ -7438,42 +7465,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Barnes",
-            "team": "NEW",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "SUN",
-            "home": true,
-            "kickoff_time": "2026-12-06T14:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Thiaw",
-            "team": "NEW",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "SUN",
-            "home": true,
-            "kickoff_time": "2026-12-06T14:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Calvert-Lewin",
         "gameweek_points": 67,
         "bench_points": 7,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
