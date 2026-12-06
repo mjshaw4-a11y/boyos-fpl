@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-06T18:20:28.307Z",
+  "generated_at": "2026-12-06T18:25:22.262Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 56,
       "total_points": 861,
-      "overall_rank": 398219,
+      "overall_rank": 404318,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 55,
       "total_points": 776,
-      "overall_rank": 2920682,
+      "overall_rank": 2945086,
       "previous_boyos_rank": 4,
       "rank_change": 2
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 46,
       "transfer_cost": 0,
       "net_gameweek_points": 46,
-      "total_points": 769,
-      "overall_rank": 3226060,
+      "total_points": 771,
+      "overall_rank": 3161325,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 33,
       "total_points": 767,
-      "overall_rank": 3322837,
+      "overall_rank": 3349111,
       "previous_boyos_rank": 2,
       "rank_change": -2
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 67,
       "total_points": 721,
-      "overall_rank": 5449259,
+      "overall_rank": 5480310,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -841,8 +841,8 @@
           "home": false,
           "kickoff_time": "2026-12-06T16:30:00Z",
           "minutes": 90,
-          "points": 8,
-          "counted_points": 8
+          "points": 10,
+          "counted_points": 10
         },
         {
           "player": "Kluivert",
@@ -1999,7 +1999,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 861,
-      "overall_rank": 398219,
+      "overall_rank": 404318,
       "latest_gameweek": 14,
       "gameweek_points": 56,
       "transfer_cost": 0,
@@ -3448,7 +3448,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 776,
-      "overall_rank": 2920682,
+      "overall_rank": 2945086,
       "latest_gameweek": 14,
       "gameweek_points": 55,
       "transfer_cost": 0,
@@ -4556,8 +4556,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 769,
-      "overall_rank": 3226060,
+      "total_points": 771,
+      "overall_rank": 3161325,
       "latest_gameweek": 14,
       "gameweek_points": 46,
       "transfer_cost": 0,
@@ -4631,8 +4631,8 @@
             "home": false,
             "kickoff_time": "2026-12-06T16:30:00Z",
             "minutes": 90,
-            "points": 8,
-            "counted_points": 8
+            "points": 10,
+            "counted_points": 10
           },
           {
             "player": "Kluivert",
@@ -4859,13 +4859,13 @@
           "chip": "wildcard",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 8,
+          "in_points": 10,
           "in_minutes": 90,
           "out": "Calafiori",
           "out_id": 8,
           "out_points": 2,
           "out_minutes": 60,
-          "gross_pl": 6,
+          "gross_pl": 8,
           "time": "2026-12-05T07:34:10.990049Z"
         },
         {
@@ -5225,13 +5225,13 @@
           "chip": "wildcard",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 8,
+          "in_points": 10,
           "in_minutes": 90,
           "out": "Calafiori",
           "out_id": 8,
           "out_points": 2,
           "out_minutes": 60,
-          "gross_pl": 6,
+          "gross_pl": 8,
           "time": "2026-12-05T07:34:10.990049Z"
         },
         {
@@ -5267,9 +5267,9 @@
         "total_transfers": 26,
         "normal_transfers": 11,
         "hit_cost": 4,
-        "gross_player_points_all": 46,
+        "gross_player_points_all": 48,
         "gross_player_points_normal": 28,
-        "net_pl_all": 42,
+        "net_pl_all": 44,
         "net_pl_normal": 24
       },
       "captain_history": [
@@ -5607,9 +5607,9 @@
           "player_id": 4,
           "team": "ARS",
           "position": 4,
-          "raw_points": 8,
+          "raw_points": 10,
           "multiplier": 1,
-          "counted_points": 8,
+          "counted_points": 10,
           "captain": false,
           "vice_captain": false,
           "bench": false,
@@ -5617,7 +5617,7 @@
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 2
         },
         {
           "player": "Kluivert",
@@ -5964,7 +5964,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 767,
-      "overall_rank": 3322837,
+      "overall_rank": 3349111,
       "latest_gameweek": 14,
       "gameweek_points": 33,
       "transfer_cost": 0,
@@ -7225,7 +7225,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 721,
-      "overall_rank": 5449259,
+      "overall_rank": 5480310,
       "latest_gameweek": 14,
       "gameweek_points": 67,
       "transfer_cost": 0,
@@ -7485,13 +7485,13 @@
           "chip": "freehit",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 8,
+          "in_points": 10,
           "in_minutes": 90,
           "out": "Calafiori",
           "out_id": 8,
           "out_points": 2,
           "out_minutes": 60,
-          "gross_pl": 6,
+          "gross_pl": 8,
           "time": "2026-12-04T18:43:34.562447Z"
         },
         {
@@ -7643,9 +7643,9 @@
           "in_minutes": 90,
           "out": "Gabriel",
           "out_id": 4,
-          "out_points": 8,
+          "out_points": 10,
           "out_minutes": 90,
-          "gross_pl": -6,
+          "gross_pl": -8,
           "time": "2026-12-04T23:20:48.059765Z"
         },
         {
@@ -8005,13 +8005,13 @@
           "chip": "freehit",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 8,
+          "in_points": 10,
           "in_minutes": 90,
           "out": "Calafiori",
           "out_id": 8,
           "out_points": 2,
           "out_minutes": 60,
-          "gross_pl": 6,
+          "gross_pl": 8,
           "time": "2026-12-04T18:43:34.562447Z"
         },
         {
@@ -8163,9 +8163,9 @@
           "in_minutes": 90,
           "out": "Gabriel",
           "out_id": 4,
-          "out_points": 8,
+          "out_points": 10,
           "out_minutes": 90,
-          "gross_pl": -6,
+          "gross_pl": -8,
           "time": "2026-12-04T23:20:48.059765Z"
         },
         {

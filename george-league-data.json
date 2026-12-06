@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-06T18:20:29.015Z",
+  "generated_at": "2026-12-06T18:25:23.000Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 19,
       "transfer_cost": 0,
       "net_gameweek_points": 19,
-      "total_points": 869,
-      "overall_rank": 296107,
+      "total_points": 871,
+      "overall_rank": 278903,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 56,
       "total_points": 861,
-      "overall_rank": 398219,
+      "overall_rank": 404318,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 67,
       "total_points": 721,
-      "overall_rank": 5449259,
+      "overall_rank": 5480310,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -388,7 +388,7 @@
     "captain_efficiency": [
       {
         "name": "George",
-        "value": 54.8
+        "value": 54.2
       },
       {
         "name": "Joe",
@@ -410,7 +410,7 @@
       },
       {
         "name": "George",
-        "value": 75
+        "value": 77
       }
     ],
     "weekly_wins": [
@@ -688,8 +688,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 869,
-      "overall_rank": 296107,
+      "total_points": 871,
+      "overall_rank": 278903,
       "latest_gameweek": 14,
       "gameweek_points": 19,
       "transfer_cost": 0,
@@ -1297,8 +1297,8 @@
           "vice_points": 6,
           "vice_minutes": 90,
           "best_starting_player": "Gabriel",
-          "best_starting_points": 8,
-          "captain_points_missed_vs_best_starter": 6,
+          "best_starting_points": 10,
+          "captain_points_missed_vs_best_starter": 8,
           "chip": null
         }
       ],
@@ -1320,8 +1320,8 @@
         "total_bench_points": 183,
         "average_bench_points": 13.1,
         "captain_raw_points": 91,
-        "captain_efficiency_pct_vs_best_starter": 54.8,
-        "captain_points_missed_vs_best_starter": 75,
+        "captain_efficiency_pct_vs_best_starter": 54.2,
+        "captain_points_missed_vs_best_starter": 77,
         "chips_used": [
           {
             "name": "3xc",
@@ -1438,9 +1438,9 @@
           "player": "Gabriel",
           "player_id": 4,
           "position": 3,
-          "raw_points": 8,
+          "raw_points": 10,
           "multiplier": 1,
-          "counted_points": 8,
+          "counted_points": 10,
           "captain": false,
           "vice_captain": false,
           "bench": false,
@@ -1448,7 +1448,7 @@
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 2
         },
         {
           "player": "Justin",
@@ -1800,7 +1800,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 861,
-      "overall_rank": 398219,
+      "overall_rank": 404318,
       "latest_gameweek": 14,
       "gameweek_points": 56,
       "transfer_cost": 0,
@@ -3386,7 +3386,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 721,
-      "overall_rank": 5449259,
+      "overall_rank": 5480310,
       "latest_gameweek": 14,
       "gameweek_points": 67,
       "transfer_cost": 0,
@@ -3424,13 +3424,13 @@
           "chip": "freehit",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 8,
+          "in_points": 10,
           "in_minutes": 90,
           "out": "Calafiori",
           "out_id": 8,
           "out_points": 2,
           "out_minutes": 60,
-          "gross_pl": 6,
+          "gross_pl": 8,
           "time": "2026-12-04T18:43:34.562447Z"
         },
         {
@@ -3582,9 +3582,9 @@
           "in_minutes": 90,
           "out": "Gabriel",
           "out_id": 4,
-          "out_points": 8,
+          "out_points": 10,
           "out_minutes": 90,
-          "gross_pl": -6,
+          "gross_pl": -8,
           "time": "2026-12-04T23:20:48.059765Z"
         },
         {
@@ -3944,13 +3944,13 @@
           "chip": "freehit",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 8,
+          "in_points": 10,
           "in_minutes": 90,
           "out": "Calafiori",
           "out_id": 8,
           "out_points": 2,
           "out_minutes": 60,
-          "gross_pl": 6,
+          "gross_pl": 8,
           "time": "2026-12-04T18:43:34.562447Z"
         },
         {
@@ -4102,9 +4102,9 @@
           "in_minutes": 90,
           "out": "Gabriel",
           "out_id": 4,
-          "out_points": 8,
+          "out_points": 10,
           "out_minutes": 90,
-          "gross_pl": -6,
+          "gross_pl": -8,
           "time": "2026-12-04T23:20:48.059765Z"
         },
         {
@@ -4349,7 +4349,7 @@
               {
                 "in": "Gabriel",
                 "out": "Calafiori",
-                "gross_pl": 6
+                "gross_pl": 8
               },
               {
                 "in": "Silva",
@@ -4404,7 +4404,7 @@
               {
                 "in": "Thiaw",
                 "out": "Gabriel",
-                "gross_pl": -6
+                "gross_pl": -8
               },
               {
                 "in": "B.Fernandes",
