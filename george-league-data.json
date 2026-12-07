@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-07T11:55:21.138Z",
+  "generated_at": "2026-12-07T12:00:57.770Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -102,7 +102,7 @@
       "name": "Gameweek 14",
       "deadline_time": "2026-12-05T11:00:00Z",
       "finished": true,
-      "data_checked": false
+      "data_checked": true
     },
     {
       "id": 15,
@@ -1787,7 +1787,7 @@
           "points": 34,
           "net_points": 34,
           "total_points": 871,
-          "overall_rank": 278904,
+          "overall_rank": 279947,
           "transfer_cost": 0,
           "points_on_bench": 15,
           "chip": null
@@ -3373,7 +3373,7 @@
           "points": 57,
           "net_points": 57,
           "total_points": 861,
-          "overall_rank": 404319,
+          "overall_rank": 406288,
           "transfer_cost": 0,
           "points_on_bench": 15,
           "chip": null
@@ -5182,7 +5182,7 @@
           "points": 69,
           "net_points": 69,
           "total_points": 721,
-          "overall_rank": 5480303,
+          "overall_rank": 5577387,
           "transfer_cost": 0,
           "points_on_bench": 9,
           "chip": "freehit"
