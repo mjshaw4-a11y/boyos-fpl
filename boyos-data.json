@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-08T05:55:31.465Z",
+  "generated_at": "2026-12-08T06:01:06.871Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -1566,11 +1566,15 @@
     "captain_efficiency": [
       {
         "name": "Ben",
-        "value": 60.1
+        "value": 64.4
       },
       {
         "name": "Joe",
         "value": 49.1
+      },
+      {
+        "name": "Manny",
+        "value": 48.3
       },
       {
         "name": "Curlo",
@@ -1579,17 +1583,9 @@
       {
         "name": "Dave",
         "value": 46.7
-      },
-      {
-        "name": "Manny",
-        "value": 46.4
       }
     ],
     "captain_regret": [
-      {
-        "name": "Manny",
-        "value": 90
-      },
       {
         "name": "Joe",
         "value": 86
@@ -1599,12 +1595,16 @@
         "value": 80
       },
       {
+        "name": "Manny",
+        "value": 78
+      },
+      {
         "name": "Curlo",
         "value": 78
       },
       {
         "name": "Ben",
-        "value": 65
+        "value": 53
       }
     ],
     "weekly_wins": [
@@ -4008,14 +4008,14 @@
         },
         {
           "gameweek": 11,
-          "captain": "N.Jackson",
-          "captain_points": 2,
-          "captain_minutes": 72,
-          "vice_captain": "Haaland",
-          "vice_points": 2,
-          "best_starting_player": "Hill",
-          "best_starting_points": 14,
-          "captain_points_missed_vs_best_starter": 12,
+          "captain": null,
+          "captain_points": null,
+          "captain_minutes": null,
+          "vice_captain": null,
+          "vice_points": null,
+          "best_starting_player": null,
+          "best_starting_points": null,
+          "captain_points_missed_vs_best_starter": null,
           "chip": null
         },
         {
@@ -4072,9 +4072,9 @@
         },
         "total_bench_points": 110,
         "average_bench_points": 8.5,
-        "captain_raw_points": 98,
-        "captain_efficiency_pct_vs_best_starter": 60.1,
-        "captain_points_missed_vs_best_starter": 65,
+        "captain_raw_points": 96,
+        "captain_efficiency_pct_vs_best_starter": 64.4,
+        "captain_points_missed_vs_best_starter": 53,
         "chips_used": [
           {
             "name": "bboost",
@@ -5311,14 +5311,14 @@
         },
         {
           "gameweek": 4,
-          "captain": "Palmer",
-          "captain_points": 5,
-          "captain_minutes": 90,
-          "vice_captain": "Haaland",
-          "vice_points": 9,
-          "best_starting_player": "Groß",
-          "best_starting_points": 17,
-          "captain_points_missed_vs_best_starter": 12,
+          "captain": null,
+          "captain_points": null,
+          "captain_minutes": null,
+          "vice_captain": null,
+          "vice_points": null,
+          "best_starting_player": null,
+          "best_starting_points": null,
+          "captain_points_missed_vs_best_starter": null,
           "chip": null
         },
         {
@@ -5459,9 +5459,9 @@
         },
         "total_bench_points": 95,
         "average_bench_points": 6.8,
-        "captain_raw_points": 78,
-        "captain_efficiency_pct_vs_best_starter": 46.4,
-        "captain_points_missed_vs_best_starter": 90,
+        "captain_raw_points": 73,
+        "captain_efficiency_pct_vs_best_starter": 48.3,
+        "captain_points_missed_vs_best_starter": 78,
         "chips_used": [
           {
             "name": "3xc",
