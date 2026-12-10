@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-10T04:01:03.663Z",
+  "generated_at": "2026-12-10T04:05:22.696Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 68,
       "total_points": 776,
-      "overall_rank": 2988560,
+      "overall_rank": 2988577,
       "previous_boyos_rank": 4,
       "rank_change": 2
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 39,
       "total_points": 767,
-      "overall_rank": 3401214,
+      "overall_rank": 3401235,
       "previous_boyos_rank": 2,
       "rank_change": -2
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 69,
       "total_points": 721,
-      "overall_rank": 5577344,
+      "overall_rank": 5577387,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -1569,12 +1569,12 @@
         "value": 60.1
       },
       {
-        "name": "Curlo",
-        "value": 50.7
-      },
-      {
         "name": "Joe",
         "value": 49.1
+      },
+      {
+        "name": "Curlo",
+        "value": 48.3
       },
       {
         "name": "Dave",
@@ -1600,7 +1600,7 @@
       },
       {
         "name": "Curlo",
-        "value": 70
+        "value": 78
       },
       {
         "name": "Ben",
@@ -3448,7 +3448,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 776,
-      "overall_rank": 2988560,
+      "overall_rank": 2988577,
       "latest_gameweek": 14,
       "gameweek_points": 68,
       "transfer_cost": 0,
@@ -5964,7 +5964,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 767,
-      "overall_rank": 3401214,
+      "overall_rank": 3401235,
       "latest_gameweek": 14,
       "gameweek_points": 39,
       "transfer_cost": 0,
@@ -7225,7 +7225,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 721,
-      "overall_rank": 5577344,
+      "overall_rank": 5577387,
       "latest_gameweek": 14,
       "gameweek_points": 69,
       "transfer_cost": 0,
@@ -8255,14 +8255,14 @@
         },
         {
           "gameweek": 6,
-          "captain": null,
-          "captain_points": null,
-          "captain_minutes": null,
-          "vice_captain": null,
-          "vice_points": null,
-          "best_starting_player": null,
-          "best_starting_points": null,
-          "captain_points_missed_vs_best_starter": null,
+          "captain": "Gyökeres",
+          "captain_points": 1,
+          "captain_minutes": 27,
+          "vice_captain": "Groß",
+          "vice_points": 6,
+          "best_starting_player": "Calafiori",
+          "best_starting_points": 9,
+          "captain_points_missed_vs_best_starter": 8,
           "chip": null
         },
         {
@@ -8379,9 +8379,9 @@
         },
         "total_bench_points": 134,
         "average_bench_points": 9.6,
-        "captain_raw_points": 72,
-        "captain_efficiency_pct_vs_best_starter": 50.7,
-        "captain_points_missed_vs_best_starter": 70,
+        "captain_raw_points": 73,
+        "captain_efficiency_pct_vs_best_starter": 48.3,
+        "captain_points_missed_vs_best_starter": 78,
         "chips_used": [
           {
             "name": "wildcard",
