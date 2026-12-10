@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-10T03:55:24.693Z",
+  "generated_at": "2026-12-10T04:01:03.663Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 68,
       "total_points": 776,
-      "overall_rank": 2988577,
+      "overall_rank": 2988560,
       "previous_boyos_rank": 4,
       "rank_change": 2
     },
@@ -1569,12 +1569,12 @@
         "value": 60.1
       },
       {
-        "name": "Joe",
-        "value": 49.1
+        "name": "Curlo",
+        "value": 50.7
       },
       {
-        "name": "Curlo",
-        "value": 48.3
+        "name": "Joe",
+        "value": 49.1
       },
       {
         "name": "Dave",
@@ -1600,7 +1600,7 @@
       },
       {
         "name": "Curlo",
-        "value": 78
+        "value": 70
       },
       {
         "name": "Ben",
@@ -3448,7 +3448,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 776,
-      "overall_rank": 2988577,
+      "overall_rank": 2988560,
       "latest_gameweek": 14,
       "gameweek_points": 68,
       "transfer_cost": 0,
@@ -8255,14 +8255,14 @@
         },
         {
           "gameweek": 6,
-          "captain": "Gyökeres",
-          "captain_points": 1,
-          "captain_minutes": 27,
-          "vice_captain": "Groß",
-          "vice_points": 6,
-          "best_starting_player": "Calafiori",
-          "best_starting_points": 9,
-          "captain_points_missed_vs_best_starter": 8,
+          "captain": null,
+          "captain_points": null,
+          "captain_minutes": null,
+          "vice_captain": null,
+          "vice_points": null,
+          "best_starting_player": null,
+          "best_starting_points": null,
+          "captain_points_missed_vs_best_starter": null,
           "chip": null
         },
         {
@@ -8379,9 +8379,9 @@
         },
         "total_bench_points": 134,
         "average_bench_points": 9.6,
-        "captain_raw_points": 73,
-        "captain_efficiency_pct_vs_best_starter": 48.3,
-        "captain_points_missed_vs_best_starter": 78,
+        "captain_raw_points": 72,
+        "captain_efficiency_pct_vs_best_starter": 50.7,
+        "captain_points_missed_vs_best_starter": 70,
         "chips_used": [
           {
             "name": "wildcard",
