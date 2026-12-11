@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-11T03:35:32.553Z",
+  "generated_at": "2026-12-11T03:40:28.465Z",
   "latest_gameweek": 14,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 34,
       "total_points": 871,
-      "overall_rank": 279946,
+      "overall_rank": 279947,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -392,7 +392,7 @@
       },
       {
         "name": "Joe",
-        "value": 50.9
+        "value": 49.1
       },
       {
         "name": "Curlo",
@@ -402,7 +402,7 @@
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 78
+        "value": 86
       },
       {
         "name": "Curlo",
@@ -689,7 +689,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 871,
-      "overall_rank": 279946,
+      "overall_rank": 279947,
       "latest_gameweek": 14,
       "gameweek_points": 34,
       "transfer_cost": 0,
@@ -2832,15 +2832,15 @@
         },
         {
           "gameweek": 11,
-          "captain": null,
-          "captain_points": null,
-          "captain_minutes": null,
-          "vice_captain": null,
-          "vice_points": null,
-          "vice_minutes": null,
-          "best_starting_player": null,
-          "best_starting_points": null,
-          "captain_points_missed_vs_best_starter": null,
+          "captain": "N.Jackson",
+          "captain_points": 2,
+          "captain_minutes": 72,
+          "vice_captain": "Haaland",
+          "vice_points": 2,
+          "vice_minutes": 90,
+          "best_starting_player": "Rudoni",
+          "best_starting_points": 10,
+          "captain_points_missed_vs_best_starter": 8,
           "chip": null
         },
         {
@@ -2900,9 +2900,9 @@
         },
         "total_bench_points": 136,
         "average_bench_points": 9.7,
-        "captain_raw_points": 81,
-        "captain_efficiency_pct_vs_best_starter": 50.9,
-        "captain_points_missed_vs_best_starter": 78,
+        "captain_raw_points": 83,
+        "captain_efficiency_pct_vs_best_starter": 49.1,
+        "captain_points_missed_vs_best_starter": 86,
         "chips_used": [
           {
             "name": "3xc",
