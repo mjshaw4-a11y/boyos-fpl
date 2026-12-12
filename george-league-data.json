@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-12T15:30:42.077Z",
+  "generated_at": "2026-12-12T15:35:23.764Z",
   "latest_gameweek": 15,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 875,
-      "overall_rank": 311050,
+      "total_points": 873,
+      "overall_rank": 304806,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 865,
-      "overall_rank": 446911,
+      "total_points": 863,
+      "overall_rank": 439494,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 730,
-      "overall_rank": 5389225,
+      "total_points": 726,
+      "overall_rank": 5495957,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -354,7 +354,7 @@
       },
       {
         "name": "Curlo",
-        "value": 13
+        "value": 11
       }
     ],
     "hit_cost": [
@@ -388,25 +388,25 @@
     "captain_efficiency": [
       {
         "name": "George",
-        "value": 52.9
+        "value": 53.5
       },
       {
         "name": "Curlo",
-        "value": 49.7
+        "value": 49
       },
       {
         "name": "Joe",
-        "value": 48
+        "value": 48.5
       }
     ],
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 90
+        "value": 88
       },
       {
         "name": "George",
-        "value": 81
+        "value": 79
       },
       {
         "name": "Curlo",
@@ -706,8 +706,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 875,
-      "overall_rank": 311050,
+      "total_points": 873,
+      "overall_rank": 304806,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -721,8 +721,8 @@
       },
       "vice_captain": {
         "player": "Wirtz",
-        "raw_points": 4,
-        "minutes": 29
+        "raw_points": 2,
+        "minutes": 33
       },
       "active_chip": null,
       "transfers": [],
@@ -1325,11 +1325,11 @@
           "captain_points": 0,
           "captain_minutes": 0,
           "vice_captain": "Wirtz",
-          "vice_points": 4,
-          "vice_minutes": 29,
+          "vice_points": 2,
+          "vice_minutes": 33,
           "best_starting_player": "Wirtz",
-          "best_starting_points": 4,
-          "captain_points_missed_vs_best_starter": 4,
+          "best_starting_points": 2,
+          "captain_points_missed_vs_best_starter": 2,
           "chip": null
         }
       ],
@@ -1351,8 +1351,8 @@
         "total_bench_points": 188,
         "average_bench_points": 12.5,
         "captain_raw_points": 91,
-        "captain_efficiency_pct_vs_best_starter": 52.9,
-        "captain_points_missed_vs_best_starter": 81,
+        "captain_efficiency_pct_vs_best_starter": 53.5,
+        "captain_points_missed_vs_best_starter": 79,
         "chips_used": [
           {
             "name": "3xc",
@@ -1425,7 +1425,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 29,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1523,7 +1523,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 29,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1533,17 +1533,17 @@
           "player": "Wirtz",
           "player_id": 366,
           "position": 7,
-          "raw_points": 4,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 4,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 29,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 1
         },
         {
           "player": "Barnes",
@@ -1667,7 +1667,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 29,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1840,8 +1840,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 865,
-      "overall_rank": 446911,
+      "total_points": 863,
+      "overall_rank": 439494,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2975,8 +2975,8 @@
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Wirtz",
-          "best_starting_points": 4,
-          "captain_points_missed_vs_best_starter": 4,
+          "best_starting_points": 2,
+          "captain_points_missed_vs_best_starter": 2,
           "chip": null
         }
       ],
@@ -2998,8 +2998,8 @@
         "total_bench_points": 136,
         "average_bench_points": 9.1,
         "captain_raw_points": 83,
-        "captain_efficiency_pct_vs_best_starter": 48,
-        "captain_points_missed_vs_best_starter": 90,
+        "captain_efficiency_pct_vs_best_starter": 48.5,
+        "captain_points_missed_vs_best_starter": 88,
         "chips_used": [
           {
             "name": "3xc",
@@ -3023,17 +3023,17 @@
           "player": "Trafford",
           "player_id": 385,
           "position": 12,
-          "raw_points": 4,
+          "raw_points": 2,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 29,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 1
         },
         {
           "player": "Calvert-Lewin",
@@ -3045,7 +3045,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 29,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3185,17 +3185,17 @@
           "player": "Wirtz",
           "player_id": 366,
           "position": 7,
-          "raw_points": 4,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 4,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 29,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 1
         },
         {
           "player": "Rudoni",
@@ -3265,17 +3265,17 @@
           "player": "Trafford",
           "player_id": 385,
           "position": 12,
-          "raw_points": 4,
+          "raw_points": 2,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 29,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 1
         },
         {
           "player": "Calvert-Lewin",
@@ -3287,7 +3287,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 29,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3492,8 +3492,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 730,
-      "overall_rank": 5389225,
+      "total_points": 726,
+      "overall_rank": 5495957,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3501,9 +3501,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Wirtz",
-        "raw_points": 4,
-        "counted_points": 8,
-        "minutes": 29
+        "raw_points": 2,
+        "counted_points": 4,
+        "minutes": 33
       },
       "vice_captain": {
         "player": "Haaland",
@@ -3517,13 +3517,13 @@
           "chip": null,
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 4,
-          "in_minutes": 29,
+          "in_points": 2,
+          "in_minutes": 33,
           "out": "Barcola",
           "out_id": 627,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 4,
+          "gross_pl": 2,
           "time": "2026-12-05T22:48:44.810990Z"
         },
         {
@@ -4065,13 +4065,13 @@
           "chip": null,
           "in": "Wirtz",
           "in_id": 366,
-          "in_points": 4,
-          "in_minutes": 29,
+          "in_points": 2,
+          "in_minutes": 33,
           "out": "Barcola",
           "out_id": 627,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 4,
+          "gross_pl": 2,
           "time": "2026-12-05T22:48:44.810990Z"
         },
         {
@@ -4385,13 +4385,13 @@
             "count": 2,
             "chip": null,
             "transfer_cost": 0,
-            "gross_pl": 4,
-            "net_pl": 4,
+            "gross_pl": 2,
+            "net_pl": 2,
             "transfers": [
               {
                 "in": "Wirtz",
                 "out": "Barcola",
-                "gross_pl": 4
+                "gross_pl": 2
               },
               {
                 "in": "Alysson",
@@ -4401,12 +4401,12 @@
             ]
           }
         ],
-        "gross_player_points_all": 27,
-        "gross_player_points_normal": 21,
+        "gross_player_points_all": 25,
+        "gross_player_points_normal": 19,
         "hit_cost": 8,
         "hit_count_equivalent": 2,
-        "net_pl_all": 19,
-        "net_pl_normal": 13,
+        "net_pl_all": 17,
+        "net_pl_normal": 11,
         "best_normal_transfer": {
           "gameweek": 4,
           "chip": null,
@@ -4498,13 +4498,13 @@
             "chip": null,
             "in": "Wirtz",
             "in_id": 366,
-            "in_points": 4,
-            "in_minutes": 29,
+            "in_points": 2,
+            "in_minutes": 33,
             "out": "Barcola",
             "out_id": 627,
             "out_points": 0,
             "out_minutes": 0,
-            "gross_pl": 4,
+            "gross_pl": 2,
             "time": "2026-12-05T22:48:44.810990Z"
           },
           {
@@ -4524,9 +4524,9 @@
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 27,
+        "gross_player_points": 25,
         "hit_cost": 8,
-        "net": 19
+        "net": 17
       },
       "captain_history": [
         {
@@ -4714,13 +4714,13 @@
         {
           "gameweek": 15,
           "captain": "Wirtz",
-          "captain_points": 4,
-          "captain_minutes": 29,
+          "captain_points": 2,
+          "captain_minutes": 33,
           "vice_captain": "Haaland",
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Wirtz",
-          "best_starting_points": 4,
+          "best_starting_points": 2,
           "captain_points_missed_vs_best_starter": 0,
           "chip": null
         }
@@ -4742,8 +4742,8 @@
         },
         "total_bench_points": 134,
         "average_bench_points": 8.9,
-        "captain_raw_points": 77,
-        "captain_efficiency_pct_vs_best_starter": 49.7,
+        "captain_raw_points": 75,
+        "captain_efficiency_pct_vs_best_starter": 49,
         "captain_points_missed_vs_best_starter": 78,
         "chips_used": [
           {
@@ -4817,7 +4817,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 29,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4883,7 +4883,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 28,
+          "minutes": 32,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4941,17 +4941,17 @@
           "player": "Wirtz",
           "player_id": 366,
           "position": 8,
-          "raw_points": 4,
+          "raw_points": 2,
           "multiplier": 2,
-          "counted_points": 8,
+          "counted_points": 4,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 29,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 1
         },
         {
           "player": "Alysson",
@@ -4995,7 +4995,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 29,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5059,7 +5059,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 29,
+          "minutes": 33,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
