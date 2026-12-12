@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-12T19:25:23.863Z",
+  "generated_at": "2026-12-12T19:30:43.820Z",
   "latest_gameweek": 15,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 893,
-      "overall_rank": 341903,
+      "overall_rank": 342102,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 883,
-      "overall_rank": 484999,
+      "total_points": 885,
+      "overall_rank": 454886,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 747,
-      "overall_rank": 5549285,
+      "overall_rank": 5552195,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -346,7 +346,7 @@
     "transfer_pnl_normal": [
       {
         "name": "Joe",
-        "value": 30
+        "value": 32
       },
       {
         "name": "George",
@@ -707,7 +707,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 893,
-      "overall_rank": 341903,
+      "overall_rank": 342102,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1840,8 +1840,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 883,
-      "overall_rank": 484999,
+      "total_points": 885,
+      "overall_rank": 454886,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1865,13 +1865,13 @@
           "chip": null,
           "in": "Enzo",
           "in_id": 155,
-          "in_points": 2,
+          "in_points": 4,
           "in_minutes": 90,
           "out": "Cherki",
           "out_id": 399,
           "out_points": 1,
           "out_minutes": 8,
-          "gross_pl": 1,
+          "gross_pl": 3,
           "time": "2026-12-11T12:21:55.501238Z"
         }
       ],
@@ -2371,13 +2371,13 @@
           "chip": null,
           "in": "Enzo",
           "in_id": 155,
-          "in_points": 2,
+          "in_points": 4,
           "in_minutes": 90,
           "out": "Cherki",
           "out_id": 399,
           "out_points": 1,
           "out_minutes": 8,
-          "gross_pl": 1,
+          "gross_pl": 3,
           "time": "2026-12-11T12:21:55.501238Z"
         }
       ],
@@ -2687,23 +2687,23 @@
             "count": 1,
             "chip": null,
             "transfer_cost": 0,
-            "gross_pl": 1,
-            "net_pl": 1,
+            "gross_pl": 3,
+            "net_pl": 3,
             "transfers": [
               {
                 "in": "Enzo",
                 "out": "Cherki",
-                "gross_pl": 1
+                "gross_pl": 3
               }
             ]
           }
         ],
-        "gross_player_points_all": 57,
-        "gross_player_points_normal": 30,
+        "gross_player_points_all": 59,
+        "gross_player_points_normal": 32,
         "hit_cost": 0,
         "hit_count_equivalent": 0,
-        "net_pl_all": 57,
-        "net_pl_normal": 30,
+        "net_pl_all": 59,
+        "net_pl_normal": 32,
         "best_normal_transfer": {
           "gameweek": 10,
           "chip": null,
@@ -2765,9 +2765,9 @@
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 57,
+        "gross_player_points": 59,
         "hit_cost": 0,
-        "net": 57
+        "net": 59
       },
       "captain_history": [
         {
@@ -3203,9 +3203,9 @@
           "player": "Enzo",
           "player_id": 155,
           "position": 9,
-          "raw_points": 2,
+          "raw_points": 4,
           "multiplier": 1,
-          "counted_points": 2,
+          "counted_points": 4,
           "captain": false,
           "vice_captain": false,
           "bench": false,
@@ -3479,7 +3479,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 747,
-      "overall_rank": 5549285,
+      "overall_rank": 5552195,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
