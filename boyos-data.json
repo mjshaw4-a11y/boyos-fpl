@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-12T17:30:42.249Z",
+  "generated_at": "2026-12-12T17:35:21.618Z",
   "latest_gameweek": 15,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 864,
-      "overall_rank": 531516,
+      "total_points": 868,
+      "overall_rank": 501101,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 792,
-      "overall_rank": 2721240,
+      "total_points": 793,
+      "overall_rank": 2778276,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 782,
-      "overall_rank": 3149854,
+      "total_points": 784,
+      "overall_rank": 3166035,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -321,8 +321,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 775,
-      "overall_rank": 3476680,
+      "total_points": 777,
+      "overall_rank": 3494122,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -334,8 +334,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 730,
-      "overall_rank": 5571628,
+      "total_points": 732,
+      "overall_rank": 5591991,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -354,9 +354,9 @@
           "opponent": "CHE",
           "home": true,
           "kickoff_time": "2026-12-12T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Wirtz",
@@ -382,9 +382,9 @@
           "opponent": "CHE",
           "home": true,
           "kickoff_time": "2026-12-12T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Haaland",
@@ -396,9 +396,9 @@
           "opponent": "CHE",
           "home": true,
           "kickoff_time": "2026-12-12T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 2
         },
         {
           "player": "Trafford",
@@ -605,9 +605,9 @@
           "opponent": "CHE",
           "home": true,
           "kickoff_time": "2026-12-12T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Calvert-Lewin",
@@ -856,9 +856,9 @@
           "opponent": "CHE",
           "home": true,
           "kickoff_time": "2026-12-12T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 2
         },
         {
           "player": "Calvert-Lewin",
@@ -1065,9 +1065,9 @@
           "opponent": "CHE",
           "home": true,
           "kickoff_time": "2026-12-12T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 2
         },
         {
           "player": "Muharemović",
@@ -1260,9 +1260,9 @@
           "opponent": "MCI",
           "home": false,
           "kickoff_time": "2026-12-12T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Wirtz",
@@ -1288,9 +1288,9 @@
           "opponent": "CHE",
           "home": true,
           "kickoff_time": "2026-12-12T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Calvert-Lewin",
@@ -1505,7 +1505,7 @@
     "transfer_pnl_normal": [
       {
         "name": "Ben",
-        "value": 68
+        "value": 67
       },
       {
         "name": "Dave",
@@ -1513,7 +1513,7 @@
       },
       {
         "name": "Joe",
-        "value": 29
+        "value": 30
       },
       {
         "name": "Manny",
@@ -1579,29 +1579,29 @@
       },
       {
         "name": "Joe",
-        "value": 48.3
+        "value": 48.8
       },
       {
         "name": "Dave",
-        "value": 45.8
+        "value": 46.4
       },
       {
         "name": "Manny",
-        "value": 45.6
+        "value": 46.2
       }
     ],
     "captain_regret": [
       {
         "name": "Manny",
-        "value": 93
+        "value": 92
       },
       {
         "name": "Joe",
-        "value": 89
+        "value": 88
       },
       {
         "name": "Dave",
-        "value": 83
+        "value": 82
       },
       {
         "name": "Curlo",
@@ -2029,8 +2029,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 864,
-      "overall_rank": 531516,
+      "total_points": 868,
+      "overall_rank": 501101,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2038,9 +2038,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Haaland",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 3
       },
       "vice_captain": {
         "player": "De Cuyper",
@@ -2061,9 +2061,9 @@
             "opponent": "CHE",
             "home": true,
             "kickoff_time": "2026-12-12T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Wirtz",
@@ -2089,9 +2089,9 @@
             "opponent": "CHE",
             "home": true,
             "kickoff_time": "2026-12-12T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Haaland",
@@ -2103,9 +2103,9 @@
             "opponent": "CHE",
             "home": true,
             "kickoff_time": "2026-12-12T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 2
           },
           {
             "player": "Trafford",
@@ -2277,13 +2277,13 @@
           "chip": null,
           "in": "Enzo",
           "in_id": 155,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Cherki",
           "out_id": 399,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-11T12:21:55.501238Z"
         }
       ],
@@ -2783,13 +2783,13 @@
           "chip": null,
           "in": "Enzo",
           "in_id": 155,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Cherki",
           "out_id": 399,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-11T12:21:55.501238Z"
         }
       ],
@@ -2797,10 +2797,10 @@
         "total_transfers": 36,
         "normal_transfers": 12,
         "hit_cost": 0,
-        "gross_player_points_all": 56,
-        "gross_player_points_normal": 29,
-        "net_pl_all": 56,
-        "net_pl_normal": 29
+        "gross_player_points_all": 57,
+        "gross_player_points_normal": 30,
+        "net_pl_all": 57,
+        "net_pl_normal": 30
       },
       "captain_history": [
         {
@@ -2974,13 +2974,13 @@
         {
           "gameweek": 15,
           "captain": "Haaland",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 3,
           "vice_captain": "De Cuyper",
           "vice_points": 0,
           "best_starting_player": "Wirtz",
           "best_starting_points": 3,
-          "captain_points_missed_vs_best_starter": 3,
+          "captain_points_missed_vs_best_starter": 2,
           "chip": null
         }
       ],
@@ -3001,9 +3001,9 @@
         },
         "total_bench_points": 136,
         "average_bench_points": 9.1,
-        "captain_raw_points": 83,
-        "captain_efficiency_pct_vs_best_starter": 48.3,
-        "captain_points_missed_vs_best_starter": 89,
+        "captain_raw_points": 84,
+        "captain_efficiency_pct_vs_best_starter": 48.8,
+        "captain_points_missed_vs_best_starter": 88,
         "chips_used": [
           {
             "name": "3xc",
@@ -3115,13 +3115,13 @@
           "player_id": 391,
           "team": "MCI",
           "position": 2,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3234,13 +3234,13 @@
           "player_id": 155,
           "team": "MCI",
           "position": 9,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3268,13 +3268,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 11,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3515,8 +3515,8 @@
       "manager": "Ben Burt",
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
-      "total_points": 792,
-      "overall_rank": 2721240,
+      "total_points": 793,
+      "overall_rank": 2778276,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3530,8 +3530,8 @@
       },
       "vice_captain": {
         "player": "Haaland",
-        "raw_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "minutes": 3
       },
       "active_chip": null,
       "live_summary": {
@@ -3575,9 +3575,9 @@
             "opponent": "CHE",
             "home": true,
             "kickoff_time": "2026-12-12T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Calvert-Lewin",
@@ -3767,9 +3767,9 @@
           "in_minutes": 0,
           "out": "Rogers",
           "out_id": 40,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 0,
+          "out_points": 1,
+          "out_minutes": 3,
+          "gross_pl": -1,
           "time": "2026-12-12T12:09:26.112118Z"
         }
       ],
@@ -3951,9 +3951,9 @@
           "in_minutes": 0,
           "out": "Rogers",
           "out_id": 40,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 0,
+          "out_points": 1,
+          "out_minutes": 3,
+          "gross_pl": -1,
           "time": "2026-12-12T12:09:26.112118Z"
         }
       ],
@@ -3961,10 +3961,10 @@
         "total_transfers": 13,
         "normal_transfers": 13,
         "hit_cost": 0,
-        "gross_player_points_all": 68,
-        "gross_player_points_normal": 68,
-        "net_pl_all": 68,
-        "net_pl_normal": 68
+        "gross_player_points_all": 67,
+        "gross_player_points_normal": 67,
+        "net_pl_all": 67,
+        "net_pl_normal": 67
       },
       "captain_history": [
         {
@@ -4129,7 +4129,7 @@
           "captain_points": 0,
           "captain_minutes": 0,
           "vice_captain": "Haaland",
-          "vice_points": 0,
+          "vice_points": 1,
           "best_starting_player": "Trafford",
           "best_starting_points": 11,
           "captain_points_missed_vs_best_starter": 11,
@@ -4376,13 +4376,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 9,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4647,8 +4647,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 782,
-      "overall_rank": 3149854,
+      "total_points": 784,
+      "overall_rank": 3166035,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4656,9 +4656,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Haaland",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 3
       },
       "vice_captain": {
         "player": "Calvert-Lewin",
@@ -4735,9 +4735,9 @@
             "opponent": "CHE",
             "home": true,
             "kickoff_time": "2026-12-12T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 2
           },
           {
             "player": "Calvert-Lewin",
@@ -5437,13 +5437,13 @@
         {
           "gameweek": 15,
           "captain": "Haaland",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 3,
           "vice_captain": "Calvert-Lewin",
           "vice_points": 2,
           "best_starting_player": "Barnes",
           "best_starting_points": 3,
-          "captain_points_missed_vs_best_starter": 3,
+          "captain_points_missed_vs_best_starter": 2,
           "chip": null
         }
       ],
@@ -5464,9 +5464,9 @@
         },
         "total_bench_points": 95,
         "average_bench_points": 6.3,
-        "captain_raw_points": 78,
-        "captain_efficiency_pct_vs_best_starter": 45.6,
-        "captain_points_missed_vs_best_starter": 93,
+        "captain_raw_points": 79,
+        "captain_efficiency_pct_vs_best_starter": 46.2,
+        "captain_points_missed_vs_best_starter": 92,
         "chips_used": [
           {
             "name": "3xc",
@@ -5697,13 +5697,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 9,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5978,8 +5978,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 775,
-      "overall_rank": 3476680,
+      "total_points": 777,
+      "overall_rank": 3494122,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5987,9 +5987,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Haaland",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 3
       },
       "vice_captain": {
         "player": "Wirtz",
@@ -6052,9 +6052,9 @@
             "opponent": "CHE",
             "home": true,
             "kickoff_time": "2026-12-12T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 2
           },
           {
             "player": "Muharemović",
@@ -6755,13 +6755,13 @@
         {
           "gameweek": 15,
           "captain": "Haaland",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 3,
           "vice_captain": "Wirtz",
           "vice_points": 3,
           "best_starting_player": "Barnes",
           "best_starting_points": 3,
-          "captain_points_missed_vs_best_starter": 3,
+          "captain_points_missed_vs_best_starter": 2,
           "chip": null
         }
       ],
@@ -6782,9 +6782,9 @@
         },
         "total_bench_points": 207,
         "average_bench_points": 13.8,
-        "captain_raw_points": 70,
-        "captain_efficiency_pct_vs_best_starter": 45.8,
-        "captain_points_missed_vs_best_starter": 83,
+        "captain_raw_points": 71,
+        "captain_efficiency_pct_vs_best_starter": 46.4,
+        "captain_points_missed_vs_best_starter": 82,
         "chips_used": [
           {
             "name": "3xc",
@@ -7027,13 +7027,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 10,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7291,8 +7291,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 730,
-      "overall_rank": 5571628,
+      "total_points": 732,
+      "overall_rank": 5591991,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -7306,8 +7306,8 @@
       },
       "vice_captain": {
         "player": "Haaland",
-        "raw_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "minutes": 3
       },
       "active_chip": null,
       "live_summary": {
@@ -7337,9 +7337,9 @@
             "opponent": "MCI",
             "home": false,
             "kickoff_time": "2026-12-12T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Wirtz",
@@ -7365,9 +7365,9 @@
             "opponent": "CHE",
             "home": true,
             "kickoff_time": "2026-12-12T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Calvert-Lewin",
@@ -8295,7 +8295,7 @@
           "captain_points": 3,
           "captain_minutes": 90,
           "vice_captain": "Haaland",
-          "vice_points": 0,
+          "vice_points": 1,
           "best_starting_player": "Wirtz",
           "best_starting_points": 3,
           "captain_points_missed_vs_best_starter": 0,
@@ -8513,13 +8513,13 @@
           "player_id": 40,
           "team": "CHE",
           "position": 7,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8564,13 +8564,13 @@
           "player_id": 411,
           "team": "MCI",
           "position": 10,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
