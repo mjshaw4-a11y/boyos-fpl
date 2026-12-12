@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-12T18:55:22.768Z",
+  "generated_at": "2026-12-12T19:01:02.475Z",
   "latest_gameweek": 15,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 897,
-      "overall_rank": 299015,
+      "overall_rank": 299566,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 886,
-      "overall_rank": 442862,
+      "overall_rank": 444094,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 741,
-      "overall_rank": 5734562,
+      "overall_rank": 5749999,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -346,7 +346,7 @@
     "transfer_pnl_normal": [
       {
         "name": "Joe",
-        "value": 30
+        "value": 31
       },
       {
         "name": "George",
@@ -388,15 +388,15 @@
     "captain_efficiency": [
       {
         "name": "George",
-        "value": 56.3
+        "value": 56.5
       },
       {
         "name": "Joe",
-        "value": 51.4
+        "value": 51.7
       },
       {
         "name": "Curlo",
-        "value": 47.8
+        "value": 47.5
       }
     ],
     "captain_regret": [
@@ -406,7 +406,7 @@
       },
       {
         "name": "Curlo",
-        "value": 83
+        "value": 84
       },
       {
         "name": "George",
@@ -707,7 +707,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 897,
-      "overall_rank": 299015,
+      "overall_rank": 299566,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -715,9 +715,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Haaland",
-        "raw_points": 8,
-        "counted_points": 16,
-        "minutes": 58
+        "raw_points": 9,
+        "counted_points": 18,
+        "minutes": 66
       },
       "vice_captain": {
         "player": "Wirtz",
@@ -1322,13 +1322,13 @@
         {
           "gameweek": 15,
           "captain": "Haaland",
-          "captain_points": 8,
-          "captain_minutes": 58,
+          "captain_points": 9,
+          "captain_minutes": 66,
           "vice_captain": "Wirtz",
           "vice_points": 3,
           "vice_minutes": 90,
           "best_starting_player": "Haaland",
-          "best_starting_points": 8,
+          "best_starting_points": 9,
           "captain_points_missed_vs_best_starter": 0,
           "chip": null
         }
@@ -1350,8 +1350,8 @@
         },
         "total_bench_points": 188,
         "average_bench_points": 12.5,
-        "captain_raw_points": 99,
-        "captain_efficiency_pct_vs_best_starter": 56.3,
+        "captain_raw_points": 100,
+        "captain_efficiency_pct_vs_best_starter": 56.5,
         "captain_points_missed_vs_best_starter": 77,
         "chips_used": [
           {
@@ -1393,11 +1393,11 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 58,
+          "minutes": 66,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 0
         },
         {
           "player": "Hill",
@@ -1565,13 +1565,13 @@
           "player": "Haaland",
           "player_id": 411,
           "position": 9,
-          "raw_points": 8,
+          "raw_points": 9,
           "multiplier": 2,
-          "counted_points": 16,
+          "counted_points": 18,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 58,
+          "minutes": 66,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -1635,11 +1635,11 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 58,
+          "minutes": 66,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 0
         },
         {
           "player": "Hill",
@@ -1841,7 +1841,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 886,
-      "overall_rank": 442862,
+      "overall_rank": 444094,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1849,9 +1849,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Haaland",
-        "raw_points": 8,
-        "counted_points": 16,
-        "minutes": 58
+        "raw_points": 9,
+        "counted_points": 18,
+        "minutes": 66
       },
       "vice_captain": {
         "player": "De Cuyper",
@@ -1865,13 +1865,13 @@
           "chip": null,
           "in": "Enzo",
           "in_id": 155,
-          "in_points": 1,
-          "in_minutes": 58,
+          "in_points": 2,
+          "in_minutes": 66,
           "out": "Cherki",
           "out_id": 399,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 2,
           "time": "2026-12-11T12:21:55.501238Z"
         }
       ],
@@ -2371,13 +2371,13 @@
           "chip": null,
           "in": "Enzo",
           "in_id": 155,
-          "in_points": 1,
-          "in_minutes": 58,
+          "in_points": 2,
+          "in_minutes": 66,
           "out": "Cherki",
           "out_id": 399,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 2,
           "time": "2026-12-11T12:21:55.501238Z"
         }
       ],
@@ -2687,23 +2687,23 @@
             "count": 1,
             "chip": null,
             "transfer_cost": 0,
-            "gross_pl": 1,
-            "net_pl": 1,
+            "gross_pl": 2,
+            "net_pl": 2,
             "transfers": [
               {
                 "in": "Enzo",
                 "out": "Cherki",
-                "gross_pl": 1
+                "gross_pl": 2
               }
             ]
           }
         ],
-        "gross_player_points_all": 57,
-        "gross_player_points_normal": 30,
+        "gross_player_points_all": 58,
+        "gross_player_points_normal": 31,
         "hit_cost": 0,
         "hit_count_equivalent": 0,
-        "net_pl_all": 57,
-        "net_pl_normal": 30,
+        "net_pl_all": 58,
+        "net_pl_normal": 31,
         "best_normal_transfer": {
           "gameweek": 10,
           "chip": null,
@@ -2732,7 +2732,7 @@
           "gross_pl": -5,
           "time": "2026-09-02T22:30:50.071610Z"
         },
-        "sub_60_minute_buys": 3,
+        "sub_60_minute_buys": 2,
         "sub_60_minute_buy_details": [
           {
             "gameweek": 3,
@@ -2761,27 +2761,13 @@
             "out_minutes": 90,
             "gross_pl": -2,
             "time": "2026-12-05T10:52:00.226354Z"
-          },
-          {
-            "gameweek": 15,
-            "chip": null,
-            "in": "Enzo",
-            "in_id": 155,
-            "in_points": 1,
-            "in_minutes": 58,
-            "out": "Cherki",
-            "out_id": 399,
-            "out_points": 0,
-            "out_minutes": 0,
-            "gross_pl": 1,
-            "time": "2026-12-11T12:21:55.501238Z"
           }
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 57,
+        "gross_player_points": 58,
         "hit_cost": 0,
-        "net": 57
+        "net": 58
       },
       "captain_history": [
         {
@@ -2969,13 +2955,13 @@
         {
           "gameweek": 15,
           "captain": "Haaland",
-          "captain_points": 8,
-          "captain_minutes": 58,
+          "captain_points": 9,
+          "captain_minutes": 66,
           "vice_captain": "De Cuyper",
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Haaland",
-          "best_starting_points": 8,
+          "best_starting_points": 9,
           "captain_points_missed_vs_best_starter": 0,
           "chip": null
         }
@@ -2997,8 +2983,8 @@
         },
         "total_bench_points": 136,
         "average_bench_points": 9.1,
-        "captain_raw_points": 91,
-        "captain_efficiency_pct_vs_best_starter": 51.4,
+        "captain_raw_points": 92,
+        "captain_efficiency_pct_vs_best_starter": 51.7,
         "captain_points_missed_vs_best_starter": 86,
         "chips_used": [
           {
@@ -3105,13 +3091,13 @@
           "player": "Gvardiol",
           "player_id": 391,
           "position": 2,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 58,
+          "minutes": 66,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3217,13 +3203,13 @@
           "player": "Enzo",
           "player_id": 155,
           "position": 9,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 58,
+          "minutes": 66,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3249,13 +3235,13 @@
           "player": "Haaland",
           "player_id": 411,
           "position": 11,
-          "raw_points": 8,
+          "raw_points": 9,
           "multiplier": 2,
-          "counted_points": 16,
+          "counted_points": 18,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 58,
+          "minutes": 66,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -3493,7 +3479,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 741,
-      "overall_rank": 5734562,
+      "overall_rank": 5749999,
       "latest_gameweek": 15,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3507,8 +3493,8 @@
       },
       "vice_captain": {
         "player": "Haaland",
-        "raw_points": 8,
-        "minutes": 58
+        "raw_points": 9,
+        "minutes": 66
       },
       "active_chip": null,
       "transfers": [
@@ -4703,11 +4689,11 @@
           "captain_points": 3,
           "captain_minutes": 90,
           "vice_captain": "Haaland",
-          "vice_points": 8,
-          "vice_minutes": 58,
+          "vice_points": 9,
+          "vice_minutes": 66,
           "best_starting_player": "Haaland",
-          "best_starting_points": 8,
-          "captain_points_missed_vs_best_starter": 5,
+          "best_starting_points": 9,
+          "captain_points_missed_vs_best_starter": 6,
           "chip": null
         }
       ],
@@ -4729,8 +4715,8 @@
         "total_bench_points": 134,
         "average_bench_points": 8.9,
         "captain_raw_points": 76,
-        "captain_efficiency_pct_vs_best_starter": 47.8,
-        "captain_points_missed_vs_best_starter": 83,
+        "captain_efficiency_pct_vs_best_starter": 47.5,
+        "captain_points_missed_vs_best_starter": 84,
         "chips_used": [
           {
             "name": "wildcard",
@@ -4911,13 +4897,13 @@
           "player": "Rogers",
           "player_id": 40,
           "position": 7,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 58,
+          "minutes": 66,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4959,13 +4945,13 @@
           "player": "Haaland",
           "player_id": 411,
           "position": 10,
-          "raw_points": 8,
+          "raw_points": 9,
           "multiplier": 1,
-          "counted_points": 8,
+          "counted_points": 9,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 58,
+          "minutes": 66,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
