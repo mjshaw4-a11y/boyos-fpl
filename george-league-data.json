@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-13T18:10:28.089Z",
+  "generated_at": "2026-12-13T18:15:30.025Z",
   "latest_gameweek": 15,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 20,
       "transfer_cost": 0,
       "net_gameweek_points": 20,
-      "total_points": 912,
-      "overall_rank": 453461,
+      "total_points": 915,
+      "overall_rank": 440229,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 22,
       "transfer_cost": 0,
       "net_gameweek_points": 22,
-      "total_points": 909,
-      "overall_rank": 504602,
+      "total_points": 912,
+      "overall_rank": 489531,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 25,
       "transfer_cost": 0,
       "net_gameweek_points": 25,
-      "total_points": 778,
-      "overall_rank": 5151998,
+      "total_points": 790,
+      "overall_rank": 4683527,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -349,12 +349,12 @@
         "value": 32
       },
       {
-        "name": "George",
-        "value": 19
+        "name": "Curlo",
+        "value": 25
       },
       {
-        "name": "Curlo",
-        "value": 13
+        "name": "George",
+        "value": 19
       }
     ],
     "hit_cost": [
@@ -388,11 +388,11 @@
     "captain_efficiency": [
       {
         "name": "George",
-        "value": 53.6
+        "value": 52.7
       },
       {
         "name": "Joe",
-        "value": 48.9
+        "value": 48.1
       },
       {
         "name": "Curlo",
@@ -402,7 +402,7 @@
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 93
+        "value": 96
       },
       {
         "name": "Curlo",
@@ -410,7 +410,7 @@
       },
       {
         "name": "George",
-        "value": 84
+        "value": 87
       }
     ],
     "weekly_wins": [
@@ -706,8 +706,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 912,
-      "overall_rank": 453461,
+      "total_points": 915,
+      "overall_rank": 440229,
       "latest_gameweek": 15,
       "gameweek_points": 20,
       "transfer_cost": 0,
@@ -1328,8 +1328,8 @@
           "vice_points": 3,
           "vice_minutes": 90,
           "best_starting_player": "N.Jackson",
-          "best_starting_points": 13,
-          "captain_points_missed_vs_best_starter": 7,
+          "best_starting_points": 16,
+          "captain_points_missed_vs_best_starter": 10,
           "chip": null
         }
       ],
@@ -1351,8 +1351,8 @@
         "total_bench_points": 204,
         "average_bench_points": 13.6,
         "captain_raw_points": 97,
-        "captain_efficiency_pct_vs_best_starter": 53.6,
-        "captain_points_missed_vs_best_starter": 84,
+        "captain_efficiency_pct_vs_best_starter": 52.7,
+        "captain_points_missed_vs_best_starter": 87,
         "chips_used": [
           {
             "name": "3xc",
@@ -1581,15 +1581,15 @@
           "player": "N.Jackson",
           "player_id": 166,
           "position": 10,
-          "raw_points": 13,
+          "raw_points": 16,
           "multiplier": 1,
-          "counted_points": 13,
+          "counted_points": 16,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 82,
           "goals": 2,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 1,
           "bonus": 3
         },
@@ -1840,8 +1840,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 909,
-      "overall_rank": 504602,
+      "total_points": 912,
+      "overall_rank": 489531,
       "latest_gameweek": 15,
       "gameweek_points": 22,
       "transfer_cost": 0,
@@ -2961,8 +2961,8 @@
           "vice_points": 2,
           "vice_minutes": 90,
           "best_starting_player": "N.Jackson",
-          "best_starting_points": 13,
-          "captain_points_missed_vs_best_starter": 7,
+          "best_starting_points": 16,
+          "captain_points_missed_vs_best_starter": 10,
           "chip": null
         }
       ],
@@ -2984,8 +2984,8 @@
         "total_bench_points": 149,
         "average_bench_points": 9.9,
         "captain_raw_points": 89,
-        "captain_efficiency_pct_vs_best_starter": 48.9,
-        "captain_points_missed_vs_best_starter": 93,
+        "captain_efficiency_pct_vs_best_starter": 48.1,
+        "captain_points_missed_vs_best_starter": 96,
         "chips_used": [
           {
             "name": "3xc",
@@ -3193,7 +3193,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 82,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3219,15 +3219,15 @@
           "player": "N.Jackson",
           "player_id": 166,
           "position": 10,
-          "raw_points": 13,
+          "raw_points": 16,
           "multiplier": 1,
-          "counted_points": 13,
+          "counted_points": 16,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 82,
           "goals": 2,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 1,
           "bonus": 3
         },
@@ -3478,8 +3478,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 778,
-      "overall_rank": 5151998,
+      "total_points": 790,
+      "overall_rank": 4683527,
       "latest_gameweek": 15,
       "gameweek_points": 25,
       "transfer_cost": 0,
@@ -3517,13 +3517,13 @@
           "chip": null,
           "in": "Alysson",
           "in_id": 52,
-          "in_points": 1,
-          "in_minutes": 1,
+          "in_points": 13,
+          "in_minutes": 7,
           "out": "Stach",
           "out_id": 335,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 13,
           "time": "2026-12-05T22:48:44.814801Z"
         }
       ],
@@ -4065,13 +4065,13 @@
           "chip": null,
           "in": "Alysson",
           "in_id": 52,
-          "in_points": 1,
-          "in_minutes": 1,
+          "in_points": 13,
+          "in_minutes": 7,
           "out": "Stach",
           "out_id": 335,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 13,
           "time": "2026-12-05T22:48:44.814801Z"
         }
       ],
@@ -4371,8 +4371,8 @@
             "count": 2,
             "chip": null,
             "transfer_cost": 0,
-            "gross_pl": 4,
-            "net_pl": 4,
+            "gross_pl": 16,
+            "net_pl": 16,
             "transfers": [
               {
                 "in": "Wirtz",
@@ -4382,30 +4382,30 @@
               {
                 "in": "Alysson",
                 "out": "Stach",
-                "gross_pl": 1
+                "gross_pl": 13
               }
             ]
           }
         ],
-        "gross_player_points_all": 27,
-        "gross_player_points_normal": 21,
+        "gross_player_points_all": 39,
+        "gross_player_points_normal": 33,
         "hit_cost": 8,
         "hit_count_equivalent": 2,
-        "net_pl_all": 19,
-        "net_pl_normal": 13,
+        "net_pl_all": 31,
+        "net_pl_normal": 25,
         "best_normal_transfer": {
-          "gameweek": 4,
+          "gameweek": 15,
           "chip": null,
-          "in": "Konsa",
-          "in_id": 31,
-          "in_points": 6,
-          "in_minutes": 90,
-          "out": "Mosquera",
-          "out_id": 11,
+          "in": "Alysson",
+          "in_id": 52,
+          "in_points": 13,
+          "in_minutes": 7,
+          "out": "Stach",
+          "out_id": 335,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 6,
-          "time": "2026-09-06T14:32:36.225700Z"
+          "gross_pl": 13,
+          "time": "2026-12-05T22:48:44.814801Z"
         },
         "worst_normal_transfer": {
           "gameweek": 12,
@@ -4484,21 +4484,21 @@
             "chip": null,
             "in": "Alysson",
             "in_id": 52,
-            "in_points": 1,
-            "in_minutes": 1,
+            "in_points": 13,
+            "in_minutes": 7,
             "out": "Stach",
             "out_id": 335,
             "out_points": 0,
             "out_minutes": 0,
-            "gross_pl": 1,
+            "gross_pl": 13,
             "time": "2026-12-05T22:48:44.814801Z"
           }
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 27,
+        "gross_player_points": 39,
         "hit_cost": 8,
-        "net": 19
+        "net": 31
       },
       "captain_history": [
         {
@@ -4929,17 +4929,17 @@
           "player": "Alysson",
           "player_id": 52,
           "position": 9,
-          "raw_points": 1,
+          "raw_points": 13,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 13,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 1,
-          "goals": 0,
+          "minutes": 7,
+          "goals": 2,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 2
         },
         {
           "player": "Haaland",

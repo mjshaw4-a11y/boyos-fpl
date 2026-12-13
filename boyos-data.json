@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-13T18:10:27.438Z",
+  "generated_at": "2026-12-13T18:15:29.502Z",
   "latest_gameweek": 15,
   "events": [
     {
@@ -282,8 +282,8 @@
       "gameweek_points": 22,
       "transfer_cost": 0,
       "net_gameweek_points": 22,
-      "total_points": 909,
-      "overall_rank": 504602,
+      "total_points": 912,
+      "overall_rank": 489531,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -295,8 +295,8 @@
       "gameweek_points": 22,
       "transfer_cost": 0,
       "net_gameweek_points": 22,
-      "total_points": 846,
-      "overall_rank": 2231532,
+      "total_points": 849,
+      "overall_rank": 2180522,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 23,
       "transfer_cost": 0,
       "net_gameweek_points": 23,
-      "total_points": 821,
-      "overall_rank": 3249051,
+      "total_points": 824,
+      "overall_rank": 3182341,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -321,8 +321,8 @@
       "gameweek_points": 20,
       "transfer_cost": 0,
       "net_gameweek_points": 20,
-      "total_points": 821,
-      "overall_rank": 3258711,
+      "total_points": 824,
+      "overall_rank": 3191982,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -334,8 +334,8 @@
       "gameweek_points": 25,
       "transfer_cost": 0,
       "net_gameweek_points": 25,
-      "total_points": 778,
-      "overall_rank": 5151998,
+      "total_points": 790,
+      "overall_rank": 4683527,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -452,7 +452,7 @@
           "opponent": "AVL",
           "home": true,
           "kickoff_time": "2026-12-13T16:30:00Z",
-          "minutes": 75,
+          "minutes": 82,
           "points": 2,
           "counted_points": 2
         },
@@ -480,9 +480,9 @@
           "opponent": "COV",
           "home": false,
           "kickoff_time": "2026-12-13T16:30:00Z",
-          "minutes": 75,
-          "points": 13,
-          "counted_points": 13
+          "minutes": 82,
+          "points": 16,
+          "counted_points": 16
         },
         {
           "player": "Haaland",
@@ -688,9 +688,9 @@
           "opponent": "COV",
           "home": false,
           "kickoff_time": "2026-12-13T16:30:00Z",
-          "minutes": 75,
-          "points": 13,
-          "counted_points": 13
+          "minutes": 82,
+          "points": 16,
+          "counted_points": 16
         },
         {
           "player": "Calvert-Lewin",
@@ -925,9 +925,9 @@
           "opponent": "COV",
           "home": false,
           "kickoff_time": "2026-12-13T16:30:00Z",
-          "minutes": 75,
-          "points": 13,
-          "counted_points": 13
+          "minutes": 82,
+          "points": 16,
+          "counted_points": 16
         },
         {
           "player": "Calvert-Lewin",
@@ -1106,7 +1106,7 @@
           "opponent": "AVL",
           "home": true,
           "kickoff_time": "2026-12-13T16:30:00Z",
-          "minutes": 75,
+          "minutes": 82,
           "points": 2,
           "counted_points": 2
         },
@@ -1148,9 +1148,9 @@
           "opponent": "COV",
           "home": false,
           "kickoff_time": "2026-12-13T16:30:00Z",
-          "minutes": 75,
-          "points": 13,
-          "counted_points": 13
+          "minutes": 82,
+          "points": 16,
+          "counted_points": 16
         },
         {
           "player": "Tavernier",
@@ -1343,9 +1343,9 @@
           "opponent": "COV",
           "home": false,
           "kickoff_time": "2026-12-13T16:30:00Z",
-          "minutes": 1,
-          "points": 1,
-          "counted_points": 1
+          "minutes": 7,
+          "points": 13,
+          "counted_points": 13
         },
         {
           "player": "Haaland",
@@ -1508,19 +1508,19 @@
       },
       {
         "name": "Dave",
-        "value": 36
+        "value": 37
       },
       {
         "name": "Joe",
         "value": 32
       },
       {
-        "name": "Manny",
-        "value": 24
+        "name": "Curlo",
+        "value": 25
       },
       {
-        "name": "Curlo",
-        "value": 13
+        "name": "Manny",
+        "value": 24
       }
     ],
     "hit_cost": [
@@ -1570,45 +1570,45 @@
     "captain_efficiency": [
       {
         "name": "Ben",
-        "value": 55.1
+        "value": 54.7
       },
       {
         "name": "Joe",
-        "value": 48.9
+        "value": 48.1
       },
       {
         "name": "Dave",
-        "value": 46.6
-      },
-      {
-        "name": "Manny",
-        "value": 46.4
+        "value": 45.8
       },
       {
         "name": "Curlo",
         "value": 45.8
+      },
+      {
+        "name": "Manny",
+        "value": 45.7
       }
     ],
     "captain_regret": [
       {
         "name": "Manny",
-        "value": 97
+        "value": 100
       },
       {
         "name": "Joe",
-        "value": 93
+        "value": 96
+      },
+      {
+        "name": "Dave",
+        "value": 90
       },
       {
         "name": "Curlo",
         "value": 90
       },
       {
-        "name": "Dave",
-        "value": 87
-      },
-      {
         "name": "Ben",
-        "value": 80
+        "value": 81
       }
     ],
     "weekly_wins": [
@@ -2028,8 +2028,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 909,
-      "overall_rank": 504602,
+      "total_points": 912,
+      "overall_rank": 489531,
       "latest_gameweek": 15,
       "gameweek_points": 22,
       "transfer_cost": 0,
@@ -2158,7 +2158,7 @@
             "opponent": "AVL",
             "home": true,
             "kickoff_time": "2026-12-13T16:30:00Z",
-            "minutes": 75,
+            "minutes": 82,
             "points": 2,
             "counted_points": 2
           },
@@ -2186,9 +2186,9 @@
             "opponent": "COV",
             "home": false,
             "kickoff_time": "2026-12-13T16:30:00Z",
-            "minutes": 75,
-            "points": 13,
-            "counted_points": 13
+            "minutes": 82,
+            "points": 16,
+            "counted_points": 16
           },
           {
             "player": "Haaland",
@@ -2977,8 +2977,8 @@
           "vice_captain": "De Cuyper",
           "vice_points": 2,
           "best_starting_player": "N.Jackson",
-          "best_starting_points": 13,
-          "captain_points_missed_vs_best_starter": 7,
+          "best_starting_points": 16,
+          "captain_points_missed_vs_best_starter": 10,
           "chip": null
         }
       ],
@@ -3000,8 +3000,8 @@
         "total_bench_points": 149,
         "average_bench_points": 9.9,
         "captain_raw_points": 89,
-        "captain_efficiency_pct_vs_best_starter": 48.9,
-        "captain_points_missed_vs_best_starter": 93,
+        "captain_efficiency_pct_vs_best_starter": 48.1,
+        "captain_points_missed_vs_best_starter": 96,
         "chips_used": [
           {
             "name": "3xc",
@@ -3221,7 +3221,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 82,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3249,15 +3249,15 @@
           "player_id": 166,
           "team": "AVL",
           "position": 10,
-          "raw_points": 13,
+          "raw_points": 16,
           "multiplier": 1,
-          "counted_points": 13,
+          "counted_points": 16,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 82,
           "goals": 2,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 1,
           "bonus": 3
         },
@@ -3513,8 +3513,8 @@
       "manager": "Ben Burt",
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
-      "total_points": 846,
-      "overall_rank": 2231532,
+      "total_points": 849,
+      "overall_rank": 2180522,
       "latest_gameweek": 15,
       "gameweek_points": 22,
       "transfer_cost": 0,
@@ -3657,9 +3657,9 @@
             "opponent": "COV",
             "home": false,
             "kickoff_time": "2026-12-13T16:30:00Z",
-            "minutes": 75,
-            "points": 13,
-            "counted_points": 13
+            "minutes": 82,
+            "points": 16,
+            "counted_points": 16
           },
           {
             "player": "Calvert-Lewin",
@@ -4128,9 +4128,9 @@
           "captain_minutes": 0,
           "vice_captain": "Haaland",
           "vice_points": 6,
-          "best_starting_player": "Ødegaard",
-          "best_starting_points": 15,
-          "captain_points_missed_vs_best_starter": 15,
+          "best_starting_player": "N.Jackson",
+          "best_starting_points": 16,
+          "captain_points_missed_vs_best_starter": 16,
           "chip": null
         }
       ],
@@ -4152,8 +4152,8 @@
         "total_bench_points": 116,
         "average_bench_points": 8.3,
         "captain_raw_points": 98,
-        "captain_efficiency_pct_vs_best_starter": 55.1,
-        "captain_points_missed_vs_best_starter": 80,
+        "captain_efficiency_pct_vs_best_starter": 54.7,
+        "captain_points_missed_vs_best_starter": 81,
         "chips_used": [
           {
             "name": "bboost",
@@ -4391,15 +4391,15 @@
           "player_id": 166,
           "team": "AVL",
           "position": 10,
-          "raw_points": 13,
+          "raw_points": 16,
           "multiplier": 1,
-          "counted_points": 13,
+          "counted_points": 16,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 82,
           "goals": 2,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 1,
           "bonus": 3
         },
@@ -4645,8 +4645,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 821,
-      "overall_rank": 3249051,
+      "total_points": 824,
+      "overall_rank": 3182341,
       "latest_gameweek": 15,
       "gameweek_points": 23,
       "transfer_cost": 0,
@@ -4803,9 +4803,9 @@
             "opponent": "COV",
             "home": false,
             "kickoff_time": "2026-12-13T16:30:00Z",
-            "minutes": 75,
-            "points": 13,
-            "counted_points": 13
+            "minutes": 82,
+            "points": 16,
+            "counted_points": 16
           },
           {
             "player": "Calvert-Lewin",
@@ -5440,8 +5440,8 @@
           "vice_captain": "Calvert-Lewin",
           "vice_points": 2,
           "best_starting_player": "N.Jackson",
-          "best_starting_points": 13,
-          "captain_points_missed_vs_best_starter": 7,
+          "best_starting_points": 16,
+          "captain_points_missed_vs_best_starter": 10,
           "chip": null
         }
       ],
@@ -5463,8 +5463,8 @@
         "total_bench_points": 103,
         "average_bench_points": 6.9,
         "captain_raw_points": 84,
-        "captain_efficiency_pct_vs_best_starter": 46.4,
-        "captain_points_missed_vs_best_starter": 97,
+        "captain_efficiency_pct_vs_best_starter": 45.7,
+        "captain_points_missed_vs_best_starter": 100,
         "chips_used": [
           {
             "name": "3xc",
@@ -5712,15 +5712,15 @@
           "player_id": 166,
           "team": "AVL",
           "position": 10,
-          "raw_points": 13,
+          "raw_points": 16,
           "multiplier": 1,
-          "counted_points": 13,
+          "counted_points": 16,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 82,
           "goals": 2,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 1,
           "bonus": 3
         },
@@ -5976,8 +5976,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 821,
-      "overall_rank": 3258711,
+      "total_points": 824,
+      "overall_rank": 3191982,
       "latest_gameweek": 15,
       "gameweek_points": 20,
       "transfer_cost": 0,
@@ -6092,7 +6092,7 @@
             "opponent": "AVL",
             "home": true,
             "kickoff_time": "2026-12-13T16:30:00Z",
-            "minutes": 75,
+            "minutes": 82,
             "points": 2,
             "counted_points": 2
           },
@@ -6134,9 +6134,9 @@
             "opponent": "COV",
             "home": false,
             "kickoff_time": "2026-12-13T16:30:00Z",
-            "minutes": 75,
-            "points": 13,
-            "counted_points": 13
+            "minutes": 82,
+            "points": 16,
+            "counted_points": 16
           },
           {
             "player": "Tavernier",
@@ -6225,12 +6225,12 @@
           "in": "Rudoni",
           "in_id": 183,
           "in_points": 2,
-          "in_minutes": 75,
+          "in_minutes": 82,
           "out": "Manzambi",
           "out_id": 53,
-          "out_points": 12,
+          "out_points": 11,
           "out_minutes": 55,
-          "gross_pl": -10,
+          "gross_pl": -9,
           "time": "2026-12-12T13:03:32.635529Z"
         }
       ],
@@ -6563,12 +6563,12 @@
           "in": "Rudoni",
           "in_id": 183,
           "in_points": 2,
-          "in_minutes": 75,
+          "in_minutes": 82,
           "out": "Manzambi",
           "out_id": 53,
-          "out_points": 12,
+          "out_points": 11,
           "out_minutes": 55,
-          "gross_pl": -10,
+          "gross_pl": -9,
           "time": "2026-12-12T13:03:32.635529Z"
         }
       ],
@@ -6576,10 +6576,10 @@
         "total_transfers": 24,
         "normal_transfers": 13,
         "hit_cost": 8,
-        "gross_player_points_all": 56,
-        "gross_player_points_normal": 44,
-        "net_pl_all": 48,
-        "net_pl_normal": 36
+        "gross_player_points_all": 57,
+        "gross_player_points_normal": 45,
+        "net_pl_all": 49,
+        "net_pl_normal": 37
       },
       "captain_history": [
         {
@@ -6758,8 +6758,8 @@
           "vice_captain": "Wirtz",
           "vice_points": 3,
           "best_starting_player": "N.Jackson",
-          "best_starting_points": 13,
-          "captain_points_missed_vs_best_starter": 7,
+          "best_starting_points": 16,
+          "captain_points_missed_vs_best_starter": 10,
           "chip": null
         }
       ],
@@ -6781,8 +6781,8 @@
         "total_bench_points": 215,
         "average_bench_points": 14.3,
         "captain_raw_points": 76,
-        "captain_efficiency_pct_vs_best_starter": 46.6,
-        "captain_points_missed_vs_best_starter": 87,
+        "captain_efficiency_pct_vs_best_starter": 45.8,
+        "captain_points_missed_vs_best_starter": 90,
         "chips_used": [
           {
             "name": "3xc",
@@ -6997,7 +6997,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 82,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7042,15 +7042,15 @@
           "player_id": 166,
           "team": "AVL",
           "position": 11,
-          "raw_points": 13,
+          "raw_points": 16,
           "multiplier": 1,
-          "counted_points": 13,
+          "counted_points": 16,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 82,
           "goals": 2,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 1,
           "bonus": 3
         },
@@ -7289,8 +7289,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 778,
-      "overall_rank": 5151998,
+      "total_points": 790,
+      "overall_rank": 4683527,
       "latest_gameweek": 15,
       "gameweek_points": 25,
       "transfer_cost": 0,
@@ -7419,9 +7419,9 @@
             "opponent": "COV",
             "home": false,
             "kickoff_time": "2026-12-13T16:30:00Z",
-            "minutes": 1,
-            "points": 1,
-            "counted_points": 1
+            "minutes": 7,
+            "points": 13,
+            "counted_points": 13
           },
           {
             "player": "Haaland",
@@ -7551,13 +7551,13 @@
           "chip": null,
           "in": "Alysson",
           "in_id": 52,
-          "in_points": 1,
-          "in_minutes": 1,
+          "in_points": 13,
+          "in_minutes": 7,
           "out": "Stach",
           "out_id": 335,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 13,
           "time": "2026-12-05T22:48:44.814801Z"
         }
       ],
@@ -8099,13 +8099,13 @@
           "chip": null,
           "in": "Alysson",
           "in_id": 52,
-          "in_points": 1,
-          "in_minutes": 1,
+          "in_points": 13,
+          "in_minutes": 7,
           "out": "Stach",
           "out_id": 335,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 1,
+          "gross_pl": 13,
           "time": "2026-12-05T22:48:44.814801Z"
         }
       ],
@@ -8113,10 +8113,10 @@
         "total_transfers": 39,
         "normal_transfers": 14,
         "hit_cost": 8,
-        "gross_player_points_all": 27,
-        "gross_player_points_normal": 21,
-        "net_pl_all": 19,
-        "net_pl_normal": 13
+        "gross_player_points_all": 39,
+        "gross_player_points_normal": 33,
+        "net_pl_all": 31,
+        "net_pl_normal": 25
       },
       "captain_history": [
         {
@@ -8545,17 +8545,17 @@
           "player_id": 52,
           "team": "AVL",
           "position": 9,
-          "raw_points": 1,
+          "raw_points": 13,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 13,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 1,
-          "goals": 0,
+          "minutes": 7,
+          "goals": 2,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 2
         },
         {
           "player": "Haaland",
