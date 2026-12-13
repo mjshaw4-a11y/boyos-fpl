@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-13T18:05:23.878Z",
+  "generated_at": "2026-12-13T18:10:28.089Z",
   "latest_gameweek": 15,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 20,
       "total_points": 912,
-      "overall_rank": 453194,
+      "overall_rank": 453461,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 22,
       "total_points": 909,
-      "overall_rank": 504327,
+      "overall_rank": 504602,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -308,8 +308,8 @@
       "gameweek_points": 25,
       "transfer_cost": 0,
       "net_gameweek_points": 25,
-      "total_points": 777,
-      "overall_rank": 5193973,
+      "total_points": 778,
+      "overall_rank": 5151998,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -354,7 +354,7 @@
       },
       {
         "name": "Curlo",
-        "value": 12
+        "value": 13
       }
     ],
     "hit_cost": [
@@ -707,7 +707,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 912,
-      "overall_rank": 453194,
+      "overall_rank": 453461,
       "latest_gameweek": 15,
       "gameweek_points": 20,
       "transfer_cost": 0,
@@ -1587,7 +1587,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 72,
+          "minutes": 75,
           "goals": 2,
           "assists": 0,
           "clean_sheets": 1,
@@ -1841,7 +1841,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 909,
-      "overall_rank": 504327,
+      "overall_rank": 504602,
       "latest_gameweek": 15,
       "gameweek_points": 22,
       "transfer_cost": 0,
@@ -3193,7 +3193,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 72,
+          "minutes": 75,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3225,7 +3225,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 72,
+          "minutes": 75,
           "goals": 2,
           "assists": 0,
           "clean_sheets": 1,
@@ -3478,8 +3478,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 777,
-      "overall_rank": 5193973,
+      "total_points": 778,
+      "overall_rank": 5151998,
       "latest_gameweek": 15,
       "gameweek_points": 25,
       "transfer_cost": 0,
@@ -3517,13 +3517,13 @@
           "chip": null,
           "in": "Alysson",
           "in_id": 52,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 1,
           "out": "Stach",
           "out_id": 335,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-05T22:48:44.814801Z"
         }
       ],
@@ -4065,13 +4065,13 @@
           "chip": null,
           "in": "Alysson",
           "in_id": 52,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 1,
           "out": "Stach",
           "out_id": 335,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-05T22:48:44.814801Z"
         }
       ],
@@ -4371,8 +4371,8 @@
             "count": 2,
             "chip": null,
             "transfer_cost": 0,
-            "gross_pl": 3,
-            "net_pl": 3,
+            "gross_pl": 4,
+            "net_pl": 4,
             "transfers": [
               {
                 "in": "Wirtz",
@@ -4382,17 +4382,17 @@
               {
                 "in": "Alysson",
                 "out": "Stach",
-                "gross_pl": 0
+                "gross_pl": 1
               }
             ]
           }
         ],
-        "gross_player_points_all": 26,
-        "gross_player_points_normal": 20,
+        "gross_player_points_all": 27,
+        "gross_player_points_normal": 21,
         "hit_cost": 8,
         "hit_count_equivalent": 2,
-        "net_pl_all": 18,
-        "net_pl_normal": 12,
+        "net_pl_all": 19,
+        "net_pl_normal": 13,
         "best_normal_transfer": {
           "gameweek": 4,
           "chip": null,
@@ -4484,21 +4484,21 @@
             "chip": null,
             "in": "Alysson",
             "in_id": 52,
-            "in_points": 0,
-            "in_minutes": 0,
+            "in_points": 1,
+            "in_minutes": 1,
             "out": "Stach",
             "out_id": 335,
             "out_points": 0,
             "out_minutes": 0,
-            "gross_pl": 0,
+            "gross_pl": 1,
             "time": "2026-12-05T22:48:44.814801Z"
           }
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 26,
+        "gross_player_points": 27,
         "hit_cost": 8,
-        "net": 18
+        "net": 19
       },
       "captain_history": [
         {
@@ -4929,13 +4929,13 @@
           "player": "Alysson",
           "player_id": 52,
           "position": 9,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 1,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
