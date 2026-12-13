@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-13T18:55:26.533Z",
+  "generated_at": "2026-12-13T19:00:52.524Z",
   "latest_gameweek": 15,
   "events": [
     {
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 22,
       "total_points": 853,
-      "overall_rank": 2109309,
+      "overall_rank": 2109307,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 23,
       "total_points": 828,
-      "overall_rank": 3088306,
+      "overall_rank": 3088304,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -322,7 +322,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 20,
       "total_points": 828,
-      "overall_rank": 3097833,
+      "overall_rank": 3097831,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -335,7 +335,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 25,
       "total_points": 790,
-      "overall_rank": 4743497,
+      "overall_rank": 4743494,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -623,6 +623,20 @@
           "counted_points": 0
         },
         {
+          "player": "Cunha",
+          "team": "MUN",
+          "bench": false,
+          "captain": true,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CRY",
+          "home": false,
+          "kickoff_time": "2026-12-13T19:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Ødegaard",
           "team": "ARS",
           "bench": false,
@@ -763,28 +777,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Cunha",
-          "team": "MUN",
-          "bench": false,
-          "captain": true,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CRY",
-          "home": false,
-          "kickoff_time": "2026-12-13T19:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Cunha",
       "gameweek_points": 22,
       "bench_points": 6,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Manny": {
       "played": [],
@@ -3514,7 +3513,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 853,
-      "overall_rank": 2109309,
+      "overall_rank": 2109307,
       "latest_gameweek": 15,
       "gameweek_points": 22,
       "transfer_cost": 0,
@@ -3587,6 +3586,20 @@
             "opponent": "BOU",
             "home": true,
             "kickoff_time": "2026-12-13T14:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "Cunha",
+            "team": "MUN",
+            "bench": false,
+            "captain": true,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CRY",
+            "home": false,
+            "kickoff_time": "2026-12-13T19:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -3732,28 +3745,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Cunha",
-            "team": "MUN",
-            "bench": false,
-            "captain": true,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CRY",
-            "home": false,
-            "kickoff_time": "2026-12-13T19:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Cunha",
         "gameweek_points": 22,
         "bench_points": 6,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
@@ -4646,7 +4644,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 828,
-      "overall_rank": 3088306,
+      "overall_rank": 3088304,
       "latest_gameweek": 15,
       "gameweek_points": 23,
       "transfer_cost": 0,
@@ -5977,7 +5975,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 828,
-      "overall_rank": 3097833,
+      "overall_rank": 3097831,
       "latest_gameweek": 15,
       "gameweek_points": 20,
       "transfer_cost": 0,
@@ -7290,7 +7288,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 790,
-      "overall_rank": 4743497,
+      "overall_rank": 4743494,
       "latest_gameweek": 15,
       "gameweek_points": 25,
       "transfer_cost": 0,
