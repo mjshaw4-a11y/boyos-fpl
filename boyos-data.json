@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-14T19:55:22.418Z",
+  "generated_at": "2026-12-14T20:00:54.347Z",
   "latest_gameweek": 15,
   "events": [
     {
@@ -943,6 +943,20 @@
           "counted_points": 2
         },
         {
+          "player": "Kinsky",
+          "team": "TOT",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "HUL",
+          "home": false,
+          "kickoff_time": "2026-12-14T20:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Kluivert",
           "team": "BOU",
           "bench": true,
@@ -985,22 +999,7 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Kinsky",
-          "team": "TOT",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "HUL",
-          "home": false,
-          "kickoff_time": "2026-12-14T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Haaland",
       "gameweek_points": 57,
       "bench_points": 15,
@@ -1038,6 +1037,20 @@
           "minutes": 90,
           "points": 2,
           "counted_points": 2
+        },
+        {
+          "player": "Van Hecke",
+          "team": "TOT",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "HUL",
+          "home": false,
+          "kickoff_time": "2026-12-14T20:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Calafiori",
@@ -1152,6 +1165,20 @@
           "counted_points": 20
         },
         {
+          "player": "Kinsky",
+          "team": "TOT",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "HUL",
+          "home": false,
+          "kickoff_time": "2026-12-14T20:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Tavernier",
           "team": "BOU",
           "bench": true,
@@ -1194,14 +1221,24 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
+      "still_to_play": [],
+      "captain": "Haaland",
+      "gameweek_points": 61,
+      "bench_points": 10,
+      "starters_played": 0,
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
+    },
+    "Curlo": {
+      "played": [],
+      "playing_now": [
         {
-          "player": "Van Hecke",
+          "player": "Kinsky",
           "team": "TOT",
           "bench": false,
           "captain": false,
           "vice_captain": false,
-          "status": "to_play",
+          "status": "playing",
           "opponent": "HUL",
           "home": false,
           "kickoff_time": "2026-12-14T20:00:00Z",
@@ -1209,31 +1246,6 @@
           "points": 0,
           "counted_points": 0
         },
-        {
-          "player": "Kinsky",
-          "team": "TOT",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "HUL",
-          "home": false,
-          "kickoff_time": "2026-12-14T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
-      "captain": "Haaland",
-      "gameweek_points": 61,
-      "bench_points": 10,
-      "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
-    },
-    "Curlo": {
-      "played": [],
-      "playing_now": [
         {
           "player": "Calafiori",
           "team": "ARS",
@@ -1431,28 +1443,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Kinsky",
-          "team": "TOT",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "HUL",
-          "home": false,
-          "kickoff_time": "2026-12-14T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Wirtz",
       "gameweek_points": 69,
       "bench_points": 16,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     }
   },
   "league_insights": {
@@ -4820,6 +4817,20 @@
             "counted_points": 2
           },
           {
+            "player": "Kinsky",
+            "team": "TOT",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "HUL",
+            "home": false,
+            "kickoff_time": "2026-12-14T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Kluivert",
             "team": "BOU",
             "bench": true,
@@ -4862,22 +4873,7 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Kinsky",
-            "team": "TOT",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "HUL",
-            "home": false,
-            "kickoff_time": "2026-12-14T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Haaland",
         "gameweek_points": 57,
         "bench_points": 15,
@@ -6025,6 +6021,20 @@
             "counted_points": 2
           },
           {
+            "player": "Van Hecke",
+            "team": "TOT",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "HUL",
+            "home": false,
+            "kickoff_time": "2026-12-14T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Calafiori",
             "team": "ARS",
             "bench": false,
@@ -6137,6 +6147,20 @@
             "counted_points": 20
           },
           {
+            "player": "Kinsky",
+            "team": "TOT",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "HUL",
+            "home": false,
+            "kickoff_time": "2026-12-14T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Tavernier",
             "team": "BOU",
             "bench": true,
@@ -6179,42 +6203,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Van Hecke",
-            "team": "TOT",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "HUL",
-            "home": false,
-            "kickoff_time": "2026-12-14T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Kinsky",
-            "team": "TOT",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "HUL",
-            "home": false,
-            "kickoff_time": "2026-12-14T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Haaland",
         "gameweek_points": 61,
         "bench_points": 10,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
@@ -7310,6 +7305,20 @@
         "played": [],
         "playing_now": [
           {
+            "player": "Kinsky",
+            "team": "TOT",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "HUL",
+            "home": false,
+            "kickoff_time": "2026-12-14T20:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Calafiori",
             "team": "ARS",
             "bench": false,
@@ -7506,28 +7515,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Kinsky",
-            "team": "TOT",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "HUL",
-            "home": false,
-            "kickoff_time": "2026-12-14T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Wirtz",
         "gameweek_points": 69,
         "bench_points": 16,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
