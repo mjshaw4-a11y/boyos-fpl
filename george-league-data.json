@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-14T03:30:53.573Z",
+  "generated_at": "2026-12-14T03:35:29.114Z",
   "latest_gameweek": 15,
   "events": [
     {
@@ -396,7 +396,7 @@
       },
       {
         "name": "Curlo",
-        "value": 42.7
+        "value": 45.8
       }
     ],
     "captain_regret": [
@@ -4529,15 +4529,15 @@
         },
         {
           "gameweek": 3,
-          "captain": null,
-          "captain_points": null,
-          "captain_minutes": null,
-          "vice_captain": null,
-          "vice_points": null,
-          "vice_minutes": null,
-          "best_starting_player": null,
-          "best_starting_points": null,
-          "captain_points_missed_vs_best_starter": null,
+          "captain": "Haaland",
+          "captain_points": 9,
+          "captain_minutes": 90,
+          "vice_captain": "Tzolis",
+          "vice_points": 5,
+          "vice_minutes": 90,
+          "best_starting_player": "Haaland",
+          "best_starting_points": 9,
+          "captain_points_missed_vs_best_starter": 0,
           "chip": "wildcard"
         },
         {
@@ -4714,8 +4714,8 @@
         },
         "total_bench_points": 150,
         "average_bench_points": 10,
-        "captain_raw_points": 67,
-        "captain_efficiency_pct_vs_best_starter": 42.7,
+        "captain_raw_points": 76,
+        "captain_efficiency_pct_vs_best_starter": 45.8,
         "captain_points_missed_vs_best_starter": 90,
         "chips_used": [
           {
