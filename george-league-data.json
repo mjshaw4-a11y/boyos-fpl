@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-15T10:15:23.844Z",
+  "generated_at": "2026-12-15T10:20:23.168Z",
   "latest_gameweek": 15,
   "events": [
     {
@@ -279,9 +279,9 @@
       "name": "George",
       "manager": "George Lane",
       "team_name": "TheRoseGardeb",
-      "gameweek_points": 48,
+      "gameweek_points": 56,
       "transfer_cost": 0,
-      "net_gameweek_points": 48,
+      "net_gameweek_points": 56,
       "total_points": 919,
       "overall_rank": 458683,
       "previous_league_rank": 1,
@@ -292,9 +292,9 @@
       "name": "Joe",
       "manager": "Joe Burke",
       "team_name": "Roper To Beat",
-      "gameweek_points": 55,
+      "gameweek_points": 57,
       "transfer_cost": 0,
-      "net_gameweek_points": 55,
+      "net_gameweek_points": 57,
       "total_points": 916,
       "overall_rank": 509435,
       "previous_league_rank": 2,
@@ -374,15 +374,15 @@
     "bench_points": [
       {
         "name": "George",
-        "value": 211
-      },
-      {
-        "name": "Joe",
-        "value": 151
+        "value": 203
       },
       {
         "name": "Curlo",
         "value": 150
+      },
+      {
+        "name": "Joe",
+        "value": 149
       }
     ],
     "captain_efficiency": [
@@ -690,11 +690,11 @@
           },
           {
             "name": "Joe",
-            "net_points": 55
+            "net_points": 57
           },
           {
             "name": "George",
-            "net_points": 48
+            "net_points": 56
           }
         ]
       }
@@ -709,10 +709,10 @@
       "total_points": 919,
       "overall_rank": 458683,
       "latest_gameweek": 15,
-      "gameweek_points": 48,
+      "gameweek_points": 56,
       "transfer_cost": 0,
-      "net_gameweek_points": 48,
-      "points_on_bench": 23,
+      "net_gameweek_points": 56,
+      "points_on_bench": 15,
       "captain": {
         "player": "Haaland",
         "raw_points": 6,
@@ -1335,7 +1335,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 15,
-        "average_net_gw_score": 61.3,
+        "average_net_gw_score": 61.8,
         "best_gameweek": {
           "gameweek": 7,
           "points": 87,
@@ -1348,8 +1348,8 @@
           "hit": 0,
           "net_points": 34
         },
-        "total_bench_points": 211,
-        "average_bench_points": 14.1,
+        "total_bench_points": 203,
+        "average_bench_points": 13.5,
         "captain_raw_points": 97,
         "captain_efficiency_pct_vs_best_starter": 51.6,
         "captain_points_missed_vs_best_starter": 91,
@@ -1400,17 +1400,17 @@
           "bonus": 1
         },
         {
-          "player": "Hill",
-          "player_id": 60,
+          "player": "Van Hecke",
+          "player_id": 112,
           "position": 14,
-          "raw_points": 8,
+          "raw_points": 0,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 90,
-          "goals": 1,
+          "minutes": 0,
+          "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
@@ -1450,25 +1450,9 @@
           "bonus": 0
         },
         {
-          "player": "Van Hecke",
-          "player_id": 112,
-          "position": 2,
-          "raw_points": 0,
-          "multiplier": 1,
-          "counted_points": 0,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 0,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
           "player": "Gabriel",
           "player_id": 4,
-          "position": 3,
+          "position": 2,
           "raw_points": 2,
           "multiplier": 1,
           "counted_points": 2,
@@ -1477,6 +1461,22 @@
           "bench": false,
           "minutes": 90,
           "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
+          "player": "Hill",
+          "player_id": 60,
+          "position": 3,
+          "raw_points": 8,
+          "multiplier": 1,
+          "counted_points": 8,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 90,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
@@ -1498,19 +1498,19 @@
           "bonus": 0
         },
         {
-          "player": "Tavernier",
-          "player_id": 68,
+          "player": "Barnes",
+          "player_id": 453,
           "position": 5,
-          "raw_points": 2,
+          "raw_points": 3,
           "multiplier": 1,
-          "counted_points": 2,
+          "counted_points": 3,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 71,
+          "minutes": 75,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         },
         {
@@ -1530,9 +1530,25 @@
           "bonus": 0
         },
         {
+          "player": "Tavernier",
+          "player_id": 68,
+          "position": 7,
+          "raw_points": 2,
+          "multiplier": 1,
+          "counted_points": 2,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 71,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 0
+        },
+        {
           "player": "Wirtz",
           "player_id": 366,
-          "position": 7,
+          "position": 8,
           "raw_points": 3,
           "multiplier": 1,
           "counted_points": 3,
@@ -1540,22 +1556,6 @@
           "vice_captain": true,
           "bench": false,
           "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 1,
-          "bonus": 0
-        },
-        {
-          "player": "Barnes",
-          "player_id": 453,
-          "position": 8,
-          "raw_points": 3,
-          "multiplier": 1,
-          "counted_points": 3,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 75,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -1578,25 +1578,9 @@
           "bonus": 0
         },
         {
-          "player": "N.Jackson",
-          "player_id": 166,
-          "position": 10,
-          "raw_points": 20,
-          "multiplier": 1,
-          "counted_points": 20,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 90,
-          "goals": 3,
-          "assists": 1,
-          "clean_sheets": 1,
-          "bonus": 3
-        },
-        {
           "player": "Evanilson",
           "player_id": 79,
-          "position": 11,
+          "position": 10,
           "raw_points": 2,
           "multiplier": 1,
           "counted_points": 2,
@@ -1608,6 +1592,22 @@
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
+        },
+        {
+          "player": "N.Jackson",
+          "player_id": 166,
+          "position": 11,
+          "raw_points": 20,
+          "multiplier": 1,
+          "counted_points": 20,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 90,
+          "goals": 3,
+          "assists": 1,
+          "clean_sheets": 1,
+          "bonus": 3
         },
         {
           "player": "Kinsky",
@@ -1642,17 +1642,17 @@
           "bonus": 1
         },
         {
-          "player": "Hill",
-          "player_id": 60,
+          "player": "Van Hecke",
+          "player_id": 112,
           "position": 14,
-          "raw_points": 8,
+          "raw_points": 0,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 90,
-          "goals": 1,
+          "minutes": 0,
+          "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
@@ -1825,12 +1825,12 @@
         },
         {
           "gameweek": 15,
-          "points": 48,
-          "net_points": 48,
+          "points": 56,
+          "net_points": 56,
           "total_points": 919,
-          "overall_rank": 447943,
+          "overall_rank": 458684,
           "transfer_cost": 0,
-          "points_on_bench": 23,
+          "points_on_bench": 15,
           "chip": null
         }
       ]
@@ -1843,10 +1843,10 @@
       "total_points": 916,
       "overall_rank": 509435,
       "latest_gameweek": 15,
-      "gameweek_points": 55,
+      "gameweek_points": 57,
       "transfer_cost": 0,
-      "net_gameweek_points": 55,
-      "points_on_bench": 15,
+      "net_gameweek_points": 57,
+      "points_on_bench": 13,
       "captain": {
         "player": "Haaland",
         "raw_points": 6,
@@ -2968,7 +2968,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 15,
-        "average_net_gw_score": 61.1,
+        "average_net_gw_score": 61.2,
         "best_gameweek": {
           "gameweek": 6,
           "points": 100,
@@ -2981,8 +2981,8 @@
           "hit": 0,
           "net_points": 31
         },
-        "total_bench_points": 151,
-        "average_bench_points": 10.1,
+        "total_bench_points": 149,
+        "average_bench_points": 9.9,
         "captain_raw_points": 89,
         "captain_efficiency_pct_vs_best_starter": 47.1,
         "captain_points_missed_vs_best_starter": 100,
@@ -3022,19 +3022,19 @@
           "bonus": 3
         },
         {
-          "player": "Calvert-Lewin",
-          "player_id": 346,
+          "player": "Konsa",
+          "player_id": 31,
           "position": 13,
-          "raw_points": 2,
+          "raw_points": 0,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 90,
+          "minutes": 0,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 0
         },
         {
@@ -3136,24 +3136,24 @@
           "bonus": 0
         },
         {
-          "player": "Konsa",
-          "player_id": 31,
+          "player": "Enzo",
+          "player_id": 155,
           "position": 5,
-          "raw_points": 0,
+          "raw_points": 4,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 4,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
         },
         {
-          "player": "Gibbs-White",
-          "player_id": 480,
+          "player": "Rudoni",
+          "player_id": 183,
           "position": 6,
           "raw_points": 2,
           "multiplier": 1,
@@ -3184,8 +3184,8 @@
           "bonus": 0
         },
         {
-          "player": "Rudoni",
-          "player_id": 183,
+          "player": "Gibbs-White",
+          "player_id": 480,
           "position": 8,
           "raw_points": 2,
           "multiplier": 1,
@@ -3200,41 +3200,25 @@
           "bonus": 0
         },
         {
-          "player": "Enzo",
-          "player_id": 155,
+          "player": "Calvert-Lewin",
+          "player_id": 346,
           "position": 9,
-          "raw_points": 4,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 4,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
           "minutes": 90,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "N.Jackson",
-          "player_id": 166,
-          "position": 10,
-          "raw_points": 20,
-          "multiplier": 1,
-          "counted_points": 20,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 90,
-          "goals": 3,
-          "assists": 1,
           "clean_sheets": 1,
-          "bonus": 3
+          "bonus": 0
         },
         {
           "player": "Haaland",
           "player_id": 411,
-          "position": 11,
+          "position": 10,
           "raw_points": 6,
           "multiplier": 2,
           "counted_points": 12,
@@ -3246,6 +3230,22 @@
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
+        },
+        {
+          "player": "N.Jackson",
+          "player_id": 166,
+          "position": 11,
+          "raw_points": 20,
+          "multiplier": 1,
+          "counted_points": 20,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 90,
+          "goals": 3,
+          "assists": 1,
+          "clean_sheets": 1,
+          "bonus": 3
         },
         {
           "player": "Trafford",
@@ -3264,19 +3264,19 @@
           "bonus": 3
         },
         {
-          "player": "Calvert-Lewin",
-          "player_id": 346,
+          "player": "Konsa",
+          "player_id": 31,
           "position": 13,
-          "raw_points": 2,
+          "raw_points": 0,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 90,
+          "minutes": 0,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 0
         },
         {
@@ -3463,12 +3463,12 @@
         },
         {
           "gameweek": 15,
-          "points": 55,
-          "net_points": 55,
+          "points": 57,
+          "net_points": 57,
           "total_points": 916,
-          "overall_rank": 497366,
+          "overall_rank": 509436,
           "transfer_cost": 0,
-          "points_on_bench": 15,
+          "points_on_bench": 13,
           "chip": null
         }
       ]
@@ -5192,7 +5192,7 @@
           "points": 69,
           "net_points": 69,
           "total_points": 790,
-          "overall_rank": 4825930,
+          "overall_rank": 4911956,
           "transfer_cost": 0,
           "points_on_bench": 16,
           "chip": null
