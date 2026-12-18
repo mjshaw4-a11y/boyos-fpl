@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-18T06:25:33.335Z",
+  "generated_at": "2026-12-18T06:30:33.203Z",
   "latest_gameweek": 15,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 57,
       "total_points": 918,
-      "overall_rank": 534459,
+      "overall_rank": 534460,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 67,
       "total_points": 838,
-      "overall_rank": 2941059,
+      "overall_rank": 2941058,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -1573,16 +1573,16 @@
         "value": 47.1
       },
       {
+        "name": "Curlo",
+        "value": 45.8
+      },
+      {
         "name": "Manny",
         "value": 44.7
       },
       {
         "name": "Dave",
         "value": 44.7
-      },
-      {
-        "name": "Curlo",
-        "value": 42.7
       }
     ],
     "captain_regret": [
@@ -2025,7 +2025,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 918,
-      "overall_rank": 534459,
+      "overall_rank": 534460,
       "latest_gameweek": 15,
       "gameweek_points": 57,
       "transfer_cost": 0,
@@ -4641,7 +4641,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 838,
-      "overall_rank": 2941059,
+      "overall_rank": 2941058,
       "latest_gameweek": 15,
       "gameweek_points": 67,
       "transfer_cost": 0,
@@ -8137,14 +8137,14 @@
         },
         {
           "gameweek": 3,
-          "captain": null,
-          "captain_points": null,
-          "captain_minutes": null,
-          "vice_captain": null,
-          "vice_points": null,
-          "best_starting_player": null,
-          "best_starting_points": null,
-          "captain_points_missed_vs_best_starter": null,
+          "captain": "Haaland",
+          "captain_points": 9,
+          "captain_minutes": 90,
+          "vice_captain": "Tzolis",
+          "vice_points": 5,
+          "best_starting_player": "Haaland",
+          "best_starting_points": 9,
+          "captain_points_missed_vs_best_starter": 0,
           "chip": "wildcard"
         },
         {
@@ -8309,8 +8309,8 @@
         },
         "total_bench_points": 150,
         "average_bench_points": 10,
-        "captain_raw_points": 67,
-        "captain_efficiency_pct_vs_best_starter": 42.7,
+        "captain_raw_points": 76,
+        "captain_efficiency_pct_vs_best_starter": 45.8,
         "captain_points_missed_vs_best_starter": 90,
         "chips_used": [
           {
