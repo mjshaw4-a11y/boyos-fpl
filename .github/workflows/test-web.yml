@@ -1,0 +1,38 @@
+name: Website checks
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/**'
+      - 'index.html'
+      - 'api/matchday.js'
+      - 'tests/**'
+      - '.github/workflows/test-web.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Syntax and calculation tests
+        run: |
+          node --check assets/app.js
+          node --check api/matchday.js
+          node --check scripts/update-boyos.mjs
+          node --check scripts/update-george-league.mjs
+          node --test tests/model.test.mjs
+      - name: Install browser test runner
+        run: |
+          npm install --prefix tests --no-package-lock --no-save playwright@1.57.0
+          tests/node_modules/.bin/playwright install --with-deps chromium
+      - name: Mobile and desktop interaction tests
+        run: node tests/browser-smoke.mjs
