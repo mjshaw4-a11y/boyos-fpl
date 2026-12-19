@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-19T13:05:21.517Z",
+  "generated_at": "2026-12-19T13:10:48.028Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -526,8 +526,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 928,
-      "overall_rank": 396932,
+      "total_points": 935,
+      "overall_rank": 334244,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 918,
-      "overall_rank": 550328,
+      "overall_rank": 586547,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 790,
-      "overall_rank": 5072061,
+      "overall_rank": 5149294,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -632,7 +632,7 @@
     "captain_efficiency": [
       {
         "name": "George",
-        "value": 51.3
+        "value": 49.5
       },
       {
         "name": "Joe",
@@ -650,7 +650,7 @@
       },
       {
         "name": "George",
-        "value": 92
+        "value": 99
       },
       {
         "name": "Curlo",
@@ -968,8 +968,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 928,
-      "overall_rank": 396932,
+      "total_points": 935,
+      "overall_rank": 334244,
       "latest_gameweek": 16,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1708,8 +1708,8 @@
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Barnes",
-          "best_starting_points": 1,
-          "captain_points_missed_vs_best_starter": 1,
+          "best_starting_points": 8,
+          "captain_points_missed_vs_best_starter": 8,
           "chip": "bboost"
         }
       ],
@@ -1731,8 +1731,8 @@
         "total_bench_points": 203,
         "average_bench_points": 12.7,
         "captain_raw_points": 97,
-        "captain_efficiency_pct_vs_best_starter": 51.3,
-        "captain_points_missed_vs_best_starter": 92,
+        "captain_efficiency_pct_vs_best_starter": 49.5,
+        "captain_points_missed_vs_best_starter": 99,
         "chips_used": [
           {
             "name": "3xc",
@@ -1946,17 +1946,17 @@
           "team": "NEW",
           "player_id": 453,
           "position": 8,
-          "raw_points": 1,
+          "raw_points": 8,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 8,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 33,
-          "goals": 0,
+          "minutes": 39,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 2
         },
         {
           "player": "Haaland",
@@ -2255,7 +2255,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 918,
-      "overall_rank": 550328,
+      "overall_rank": 586547,
       "latest_gameweek": 16,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3983,7 +3983,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 790,
-      "overall_rank": 5072061,
+      "overall_rank": 5149294,
       "latest_gameweek": 16,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4012,7 +4012,7 @@
           "out": "Horníček",
           "out_id": 567,
           "out_points": 1,
-          "out_minutes": 33,
+          "out_minutes": 39,
           "gross_pl": -1,
           "time": "2026-12-19T10:08:25.439449Z"
         }
@@ -4574,7 +4574,7 @@
           "out": "Horníček",
           "out_id": 567,
           "out_points": 1,
-          "out_minutes": 33,
+          "out_minutes": 39,
           "gross_pl": -1,
           "time": "2026-12-19T10:08:25.439449Z"
         }
@@ -5022,7 +5022,7 @@
             "out": "Horníček",
             "out_id": 567,
             "out_points": 1,
-            "out_minutes": 33,
+            "out_minutes": 39,
             "gross_pl": -1,
             "time": "2026-12-19T10:08:25.439449Z"
           }
