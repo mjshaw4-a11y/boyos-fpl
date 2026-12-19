@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-19T12:45:26.296Z",
+  "generated_at": "2026-12-19T12:50:27.942Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -1042,7 +1042,7 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-12-19T12:30:00Z",
-          "minutes": 12,
+          "minutes": 17,
           "points": 1,
           "counted_points": 1
         },
@@ -1056,7 +1056,7 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-12-19T12:30:00Z",
-          "minutes": 12,
+          "minutes": 17,
           "points": 4,
           "counted_points": 4
         }
@@ -1265,7 +1265,7 @@
           "opponent": "BRE",
           "home": false,
           "kickoff_time": "2026-12-19T12:30:00Z",
-          "minutes": 12,
+          "minutes": 17,
           "points": 1,
           "counted_points": 1
         }
@@ -4976,7 +4976,7 @@
       "vice_captain": {
         "player": "Thiago",
         "raw_points": 4,
-        "minutes": 12
+        "minutes": 17
       },
       "active_chip": "bboost",
       "live_summary": {
@@ -4992,7 +4992,7 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-12-19T12:30:00Z",
-            "minutes": 12,
+            "minutes": 17,
             "points": 1,
             "counted_points": 1
           },
@@ -5006,7 +5006,7 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-12-19T12:30:00Z",
-            "minutes": 12,
+            "minutes": 17,
             "points": 4,
             "counted_points": 4
           }
@@ -5209,7 +5209,7 @@
           "in": "Thiago",
           "in_id": 106,
           "in_points": 4,
-          "in_minutes": 12,
+          "in_minutes": 17,
           "out": "N.Jackson",
           "out_id": 166,
           "out_points": 0,
@@ -5227,7 +5227,7 @@
           "out": "Barnes",
           "out_id": 453,
           "out_points": 1,
-          "out_minutes": 12,
+          "out_minutes": 17,
           "gross_pl": -1,
           "time": "2026-12-19T10:49:10.327773Z"
         },
@@ -5617,7 +5617,7 @@
           "in": "Thiago",
           "in_id": 106,
           "in_points": 4,
-          "in_minutes": 12,
+          "in_minutes": 17,
           "out": "N.Jackson",
           "out_id": 166,
           "out_points": 0,
@@ -5635,7 +5635,7 @@
           "out": "Barnes",
           "out_id": 453,
           "out_points": 1,
-          "out_minutes": 12,
+          "out_minutes": 17,
           "gross_pl": -1,
           "time": "2026-12-19T10:49:10.327773Z"
         },
@@ -6033,7 +6033,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 12,
+          "minutes": 17,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6135,7 +6135,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 12,
+          "minutes": 17,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
@@ -6435,7 +6435,7 @@
             "opponent": "BRE",
             "home": false,
             "kickoff_time": "2026-12-19T12:30:00Z",
-            "minutes": 12,
+            "minutes": 17,
             "points": 1,
             "counted_points": 1
           }
@@ -7387,7 +7387,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 12,
+          "minutes": 17,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7975,7 +7975,7 @@
           "out": "Horníček",
           "out_id": 567,
           "out_points": 1,
-          "out_minutes": 12,
+          "out_minutes": 17,
           "gross_pl": -1,
           "time": "2026-12-19T10:08:25.439449Z"
         }
@@ -8537,7 +8537,7 @@
           "out": "Horníček",
           "out_id": 567,
           "out_points": 1,
-          "out_minutes": 12,
+          "out_minutes": 17,
           "gross_pl": -1,
           "time": "2026-12-19T10:08:25.439449Z"
         }
