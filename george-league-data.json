@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-19T12:40:26.267Z",
+  "generated_at": "2026-12-19T12:45:27.043Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -271,6 +271,250 @@
       "deadline_time": "2027-05-30T13:30:00Z",
       "finished": false,
       "data_checked": false
+    }
+  ],
+  "fixtures": [
+    {
+      "id": 153,
+      "code": 2645347,
+      "team_h": 4,
+      "team_a": 17,
+      "kickoff_time": "2026-12-19T12:30:00Z",
+      "started": true,
+      "finished": false,
+      "finished_provisional": false,
+      "team_h_score": 1,
+      "team_a_score": 0
+    },
+    {
+      "id": 152,
+      "code": 2645345,
+      "team_h": 3,
+      "team_a": 7,
+      "kickoff_time": "2026-12-19T15:00:00Z",
+      "started": false,
+      "finished": false,
+      "finished_provisional": false,
+      "team_h_score": null,
+      "team_a_score": null
+    },
+    {
+      "id": 156,
+      "code": 2645350,
+      "team_h": 13,
+      "team_a": 10,
+      "kickoff_time": "2026-12-19T15:00:00Z",
+      "started": false,
+      "finished": false,
+      "finished_provisional": false,
+      "team_h_score": null,
+      "team_a_score": null
+    },
+    {
+      "id": 158,
+      "code": 2645352,
+      "team_h": 15,
+      "team_a": 11,
+      "kickoff_time": "2026-12-19T15:00:00Z",
+      "started": false,
+      "finished": false,
+      "finished_provisional": false,
+      "team_h_score": null,
+      "team_a_score": null
+    },
+    {
+      "id": 157,
+      "code": 2645351,
+      "team_h": 14,
+      "team_a": 19,
+      "kickoff_time": "2026-12-19T17:30:00Z",
+      "started": false,
+      "finished": false,
+      "finished_provisional": false,
+      "team_h_score": null,
+      "team_a_score": null
+    },
+    {
+      "id": 154,
+      "code": 2645348,
+      "team_h": 5,
+      "team_a": 12,
+      "kickoff_time": "2026-12-20T14:00:00Z",
+      "started": false,
+      "finished": false,
+      "finished_provisional": false,
+      "team_h_score": null,
+      "team_a_score": null
+    },
+    {
+      "id": 159,
+      "code": 2645353,
+      "team_h": 18,
+      "team_a": 9,
+      "kickoff_time": "2026-12-20T14:00:00Z",
+      "started": false,
+      "finished": false,
+      "finished_provisional": false,
+      "team_h_score": null,
+      "team_a_score": null
+    },
+    {
+      "id": 160,
+      "code": 2645354,
+      "team_h": 20,
+      "team_a": 8,
+      "kickoff_time": "2026-12-20T14:00:00Z",
+      "started": false,
+      "finished": false,
+      "finished_provisional": false,
+      "team_h_score": null,
+      "team_a_score": null
+    },
+    {
+      "id": 151,
+      "code": 2645346,
+      "team_h": 1,
+      "team_a": 16,
+      "kickoff_time": "2026-12-20T16:30:00Z",
+      "started": false,
+      "finished": false,
+      "finished_provisional": false,
+      "team_h_score": null,
+      "team_a_score": null
+    },
+    {
+      "id": 155,
+      "code": 2645349,
+      "team_h": 6,
+      "team_a": 2,
+      "kickoff_time": "2026-12-21T20:00:00Z",
+      "started": false,
+      "finished": false,
+      "finished_provisional": false,
+      "team_h_score": null,
+      "team_a_score": null
+    }
+  ],
+  "teams": [
+    {
+      "id": 1,
+      "name": "Arsenal",
+      "short_name": "ARS",
+      "code": 3
+    },
+    {
+      "id": 2,
+      "name": "Aston Villa",
+      "short_name": "AVL",
+      "code": 7
+    },
+    {
+      "id": 3,
+      "name": "Bournemouth",
+      "short_name": "BOU",
+      "code": 91
+    },
+    {
+      "id": 4,
+      "name": "Brentford",
+      "short_name": "BRE",
+      "code": 94
+    },
+    {
+      "id": 5,
+      "name": "Brighton",
+      "short_name": "BHA",
+      "code": 36
+    },
+    {
+      "id": 6,
+      "name": "Chelsea",
+      "short_name": "CHE",
+      "code": 8
+    },
+    {
+      "id": 7,
+      "name": "Coventry City",
+      "short_name": "COV",
+      "code": 9
+    },
+    {
+      "id": 8,
+      "name": "Crystal Palace",
+      "short_name": "CRY",
+      "code": 31
+    },
+    {
+      "id": 9,
+      "name": "Everton",
+      "short_name": "EVE",
+      "code": 11
+    },
+    {
+      "id": 10,
+      "name": "Fulham",
+      "short_name": "FUL",
+      "code": 54
+    },
+    {
+      "id": 11,
+      "name": "Hull City",
+      "short_name": "HUL",
+      "code": 88
+    },
+    {
+      "id": 12,
+      "name": "Ipswich Town",
+      "short_name": "IPS",
+      "code": 40
+    },
+    {
+      "id": 13,
+      "name": "Leeds",
+      "short_name": "LEE",
+      "code": 2
+    },
+    {
+      "id": 14,
+      "name": "Liverpool",
+      "short_name": "LIV",
+      "code": 14
+    },
+    {
+      "id": 15,
+      "name": "Man City",
+      "short_name": "MCI",
+      "code": 43
+    },
+    {
+      "id": 16,
+      "name": "Man Utd",
+      "short_name": "MUN",
+      "code": 1
+    },
+    {
+      "id": 17,
+      "name": "Newcastle",
+      "short_name": "NEW",
+      "code": 4
+    },
+    {
+      "id": 18,
+      "name": "Nott'm Forest",
+      "short_name": "NFO",
+      "code": 17
+    },
+    {
+      "id": 19,
+      "name": "Spurs",
+      "short_name": "TOT",
+      "code": 6
+    },
+    {
+      "id": 20,
+      "name": "Sunderland",
+      "short_name": "SUN",
+      "code": 56
     }
   ],
   "standings": [
@@ -1510,6 +1754,7 @@
       "bench": [
         {
           "player": "Kinsky",
+          "team": "TOT",
           "player_id": 496,
           "position": 12,
           "raw_points": 0,
@@ -1526,6 +1771,7 @@
         },
         {
           "player": "Neto",
+          "team": "CHE",
           "player_id": 156,
           "position": 13,
           "raw_points": 0,
@@ -1542,6 +1788,7 @@
         },
         {
           "player": "Hill",
+          "team": "BOU",
           "player_id": 60,
           "position": 14,
           "raw_points": 0,
@@ -1558,6 +1805,7 @@
         },
         {
           "player": "F.Kadıoğlu",
+          "team": "BHA",
           "player_id": 113,
           "position": 15,
           "raw_points": 0,
@@ -1576,6 +1824,7 @@
       "squad": [
         {
           "player": "Raya",
+          "team": "ARS",
           "player_id": 1,
           "position": 1,
           "raw_points": 0,
@@ -1592,6 +1841,7 @@
         },
         {
           "player": "Van Hecke",
+          "team": "TOT",
           "player_id": 112,
           "position": 2,
           "raw_points": 0,
@@ -1608,6 +1858,7 @@
         },
         {
           "player": "Gabriel",
+          "team": "ARS",
           "player_id": 4,
           "position": 3,
           "raw_points": 0,
@@ -1624,6 +1875,7 @@
         },
         {
           "player": "O'Shea",
+          "team": "IPS",
           "player_id": 304,
           "position": 4,
           "raw_points": 0,
@@ -1640,6 +1892,7 @@
         },
         {
           "player": "Tavernier",
+          "team": "BOU",
           "player_id": 68,
           "position": 5,
           "raw_points": 0,
@@ -1656,6 +1909,7 @@
         },
         {
           "player": "Szoboszlai",
+          "team": "LIV",
           "player_id": 368,
           "position": 6,
           "raw_points": 0,
@@ -1672,6 +1926,7 @@
         },
         {
           "player": "Wirtz",
+          "team": "LIV",
           "player_id": 366,
           "position": 7,
           "raw_points": 0,
@@ -1688,6 +1943,7 @@
         },
         {
           "player": "Barnes",
+          "team": "NEW",
           "player_id": 453,
           "position": 8,
           "raw_points": 1,
@@ -1696,7 +1952,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 8,
+          "minutes": 14,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1704,6 +1960,7 @@
         },
         {
           "player": "Haaland",
+          "team": "MCI",
           "player_id": 411,
           "position": 9,
           "raw_points": 0,
@@ -1720,6 +1977,7 @@
         },
         {
           "player": "N.Jackson",
+          "team": "AVL",
           "player_id": 166,
           "position": 10,
           "raw_points": 0,
@@ -1736,6 +1994,7 @@
         },
         {
           "player": "Evanilson",
+          "team": "BOU",
           "player_id": 79,
           "position": 11,
           "raw_points": 0,
@@ -1752,6 +2011,7 @@
         },
         {
           "player": "Kinsky",
+          "team": "TOT",
           "player_id": 496,
           "position": 12,
           "raw_points": 0,
@@ -1768,6 +2028,7 @@
         },
         {
           "player": "Neto",
+          "team": "CHE",
           "player_id": 156,
           "position": 13,
           "raw_points": 0,
@@ -1784,6 +2045,7 @@
         },
         {
           "player": "Hill",
+          "team": "BOU",
           "player_id": 60,
           "position": 14,
           "raw_points": 0,
@@ -1800,6 +2062,7 @@
         },
         {
           "player": "F.Kadıoğlu",
+          "team": "BHA",
           "player_id": 113,
           "position": 15,
           "raw_points": 0,
@@ -3219,6 +3482,7 @@
       "bench": [
         {
           "player": "Trafford",
+          "team": "LEE",
           "player_id": 385,
           "position": 12,
           "raw_points": 0,
@@ -3235,6 +3499,7 @@
         },
         {
           "player": "Calvert-Lewin",
+          "team": "LEE",
           "player_id": 346,
           "position": 13,
           "raw_points": 0,
@@ -3251,6 +3516,7 @@
         },
         {
           "player": "Kroupi.Jr",
+          "team": "BOU",
           "player_id": 78,
           "position": 14,
           "raw_points": 0,
@@ -3267,6 +3533,7 @@
         },
         {
           "player": "Mykolenko",
+          "team": "EVE",
           "player_id": 233,
           "position": 15,
           "raw_points": 0,
@@ -3285,6 +3552,7 @@
       "squad": [
         {
           "player": "Verbruggen",
+          "team": "BHA",
           "player_id": 109,
           "position": 1,
           "raw_points": 0,
@@ -3301,6 +3569,7 @@
         },
         {
           "player": "Gvardiol",
+          "team": "MCI",
           "player_id": 391,
           "position": 2,
           "raw_points": 0,
@@ -3317,6 +3586,7 @@
         },
         {
           "player": "De Cuyper",
+          "team": "BHA",
           "player_id": 115,
           "position": 3,
           "raw_points": 0,
@@ -3333,6 +3603,7 @@
         },
         {
           "player": "Calafiori",
+          "team": "ARS",
           "player_id": 8,
           "position": 4,
           "raw_points": 0,
@@ -3349,6 +3620,7 @@
         },
         {
           "player": "Konsa",
+          "team": "ARS",
           "player_id": 31,
           "position": 5,
           "raw_points": 0,
@@ -3365,6 +3637,7 @@
         },
         {
           "player": "Gibbs-White",
+          "team": "NFO",
           "player_id": 480,
           "position": 6,
           "raw_points": 0,
@@ -3381,6 +3654,7 @@
         },
         {
           "player": "Wirtz",
+          "team": "LIV",
           "player_id": 366,
           "position": 7,
           "raw_points": 0,
@@ -3397,6 +3671,7 @@
         },
         {
           "player": "Rudoni",
+          "team": "COV",
           "player_id": 183,
           "position": 8,
           "raw_points": 0,
@@ -3413,6 +3688,7 @@
         },
         {
           "player": "Enzo",
+          "team": "MCI",
           "player_id": 155,
           "position": 9,
           "raw_points": 0,
@@ -3429,6 +3705,7 @@
         },
         {
           "player": "Evanilson",
+          "team": "BOU",
           "player_id": 79,
           "position": 10,
           "raw_points": 0,
@@ -3445,6 +3722,7 @@
         },
         {
           "player": "Haaland",
+          "team": "MCI",
           "player_id": 411,
           "position": 11,
           "raw_points": 0,
@@ -3461,6 +3739,7 @@
         },
         {
           "player": "Trafford",
+          "team": "LEE",
           "player_id": 385,
           "position": 12,
           "raw_points": 0,
@@ -3477,6 +3756,7 @@
         },
         {
           "player": "Calvert-Lewin",
+          "team": "LEE",
           "player_id": 346,
           "position": 13,
           "raw_points": 0,
@@ -3493,6 +3773,7 @@
         },
         {
           "player": "Kroupi.Jr",
+          "team": "BOU",
           "player_id": 78,
           "position": 14,
           "raw_points": 0,
@@ -3509,6 +3790,7 @@
         },
         {
           "player": "Mykolenko",
+          "team": "EVE",
           "player_id": 233,
           "position": 15,
           "raw_points": 0,
@@ -3730,7 +4012,7 @@
           "out": "Horníček",
           "out_id": 567,
           "out_points": 1,
-          "out_minutes": 8,
+          "out_minutes": 14,
           "gross_pl": -1,
           "time": "2026-12-19T10:08:25.439449Z"
         }
@@ -4292,7 +4574,7 @@
           "out": "Horníček",
           "out_id": 567,
           "out_points": 1,
-          "out_minutes": 8,
+          "out_minutes": 14,
           "gross_pl": -1,
           "time": "2026-12-19T10:08:25.439449Z"
         }
@@ -4740,7 +5022,7 @@
             "out": "Horníček",
             "out_id": 567,
             "out_points": 1,
-            "out_minutes": 8,
+            "out_minutes": 14,
             "gross_pl": -1,
             "time": "2026-12-19T10:08:25.439449Z"
           }
@@ -5002,6 +5284,7 @@
       "bench": [
         {
           "player": "Kinsky",
+          "team": "TOT",
           "player_id": 496,
           "position": 12,
           "raw_points": 0,
@@ -5018,6 +5301,7 @@
         },
         {
           "player": "Alysson",
+          "team": "AVL",
           "player_id": 52,
           "position": 13,
           "raw_points": 0,
@@ -5034,6 +5318,7 @@
         },
         {
           "player": "Konsa",
+          "team": "ARS",
           "player_id": 31,
           "position": 14,
           "raw_points": 0,
@@ -5050,6 +5335,7 @@
         },
         {
           "player": "Robinson",
+          "team": "FUL",
           "player_id": 254,
           "position": 15,
           "raw_points": 0,
@@ -5068,6 +5354,7 @@
       "squad": [
         {
           "player": "Verbruggen",
+          "team": "BHA",
           "player_id": 109,
           "position": 1,
           "raw_points": 0,
@@ -5084,6 +5371,7 @@
         },
         {
           "player": "Calafiori",
+          "team": "ARS",
           "player_id": 8,
           "position": 2,
           "raw_points": 0,
@@ -5100,6 +5388,7 @@
         },
         {
           "player": "N.Williams",
+          "team": "NFO",
           "player_id": 469,
           "position": 3,
           "raw_points": 0,
@@ -5116,6 +5405,7 @@
         },
         {
           "player": "Muharemović",
+          "team": "LEE",
           "player_id": 334,
           "position": 4,
           "raw_points": 0,
@@ -5132,6 +5422,7 @@
         },
         {
           "player": "Groß",
+          "team": "BHA",
           "player_id": 124,
           "position": 5,
           "raw_points": 0,
@@ -5148,6 +5439,7 @@
         },
         {
           "player": "Ødegaard",
+          "team": "ARS",
           "player_id": 15,
           "position": 6,
           "raw_points": 0,
@@ -5164,6 +5456,7 @@
         },
         {
           "player": "Rogers",
+          "team": "CHE",
           "player_id": 40,
           "position": 7,
           "raw_points": 0,
@@ -5180,6 +5473,7 @@
         },
         {
           "player": "Wirtz",
+          "team": "LIV",
           "player_id": 366,
           "position": 8,
           "raw_points": 0,
@@ -5196,6 +5490,7 @@
         },
         {
           "player": "Haaland",
+          "team": "MCI",
           "player_id": 411,
           "position": 9,
           "raw_points": 0,
@@ -5212,6 +5507,7 @@
         },
         {
           "player": "Calvert-Lewin",
+          "team": "LEE",
           "player_id": 346,
           "position": 10,
           "raw_points": 0,
@@ -5228,6 +5524,7 @@
         },
         {
           "player": "Evanilson",
+          "team": "BOU",
           "player_id": 79,
           "position": 11,
           "raw_points": 0,
@@ -5244,6 +5541,7 @@
         },
         {
           "player": "Kinsky",
+          "team": "TOT",
           "player_id": 496,
           "position": 12,
           "raw_points": 0,
@@ -5260,6 +5558,7 @@
         },
         {
           "player": "Alysson",
+          "team": "AVL",
           "player_id": 52,
           "position": 13,
           "raw_points": 0,
@@ -5276,6 +5575,7 @@
         },
         {
           "player": "Konsa",
+          "team": "ARS",
           "player_id": 31,
           "position": 14,
           "raw_points": 0,
@@ -5292,6 +5592,7 @@
         },
         {
           "player": "Robinson",
+          "team": "FUL",
           "player_id": 254,
           "position": 15,
           "raw_points": 0,
