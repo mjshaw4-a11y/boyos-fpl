@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-19T12:50:27.942Z",
+  "generated_at": "2026-12-19T12:55:32.659Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 918,
-      "overall_rank": 547021,
+      "overall_rank": 551361,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 869,
-      "overall_rank": 1783673,
+      "overall_rank": 1790185,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 843,
-      "overall_rank": 2770789,
+      "total_points": 845,
+      "overall_rank": 2695878,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -566,7 +566,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 837,
-      "overall_rank": 3014260,
+      "overall_rank": 3020752,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 790,
-      "overall_rank": 5072055,
+      "overall_rank": 5078181,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -1042,7 +1042,7 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-12-19T12:30:00Z",
-          "minutes": 17,
+          "minutes": 24,
           "points": 1,
           "counted_points": 1
         },
@@ -1056,9 +1056,9 @@
           "opponent": "NEW",
           "home": true,
           "kickoff_time": "2026-12-19T12:30:00Z",
-          "minutes": 17,
-          "points": 4,
-          "counted_points": 4
+          "minutes": 24,
+          "points": 6,
+          "counted_points": 6
         }
       ],
       "still_to_play": [
@@ -1265,7 +1265,7 @@
           "opponent": "BRE",
           "home": false,
           "kickoff_time": "2026-12-19T12:30:00Z",
-          "minutes": 17,
+          "minutes": 24,
           "points": 1,
           "counted_points": 1
         }
@@ -1758,7 +1758,7 @@
       },
       {
         "name": "Manny",
-        "value": 27
+        "value": 29
       },
       {
         "name": "Curlo",
@@ -1828,13 +1828,13 @@
       },
       {
         "name": "Manny",
-        "value": 43.8
+        "value": 43.3
       }
     ],
     "captain_regret": [
       {
         "name": "Manny",
-        "value": 108
+        "value": 110
       },
       {
         "name": "Joe",
@@ -2297,7 +2297,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 918,
-      "overall_rank": 547021,
+      "overall_rank": 551361,
       "latest_gameweek": 16,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3823,7 +3823,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 869,
-      "overall_rank": 1783673,
+      "overall_rank": 1790185,
       "latest_gameweek": 16,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4960,8 +4960,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 843,
-      "overall_rank": 2770789,
+      "total_points": 845,
+      "overall_rank": 2695878,
       "latest_gameweek": 16,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4975,8 +4975,8 @@
       },
       "vice_captain": {
         "player": "Thiago",
-        "raw_points": 4,
-        "minutes": 17
+        "raw_points": 6,
+        "minutes": 24
       },
       "active_chip": "bboost",
       "live_summary": {
@@ -4992,7 +4992,7 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-12-19T12:30:00Z",
-            "minutes": 17,
+            "minutes": 24,
             "points": 1,
             "counted_points": 1
           },
@@ -5006,9 +5006,9 @@
             "opponent": "NEW",
             "home": true,
             "kickoff_time": "2026-12-19T12:30:00Z",
-            "minutes": 17,
-            "points": 4,
-            "counted_points": 4
+            "minutes": 24,
+            "points": 6,
+            "counted_points": 6
           }
         ],
         "still_to_play": [
@@ -5208,13 +5208,13 @@
           "chip": "bboost",
           "in": "Thiago",
           "in_id": 106,
-          "in_points": 4,
-          "in_minutes": 17,
+          "in_points": 6,
+          "in_minutes": 24,
           "out": "N.Jackson",
           "out_id": 166,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 4,
+          "gross_pl": 6,
           "time": "2026-12-19T10:49:10.324096Z"
         },
         {
@@ -5227,7 +5227,7 @@
           "out": "Barnes",
           "out_id": 453,
           "out_points": 1,
-          "out_minutes": 17,
+          "out_minutes": 24,
           "gross_pl": -1,
           "time": "2026-12-19T10:49:10.327773Z"
         },
@@ -5616,13 +5616,13 @@
           "chip": "bboost",
           "in": "Thiago",
           "in_id": 106,
-          "in_points": 4,
-          "in_minutes": 17,
+          "in_points": 6,
+          "in_minutes": 24,
           "out": "N.Jackson",
           "out_id": 166,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 4,
+          "gross_pl": 6,
           "time": "2026-12-19T10:49:10.324096Z"
         },
         {
@@ -5635,7 +5635,7 @@
           "out": "Barnes",
           "out_id": 453,
           "out_points": 1,
-          "out_minutes": 17,
+          "out_minutes": 24,
           "gross_pl": -1,
           "time": "2026-12-19T10:49:10.327773Z"
         },
@@ -5658,10 +5658,10 @@
         "total_transfers": 29,
         "normal_transfers": 14,
         "hit_cost": 4,
-        "gross_player_points_all": 51,
-        "gross_player_points_normal": 31,
-        "net_pl_all": 47,
-        "net_pl_normal": 27
+        "gross_player_points_all": 53,
+        "gross_player_points_normal": 33,
+        "net_pl_all": 49,
+        "net_pl_normal": 29
       },
       "captain_history": [
         {
@@ -5850,10 +5850,10 @@
           "captain_points": 0,
           "captain_minutes": 0,
           "vice_captain": "Thiago",
-          "vice_points": 4,
+          "vice_points": 6,
           "best_starting_player": "Thiago",
-          "best_starting_points": 4,
-          "captain_points_missed_vs_best_starter": 4,
+          "best_starting_points": 6,
+          "captain_points_missed_vs_best_starter": 6,
           "chip": "bboost"
         }
       ],
@@ -5875,8 +5875,8 @@
         "total_bench_points": 100,
         "average_bench_points": 6.3,
         "captain_raw_points": 84,
-        "captain_efficiency_pct_vs_best_starter": 43.8,
-        "captain_points_missed_vs_best_starter": 108,
+        "captain_efficiency_pct_vs_best_starter": 43.3,
+        "captain_points_missed_vs_best_starter": 110,
         "chips_used": [
           {
             "name": "3xc",
@@ -6033,7 +6033,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 17,
+          "minutes": 24,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6129,17 +6129,17 @@
           "player_id": 106,
           "team": "BRE",
           "position": 10,
-          "raw_points": 4,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 4,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 17,
+          "minutes": 24,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 2
         },
         {
           "player": "Calvert-Lewin",
@@ -6404,7 +6404,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 837,
-      "overall_rank": 3014260,
+      "overall_rank": 3020752,
       "latest_gameweek": 16,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -6435,7 +6435,7 @@
             "opponent": "BRE",
             "home": false,
             "kickoff_time": "2026-12-19T12:30:00Z",
-            "minutes": 17,
+            "minutes": 24,
             "points": 1,
             "counted_points": 1
           }
@@ -7387,7 +7387,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 17,
+          "minutes": 24,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7724,7 +7724,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 790,
-      "overall_rank": 5072055,
+      "overall_rank": 5078181,
       "latest_gameweek": 16,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -7975,7 +7975,7 @@
           "out": "Horníček",
           "out_id": 567,
           "out_points": 1,
-          "out_minutes": 17,
+          "out_minutes": 24,
           "gross_pl": -1,
           "time": "2026-12-19T10:08:25.439449Z"
         }
@@ -8537,7 +8537,7 @@
           "out": "Horníček",
           "out_id": 567,
           "out_points": 1,
-          "out_minutes": 17,
+          "out_minutes": 24,
           "gross_pl": -1,
           "time": "2026-12-19T10:08:25.439449Z"
         }
