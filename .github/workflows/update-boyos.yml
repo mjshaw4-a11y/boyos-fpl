@@ -3,11 +3,8 @@ name: Update FPL data
 on:
   workflow_dispatch:
   schedule:
-    # Hourly fallback Monday-Thursday
-    - cron: '5 * * * 1-4'
-
-    # Every 5 minutes Friday-Sunday
-    - cron: '*/5 * * * 5,6,0'
+    # Full history twice an hour, including midweek matches. Live site uses its cached request-time feed.
+    - cron: '7,37 * * * *'
 
 permissions:
   contents: write

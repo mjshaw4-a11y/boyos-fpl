@@ -1,11 +1,34 @@
 <!doctype html>
-<html>
+<html lang="en-GB">
 <head>
-  <title>Boyos FPL</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101c24">
+  <meta name="description" content="Boyos FPL — live mini-league scores, matchday fixtures and season statistics.">
+  <title>Boyos FPL | Matchday</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/app.js"></script>
 </head>
 <body>
-  <h1>Boyos FPL</h1>
-  <p>Live Fantasy Premier League data feed.</p>
-  <p><a href="/api/boyos">View live Boyos data</a></p>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar"><div class="shell top-inner">
+    <a href="#dashboard" class="brand" aria-label="Boyos FPL home"><span class="brand-mark">B<span>.</span></span><span>BOYOS<small>FANTASY FOOTBALL</small></span></a>
+    <label class="league-select"><span class="sr-only">League</span><select id="league"><option value="boyos">Boyos FPL</option><option value="george">George League</option></select></label>
+    <button id="refresh" class="refresh" aria-label="Refresh data" title="Refresh data">↻</button>
+  </div></header>
+  <div class="shell layout">
+    <nav id="nav" class="nav" aria-label="Main navigation">
+      <a href="#dashboard" data-page="dashboard"><span>◉</span>Live</a>
+      <a href="#fixtures" data-page="fixtures"><span>▦</span>Fixtures</a>
+      <a href="#managers" data-page="managers"><span>♟</span>Managers</a>
+      <a href="#history" data-page="history"><span>↗</span>History</a>
+      <a href="#stats" data-page="stats"><span>▥</span>Stats</a>
+      <a href="#newspaper" data-page="newspaper"><span>▤</span>Paper</a>
+    </nav>
+    <main id="main" tabindex="-1"><div class="loading"><div class="spinner"></div><h1>Getting the latest scores</h1><p>Loading the verified league data…</p></div></main>
+  </div>
+  <footer class="shell footer"><span>BOYOS FPL · Unofficial mini-league companion</span><a href="/api/boyos">Existing live feed</a><a href="/boyos-data.json">Boyos archive</a><a href="/george-league-data.json">George archive</a></footer>
+  <dialog id="detail"><div id="detail-body"></div><button class="close" id="close" aria-label="Close details">×</button></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

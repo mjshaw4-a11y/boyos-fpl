@@ -62,6 +62,9 @@ const latestGW = Math.max(
   ...base.flatMap(x => x.history.current.map(g => g.event))
 );
 
+const fixtures = await fplFetch(`/fixtures/?event=${latestGW}`);
+const teams = bootstrap.teams.map(t => ({id:t.id,name:t.name,short_name:t.short_name,code:t.code}));
+
 // Official player scores for every played GW.
 const gameweekLive = {};
 
@@ -130,6 +133,7 @@ const managers = await Promise.all(
 
         return {
           player: players[p.element]?.name || p.element,
+          team: teams.find(t => t.id === players[p.element]?.team)?.short_name ?? null,
           player_id: p.element,
           position: p.position,
           raw_points: live.points,
@@ -648,6 +652,8 @@ const output = {
   latest_gameweek: latestGW,
 
   events,
+  fixtures: fixtures.map(f => ({id:f.id,code:f.code,team_h:f.team_h,team_a:f.team_a,kickoff_time:f.kickoff_time,started:f.started,finished:f.finished,finished_provisional:f.finished_provisional,team_h_score:f.team_h_score,team_a_score:f.team_a_score})),
+  teams,
   standings,
   league_insights,
   managers
