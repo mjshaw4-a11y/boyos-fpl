@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-19T21:10:25.161Z",
+  "generated_at": "2026-12-19T21:15:25.551Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -523,9 +523,9 @@
       "name": "George",
       "manager": "George Lane",
       "team_name": "TheRoseGardeb",
-      "gameweek_points": 0,
+      "gameweek_points": 67,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 67,
       "total_points": 994,
       "overall_rank": 257382,
       "previous_league_rank": 1,
@@ -659,11 +659,11 @@
     ],
     "weekly_wins": [
       {
-        "name": "Joe",
+        "name": "George",
         "wins": 7
       },
       {
-        "name": "George",
+        "name": "Joe",
         "wins": 6
       },
       {
@@ -943,9 +943,13 @@
         ]
       },
       "16": {
-        "winner": "Joe",
-        "score": 65,
+        "winner": "George",
+        "score": 67,
         "rankings": [
+          {
+            "name": "George",
+            "net_points": 67
+          },
           {
             "name": "Joe",
             "net_points": 65
@@ -953,10 +957,6 @@
           {
             "name": "Curlo",
             "net_points": 64
-          },
-          {
-            "name": "George",
-            "net_points": 0
           }
         ]
       }
@@ -971,9 +971,9 @@
       "total_points": 994,
       "overall_rank": 257382,
       "latest_gameweek": 16,
-      "gameweek_points": 0,
+      "gameweek_points": 67,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 67,
       "points_on_bench": 0,
       "captain": {
         "player": "Haaland",
@@ -1715,7 +1715,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 16,
-        "average_net_gw_score": 57.9,
+        "average_net_gw_score": 62.1,
         "best_gameweek": {
           "gameweek": 7,
           "points": 87,
@@ -1723,10 +1723,10 @@
           "net_points": 87
         },
         "worst_gameweek": {
-          "gameweek": 16,
-          "points": 0,
+          "gameweek": 14,
+          "points": 34,
           "hit": 0,
-          "net_points": 0
+          "net_points": 34
         },
         "total_bench_points": 203,
         "average_bench_points": 12.7,
@@ -2239,8 +2239,8 @@
         },
         {
           "gameweek": 16,
-          "points": 0,
-          "net_points": 0,
+          "points": 67,
+          "net_points": 67,
           "total_points": 927,
           "overall_rank": 396937,
           "transfer_cost": 0,
