@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-19T12:35:44.685Z",
+  "generated_at": "2026-12-19T12:40:26.267Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -283,7 +283,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 928,
-      "overall_rank": 388644,
+      "overall_rank": 394005,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -296,7 +296,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 918,
-      "overall_rank": 540650,
+      "overall_rank": 547021,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -309,7 +309,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 790,
-      "overall_rank": 5062193,
+      "overall_rank": 5072055,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -725,7 +725,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 928,
-      "overall_rank": 388644,
+      "overall_rank": 394005,
       "latest_gameweek": 16,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1696,7 +1696,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1992,7 +1992,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 918,
-      "overall_rank": 540650,
+      "overall_rank": 547021,
       "latest_gameweek": 16,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3701,7 +3701,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 790,
-      "overall_rank": 5062193,
+      "overall_rank": 5072055,
       "latest_gameweek": 16,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3730,7 +3730,7 @@
           "out": "Horníček",
           "out_id": 567,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-19T10:08:25.439449Z"
         }
@@ -4292,7 +4292,7 @@
           "out": "Horníček",
           "out_id": 567,
           "out_points": 1,
-          "out_minutes": 4,
+          "out_minutes": 8,
           "gross_pl": -1,
           "time": "2026-12-19T10:08:25.439449Z"
         }
@@ -4740,7 +4740,7 @@
             "out": "Horníček",
             "out_id": 567,
             "out_points": 1,
-            "out_minutes": 4,
+            "out_minutes": 8,
             "gross_pl": -1,
             "time": "2026-12-19T10:08:25.439449Z"
           }
