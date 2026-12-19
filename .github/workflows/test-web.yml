@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   checks:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
@@ -30,6 +30,8 @@ jobs:
           node --check scripts/update-boyos.mjs
           node --check scripts/update-george-league.mjs
           node --test tests/model.test.mjs
+      - name: Check real FPL matchday endpoint
+        run: node tests/live-feed.mjs
       - name: Install browser test runner
         run: |
           npm install --prefix tests --no-package-lock --no-save playwright@1.57.0
