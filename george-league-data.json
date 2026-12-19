@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-19T14:55:27.012Z",
+  "generated_at": "2026-12-19T15:00:38.720Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -292,7 +292,7 @@
       "team_h": 3,
       "team_a": 7,
       "kickoff_time": "2026-12-19T15:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "finished_provisional": false,
       "team_h_score": null,
@@ -304,7 +304,7 @@
       "team_h": 13,
       "team_a": 10,
       "kickoff_time": "2026-12-19T15:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "finished_provisional": false,
       "team_h_score": null,
@@ -316,7 +316,7 @@
       "team_h": 15,
       "team_a": 11,
       "kickoff_time": "2026-12-19T15:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "finished_provisional": false,
       "team_h_score": null,
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 918,
-      "overall_rank": 648382,
+      "overall_rank": 648383,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -2255,7 +2255,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 918,
-      "overall_rank": 648382,
+      "overall_rank": 648383,
       "latest_gameweek": 16,
       "gameweek_points": 0,
       "transfer_cost": 0,
