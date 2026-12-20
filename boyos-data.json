@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-20T19:25:25.993Z",
+  "generated_at": "2026-12-20T19:30:33.611Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -523,9 +523,9 @@
       "name": "Joe",
       "manager": "Joe Burke",
       "team_name": "Roper To Beat",
-      "gameweek_points": 65,
+      "gameweek_points": 92,
       "transfer_cost": 0,
-      "net_gameweek_points": 65,
+      "net_gameweek_points": 92,
       "total_points": 1010,
       "overall_rank": 407292,
       "previous_boyos_rank": 1,
@@ -536,9 +536,9 @@
       "name": "Manny",
       "manager": "Manny Jandu",
       "team_name": "The Regent",
-      "gameweek_points": 72,
+      "gameweek_points": 97,
       "transfer_cost": 0,
-      "net_gameweek_points": 72,
+      "net_gameweek_points": 97,
       "total_points": 935,
       "overall_rank": 2103876,
       "previous_boyos_rank": 3,
@@ -562,9 +562,9 @@
       "name": "Dave",
       "manager": "David Eyre",
       "team_name": "Insufferable FC",
-      "gameweek_points": 42,
+      "gameweek_points": 87,
       "transfer_cost": 0,
-      "net_gameweek_points": 42,
+      "net_gameweek_points": 87,
       "total_points": 923,
       "overall_rank": 2502164,
       "previous_boyos_rank": 4,
@@ -575,9 +575,9 @@
       "name": "Curlo",
       "manager": "Matthew Shaw",
       "team_name": "Victor Moses Lawn",
-      "gameweek_points": 64,
+      "gameweek_points": 83,
       "transfer_cost": 0,
-      "net_gameweek_points": 64,
+      "net_gameweek_points": 83,
       "total_points": 873,
       "overall_rank": 4364750,
       "previous_boyos_rank": 5,
@@ -801,7 +801,7 @@
       ],
       "still_to_play": [],
       "captain": "Haaland",
-      "gameweek_points": 65,
+      "gameweek_points": 92,
       "bench_points": 0,
       "starters_played": 0,
       "starters_playing_now": 11,
@@ -1024,7 +1024,7 @@
         }
       ],
       "captain": "Haaland",
-      "gameweek_points": 72,
+      "gameweek_points": 97,
       "bench_points": 0,
       "starters_played": 0,
       "starters_playing_now": 10,
@@ -1470,7 +1470,7 @@
         }
       ],
       "captain": "De Cuyper",
-      "gameweek_points": 42,
+      "gameweek_points": 87,
       "bench_points": 13,
       "starters_played": 0,
       "starters_playing_now": 10,
@@ -1693,8 +1693,8 @@
         }
       ],
       "captain": "Haaland",
-      "gameweek_points": 64,
-      "bench_points": -1,
+      "gameweek_points": 83,
+      "bench_points": 0,
       "starters_played": 0,
       "starters_playing_now": 10,
       "starters_still_to_play": 1
@@ -1795,11 +1795,11 @@
         "value": 222
       },
       {
-        "name": "Joe",
-        "value": 149
+        "name": "Curlo",
+        "value": 150
       },
       {
-        "name": "Curlo",
+        "name": "Joe",
         "value": 149
       },
       {
@@ -2266,23 +2266,23 @@
       },
       "16": {
         "winner": "Manny",
-        "score": 72,
+        "score": 97,
         "rankings": [
           {
             "name": "Manny",
-            "net_points": 72
+            "net_points": 97
           },
           {
             "name": "Joe",
-            "net_points": 65
-          },
-          {
-            "name": "Curlo",
-            "net_points": 64
+            "net_points": 92
           },
           {
             "name": "Dave",
-            "net_points": 42
+            "net_points": 87
+          },
+          {
+            "name": "Curlo",
+            "net_points": 83
           },
           {
             "name": "Ben",
@@ -2301,9 +2301,9 @@
       "total_points": 1010,
       "overall_rank": 407292,
       "latest_gameweek": 16,
-      "gameweek_points": 65,
+      "gameweek_points": 92,
       "transfer_cost": 0,
-      "net_gameweek_points": 65,
+      "net_gameweek_points": 92,
       "points_on_bench": 0,
       "captain": {
         "player": "Haaland",
@@ -2533,7 +2533,7 @@
         ],
         "still_to_play": [],
         "captain": "Haaland",
-        "gameweek_points": 65,
+        "gameweek_points": 92,
         "bench_points": 0,
         "starters_played": 0,
         "starters_playing_now": 11,
@@ -3280,7 +3280,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 16,
-        "average_net_gw_score": 61.4,
+        "average_net_gw_score": 63.1,
         "best_gameweek": {
           "gameweek": 6,
           "points": 100,
@@ -3809,10 +3809,10 @@
         },
         {
           "gameweek": 16,
-          "points": 65,
-          "net_points": 65,
-          "total_points": 918,
-          "overall_rank": 534460,
+          "points": 92,
+          "net_points": 92,
+          "total_points": 983,
+          "overall_rank": 373715,
           "transfer_cost": 0,
           "points_on_bench": 0,
           "chip": "bboost"
@@ -3827,9 +3827,9 @@
       "total_points": 935,
       "overall_rank": 2103876,
       "latest_gameweek": 16,
-      "gameweek_points": 72,
+      "gameweek_points": 97,
       "transfer_cost": 0,
-      "net_gameweek_points": 72,
+      "net_gameweek_points": 97,
       "points_on_bench": 0,
       "captain": {
         "player": "Haaland",
@@ -4060,7 +4060,7 @@
           }
         ],
         "captain": "Haaland",
-        "gameweek_points": 72,
+        "gameweek_points": 97,
         "bench_points": 0,
         "starters_played": 0,
         "starters_playing_now": 10,
@@ -4723,7 +4723,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 16,
-        "average_net_gw_score": 56.9,
+        "average_net_gw_score": 58.4,
         "best_gameweek": {
           "gameweek": 2,
           "points": 103,
@@ -5252,10 +5252,10 @@
         },
         {
           "gameweek": 16,
-          "points": 72,
-          "net_points": 72,
-          "total_points": 838,
-          "overall_rank": 2941058,
+          "points": 97,
+          "net_points": 97,
+          "total_points": 910,
+          "overall_rank": 1992665,
           "transfer_cost": 0,
           "points_on_bench": 0,
           "chip": "bboost"
@@ -6393,8 +6393,8 @@
           "gameweek": 16,
           "points": 36,
           "net_points": 36,
-          "total_points": 869,
-          "overall_rank": 1765514,
+          "total_points": 905,
+          "overall_rank": 2153411,
           "transfer_cost": 0,
           "points_on_bench": 11,
           "chip": null
@@ -6409,9 +6409,9 @@
       "total_points": 923,
       "overall_rank": 2502164,
       "latest_gameweek": 16,
-      "gameweek_points": 42,
+      "gameweek_points": 87,
       "transfer_cost": 0,
-      "net_gameweek_points": 42,
+      "net_gameweek_points": 87,
       "points_on_bench": 13,
       "captain": {
         "player": "De Cuyper",
@@ -6642,7 +6642,7 @@
           }
         ],
         "captain": "De Cuyper",
-        "gameweek_points": 42,
+        "gameweek_points": 87,
         "bench_points": 13,
         "starters_played": 0,
         "starters_playing_now": 10,
@@ -7192,7 +7192,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 16,
-        "average_net_gw_score": 54.9,
+        "average_net_gw_score": 57.7,
         "best_gameweek": {
           "gameweek": 2,
           "points": 96,
@@ -7711,10 +7711,10 @@
         },
         {
           "gameweek": 16,
-          "points": 42,
-          "net_points": 42,
-          "total_points": 836,
-          "overall_rank": 3034887,
+          "points": 87,
+          "net_points": 87,
+          "total_points": 878,
+          "overall_rank": 3140300,
           "transfer_cost": 0,
           "points_on_bench": 13,
           "chip": null
@@ -7729,10 +7729,10 @@
       "total_points": 873,
       "overall_rank": 4364750,
       "latest_gameweek": 16,
-      "gameweek_points": 64,
+      "gameweek_points": 83,
       "transfer_cost": 0,
-      "net_gameweek_points": 64,
-      "points_on_bench": -1,
+      "net_gameweek_points": 83,
+      "points_on_bench": 0,
       "captain": {
         "player": "Haaland",
         "raw_points": 13,
@@ -7962,8 +7962,8 @@
           }
         ],
         "captain": "Haaland",
-        "gameweek_points": 64,
-        "bench_points": -1,
+        "gameweek_points": 83,
+        "bench_points": 0,
         "starters_played": 0,
         "starters_playing_now": 10,
         "starters_still_to_play": 1
@@ -8751,12 +8751,12 @@
       ],
       "season_insights": {
         "gameweeks_played": 16,
-        "average_net_gw_score": 53.4,
+        "average_net_gw_score": 54.6,
         "best_gameweek": {
-          "gameweek": 4,
-          "points": 70,
+          "gameweek": 16,
+          "points": 83,
           "hit": 0,
-          "net_points": 70
+          "net_points": 83
         },
         "worst_gameweek": {
           "gameweek": 6,
@@ -8764,8 +8764,8 @@
           "hit": 4,
           "net_points": 29
         },
-        "total_bench_points": 149,
-        "average_bench_points": 9.3,
+        "total_bench_points": 150,
+        "average_bench_points": 9.4,
         "captain_raw_points": 89,
         "captain_efficiency_pct_vs_best_starter": 49.7,
         "captain_points_missed_vs_best_starter": 90,
@@ -9275,12 +9275,12 @@
         },
         {
           "gameweek": 16,
-          "points": 64,
-          "net_points": 64,
-          "total_points": 790,
-          "overall_rank": 5047803,
+          "points": 83,
+          "net_points": 83,
+          "total_points": 854,
+          "overall_rank": 4094843,
           "transfer_cost": 0,
-          "points_on_bench": -1,
+          "points_on_bench": 0,
           "chip": "3xc"
         }
       ]
