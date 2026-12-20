@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-20T20:15:23.603Z",
+  "generated_at": "2026-12-20T20:20:38.796Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -566,7 +566,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 87,
       "total_points": 923,
-      "overall_rank": 2496574,
+      "overall_rank": 2496573,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 83,
       "total_points": 873,
-      "overall_rank": 4359460,
+      "overall_rank": 4359458,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -1817,12 +1817,12 @@
         "value": 50.3
       },
       {
-        "name": "Joe",
-        "value": 50.2
+        "name": "Curlo",
+        "value": 50.3
       },
       {
-        "name": "Curlo",
-        "value": 49.7
+        "name": "Joe",
+        "value": 50.2
       },
       {
         "name": "Manny",
@@ -1852,7 +1852,7 @@
       },
       {
         "name": "Curlo",
-        "value": 90
+        "value": 86
       }
     ],
     "weekly_wins": [
@@ -6407,7 +6407,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 923,
-      "overall_rank": 2496574,
+      "overall_rank": 2496573,
       "latest_gameweek": 16,
       "gameweek_points": 87,
       "transfer_cost": 0,
@@ -7727,7 +7727,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 873,
-      "overall_rank": 4359460,
+      "overall_rank": 4359458,
       "latest_gameweek": 16,
       "gameweek_points": 83,
       "transfer_cost": 0,
@@ -8558,14 +8558,14 @@
       "captain_history": [
         {
           "gameweek": 1,
-          "captain": "Haaland",
-          "captain_points": 2,
-          "captain_minutes": 90,
-          "vice_captain": "Raya",
-          "vice_points": 6,
-          "best_starting_player": "Raya",
-          "best_starting_points": 6,
-          "captain_points_missed_vs_best_starter": 4,
+          "captain": null,
+          "captain_points": null,
+          "captain_minutes": null,
+          "vice_captain": null,
+          "vice_points": null,
+          "best_starting_player": null,
+          "best_starting_points": null,
+          "captain_points_missed_vs_best_starter": null,
           "chip": null
         },
         {
@@ -8766,9 +8766,9 @@
         },
         "total_bench_points": 150,
         "average_bench_points": 9.4,
-        "captain_raw_points": 89,
-        "captain_efficiency_pct_vs_best_starter": 49.7,
-        "captain_points_missed_vs_best_starter": 90,
+        "captain_raw_points": 87,
+        "captain_efficiency_pct_vs_best_starter": 50.3,
+        "captain_points_missed_vs_best_starter": 86,
         "chips_used": [
           {
             "name": "wildcard",
