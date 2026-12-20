@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-20T16:05:22.247Z",
+  "generated_at": "2026-12-20T16:10:32.954Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -526,8 +526,8 @@
       "gameweek_points": 65,
       "transfer_cost": 0,
       "net_gameweek_points": 65,
-      "total_points": 1008,
-      "overall_rank": 391666,
+      "total_points": 1009,
+      "overall_rank": 383271,
       "previous_league_rank": 2,
       "rank_change": 1
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 67,
       "total_points": 1002,
-      "overall_rank": 462866,
+      "overall_rank": 466559,
       "previous_league_rank": 1,
       "rank_change": -1
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 64,
       "total_points": 871,
-      "overall_rank": 4217943,
+      "overall_rank": 4217940,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -968,8 +968,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 1008,
-      "overall_rank": 391666,
+      "total_points": 1009,
+      "overall_rank": 383271,
       "latest_gameweek": 16,
       "gameweek_points": 65,
       "transfer_cost": 0,
@@ -2340,9 +2340,9 @@
           "team": "NFO",
           "player_id": 480,
           "position": 6,
-          "raw_points": 2,
+          "raw_points": 3,
           "multiplier": 1,
-          "counted_points": 2,
+          "counted_points": 3,
           "captain": false,
           "vice_captain": false,
           "bench": false,
@@ -2350,7 +2350,7 @@
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 1
         },
         {
           "player": "Wirtz",
@@ -2683,7 +2683,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1002,
-      "overall_rank": 462866,
+      "overall_rank": 466559,
       "latest_gameweek": 16,
       "gameweek_points": 67,
       "transfer_cost": 0,
@@ -3955,7 +3955,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 871,
-      "overall_rank": 4217943,
+      "overall_rank": 4217940,
       "latest_gameweek": 16,
       "gameweek_points": 64,
       "transfer_cost": 0,
