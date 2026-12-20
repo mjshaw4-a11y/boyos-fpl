@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-20T14:25:24.183Z",
+  "generated_at": "2026-12-20T14:30:43.225Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -526,8 +526,8 @@
       "gameweek_points": 67,
       "transfer_cost": 0,
       "net_gameweek_points": 67,
-      "total_points": 997,
-      "overall_rank": 258159,
+      "total_points": 996,
+      "overall_rank": 283711,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 65,
       "total_points": 987,
-      "overall_rank": 363732,
+      "overall_rank": 383174,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 64,
       "transfer_cost": 0,
       "net_gameweek_points": 64,
-      "total_points": 856,
-      "overall_rank": 4123386,
+      "total_points": 858,
+      "overall_rank": 4095963,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -598,7 +598,7 @@
       },
       {
         "name": "George",
-        "value": 15
+        "value": 14
       }
     ],
     "hit_cost": [
@@ -968,8 +968,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 997,
-      "overall_rank": 258159,
+      "total_points": 996,
+      "overall_rank": 283711,
       "latest_gameweek": 16,
       "gameweek_points": 67,
       "transfer_cost": 0,
@@ -1007,13 +1007,13 @@
           "chip": "bboost",
           "in": "F.Kadıoğlu",
           "in_id": 113,
-          "in_points": 2,
-          "in_minutes": 24,
+          "in_points": 1,
+          "in_minutes": 29,
           "out": "Konsa",
           "out_id": 31,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 2,
+          "gross_pl": 1,
           "time": "2026-12-19T10:00:32.350110Z"
         }
       ],
@@ -1261,13 +1261,13 @@
           "chip": "bboost",
           "in": "F.Kadıoğlu",
           "in_id": 113,
-          "in_points": 2,
-          "in_minutes": 24,
+          "in_points": 1,
+          "in_minutes": 29,
           "out": "Konsa",
           "out_id": 31,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 2,
+          "gross_pl": 1,
           "time": "2026-12-19T10:00:32.350110Z"
         }
       ],
@@ -1402,8 +1402,8 @@
             "count": 2,
             "chip": "bboost",
             "transfer_cost": 0,
-            "gross_pl": -4,
-            "net_pl": -4,
+            "gross_pl": -5,
+            "net_pl": -5,
             "transfers": [
               {
                 "in": "Konsa",
@@ -1413,17 +1413,17 @@
               {
                 "in": "F.Kadıoğlu",
                 "out": "Konsa",
-                "gross_pl": 2
+                "gross_pl": 1
               }
             ]
           }
         ],
-        "gross_player_points_all": 48,
-        "gross_player_points_normal": 15,
+        "gross_player_points_all": 47,
+        "gross_player_points_normal": 14,
         "hit_cost": 0,
         "hit_count_equivalent": 0,
-        "net_pl_all": 48,
-        "net_pl_normal": 15,
+        "net_pl_all": 47,
+        "net_pl_normal": 14,
         "best_normal_transfer": {
           "gameweek": 12,
           "chip": null,
@@ -1487,21 +1487,21 @@
             "chip": "bboost",
             "in": "F.Kadıoğlu",
             "in_id": 113,
-            "in_points": 2,
-            "in_minutes": 24,
+            "in_points": 1,
+            "in_minutes": 29,
             "out": "Konsa",
             "out_id": 31,
             "out_points": 0,
             "out_minutes": 0,
-            "gross_pl": 2,
+            "gross_pl": 1,
             "time": "2026-12-19T10:00:32.350110Z"
           }
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 48,
+        "gross_player_points": 47,
         "hit_cost": 0,
-        "net": 48
+        "net": 47
       },
       "captain_history": [
         {
@@ -1808,17 +1808,17 @@
           "team": "BHA",
           "player_id": 113,
           "position": 15,
-          "raw_points": 2,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 2,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 24,
+          "minutes": 29,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 0
         }
       ],
       "squad": [
@@ -1884,7 +1884,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 24,
+          "minutes": 29,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2065,17 +2065,17 @@
           "team": "BHA",
           "player_id": 113,
           "position": 15,
-          "raw_points": 2,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 2,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 24,
+          "minutes": 29,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 0
         }
       ],
       "previous_gameweek": {
@@ -2255,7 +2255,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 987,
-      "overall_rank": 363732,
+      "overall_rank": 383174,
       "latest_gameweek": 16,
       "gameweek_points": 65,
       "transfer_cost": 0,
@@ -3528,7 +3528,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 23,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3547,7 +3547,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 24,
+          "minutes": 29,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3581,7 +3581,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 24,
+          "minutes": 29,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3632,7 +3632,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 23,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3785,7 +3785,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 23,
+          "minutes": 28,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3968,8 +3968,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 856,
-      "overall_rank": 4123386,
+      "total_points": 858,
+      "overall_rank": 4095963,
       "latest_gameweek": 16,
       "gameweek_points": 64,
       "transfer_cost": 0,
@@ -3994,7 +3994,7 @@
           "in": "Verbruggen",
           "in_id": 109,
           "in_points": 1,
-          "in_minutes": 24,
+          "in_minutes": 29,
           "out": "Horníček",
           "out_id": 567,
           "out_points": 2,
@@ -4556,7 +4556,7 @@
           "in": "Verbruggen",
           "in_id": 109,
           "in_points": 1,
-          "in_minutes": 24,
+          "in_minutes": 29,
           "out": "Horníček",
           "out_id": 567,
           "out_points": 2,
@@ -5004,7 +5004,7 @@
             "in": "Verbruggen",
             "in_id": 109,
             "in_points": 1,
-            "in_minutes": 24,
+            "in_minutes": 29,
             "out": "Horníček",
             "out_id": 567,
             "out_points": 2,
@@ -5349,7 +5349,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 24,
+          "minutes": 29,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5411,17 +5411,17 @@
           "team": "BHA",
           "player_id": 124,
           "position": 5,
-          "raw_points": 1,
+          "raw_points": 3,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 3,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 24,
+          "minutes": 29,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 2
         },
         {
           "player": "Ødegaard",
