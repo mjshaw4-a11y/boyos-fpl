@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-20T18:20:30.212Z",
+  "generated_at": "2026-12-20T18:25:22.408Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 72,
       "total_points": 935,
-      "overall_rank": 2100852,
+      "overall_rank": 2100869,
       "previous_boyos_rank": 3,
       "rank_change": 1
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 36,
       "total_points": 933,
-      "overall_rank": 2160917,
+      "overall_rank": 2160930,
       "previous_boyos_rank": 2,
       "rank_change": -1
     },
@@ -566,7 +566,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 42,
       "total_points": 923,
-      "overall_rank": 2498482,
+      "overall_rank": 2498501,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 64,
       "total_points": 873,
-      "overall_rank": 4358151,
+      "overall_rank": 4358254,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -654,7 +654,7 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2026-12-20T16:30:00Z",
-          "minutes": 89,
+          "minutes": 90,
           "points": 1,
           "counted_points": 1
         },
@@ -848,7 +848,7 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2026-12-20T16:30:00Z",
-          "minutes": 89,
+          "minutes": 90,
           "points": 3,
           "counted_points": 3
         },
@@ -1085,7 +1085,7 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2026-12-20T16:30:00Z",
-          "minutes": 89,
+          "minutes": 90,
           "points": 1,
           "counted_points": 1
         },
@@ -1099,7 +1099,7 @@
           "opponent": "ARS",
           "home": false,
           "kickoff_time": "2026-12-20T16:30:00Z",
-          "minutes": 10,
+          "minutes": 11,
           "points": 1,
           "counted_points": 2
         },
@@ -1322,7 +1322,7 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2026-12-20T16:30:00Z",
-          "minutes": 89,
+          "minutes": 90,
           "points": 1,
           "counted_points": 1
         },
@@ -1643,7 +1643,7 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2026-12-20T16:30:00Z",
-          "minutes": 89,
+          "minutes": 90,
           "points": 1,
           "counted_points": 0
         },
@@ -2386,7 +2386,7 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2026-12-20T16:30:00Z",
-            "minutes": 89,
+            "minutes": 90,
             "points": 1,
             "counted_points": 1
           },
@@ -3471,7 +3471,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 89,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3825,7 +3825,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 935,
-      "overall_rank": 2100852,
+      "overall_rank": 2100869,
       "latest_gameweek": 16,
       "gameweek_points": 72,
       "transfer_cost": 0,
@@ -3884,7 +3884,7 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2026-12-20T16:30:00Z",
-            "minutes": 89,
+            "minutes": 90,
             "points": 3,
             "counted_points": 3
           },
@@ -4105,7 +4105,7 @@
           "out": "Konsa",
           "out_id": 31,
           "out_points": 1,
-          "out_minutes": 89,
+          "out_minutes": 90,
           "gross_pl": 5,
           "time": "2026-12-19T10:49:10.327994Z"
         }
@@ -4513,7 +4513,7 @@
           "out": "Konsa",
           "out_id": 31,
           "out_points": 1,
-          "out_minutes": 89,
+          "out_minutes": 90,
           "gross_pl": 5,
           "time": "2026-12-19T10:49:10.327994Z"
         }
@@ -4880,7 +4880,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 89,
+          "minutes": 90,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
@@ -5268,7 +5268,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 933,
-      "overall_rank": 2160917,
+      "overall_rank": 2160930,
       "latest_gameweek": 16,
       "gameweek_points": 36,
       "transfer_cost": 0,
@@ -5278,7 +5278,7 @@
         "player": "Cunha",
         "raw_points": 1,
         "counted_points": 2,
-        "minutes": 10
+        "minutes": 11
       },
       "vice_captain": {
         "player": "Haaland",
@@ -5341,7 +5341,7 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2026-12-20T16:30:00Z",
-            "minutes": 89,
+            "minutes": 90,
             "points": 1,
             "counted_points": 1
           },
@@ -5355,7 +5355,7 @@
             "opponent": "ARS",
             "home": false,
             "kickoff_time": "2026-12-20T16:30:00Z",
-            "minutes": 10,
+            "minutes": 11,
             "points": 1,
             "counted_points": 2
           },
@@ -5876,7 +5876,7 @@
           "gameweek": 16,
           "captain": "Cunha",
           "captain_points": 1,
-          "captain_minutes": 10,
+          "captain_minutes": 11,
           "vice_captain": "Haaland",
           "vice_points": 13,
           "best_starting_player": "De Cuyper",
@@ -6046,7 +6046,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 89,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6063,7 +6063,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 10,
+          "minutes": 11,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6407,7 +6407,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 923,
-      "overall_rank": 2498482,
+      "overall_rank": 2498501,
       "latest_gameweek": 16,
       "gameweek_points": 42,
       "transfer_cost": 0,
@@ -6494,7 +6494,7 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2026-12-20T16:30:00Z",
-            "minutes": 89,
+            "minutes": 90,
             "points": 1,
             "counted_points": 1
           },
@@ -7373,7 +7373,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 89,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7727,7 +7727,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 873,
-      "overall_rank": 4358151,
+      "overall_rank": 4358254,
       "latest_gameweek": 16,
       "gameweek_points": 64,
       "transfer_cost": 0,
@@ -7912,7 +7912,7 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2026-12-20T16:30:00Z",
-            "minutes": 89,
+            "minutes": 90,
             "points": 1,
             "counted_points": 0
           },
@@ -8833,7 +8833,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 89,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -9090,7 +9090,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 89,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
