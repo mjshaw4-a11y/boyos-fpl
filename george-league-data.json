@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-20T13:55:43.796Z",
+  "generated_at": "2026-12-20T14:00:37.699Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -340,7 +340,7 @@
       "team_h": 5,
       "team_a": 12,
       "kickoff_time": "2026-12-20T14:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "finished_provisional": false,
       "team_h_score": null,
@@ -352,7 +352,7 @@
       "team_h": 18,
       "team_a": 9,
       "kickoff_time": "2026-12-20T14:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "finished_provisional": false,
       "team_h_score": null,
@@ -364,7 +364,7 @@
       "team_h": 20,
       "team_a": 8,
       "kickoff_time": "2026-12-20T14:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "finished_provisional": false,
       "team_h_score": null,
