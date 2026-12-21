@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-21T20:35:22.090Z",
+  "generated_at": "2026-12-21T20:40:29.249Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -392,7 +392,7 @@
       "finished": false,
       "finished_provisional": false,
       "team_h_score": 0,
-      "team_a_score": 1
+      "team_a_score": 2
     }
   ],
   "teams": [
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 92,
       "total_points": 1009,
-      "overall_rank": 433459,
+      "overall_rank": 436880,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 97,
       "total_points": 936,
-      "overall_rank": 2118084,
+      "overall_rank": 2128541,
       "previous_boyos_rank": 3,
       "rank_change": 1
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 64,
       "total_points": 934,
-      "overall_rank": 2178402,
+      "overall_rank": 2188826,
       "previous_boyos_rank": 2,
       "rank_change": -1
     },
@@ -566,7 +566,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 87,
       "total_points": 924,
-      "overall_rank": 2516675,
+      "overall_rank": 2527483,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 83,
       "total_points": 874,
-      "overall_rank": 4377100,
+      "overall_rank": 4386060,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -890,7 +890,7 @@
           "opponent": "AVL",
           "home": true,
           "kickoff_time": "2026-12-21T20:00:00Z",
-          "minutes": 33,
+          "minutes": 37,
           "points": 1,
           "counted_points": 1
         },
@@ -1168,7 +1168,7 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-21T20:00:00Z",
-          "minutes": 33,
+          "minutes": 37,
           "points": 1,
           "counted_points": 1
         },
@@ -1404,7 +1404,7 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-21T20:00:00Z",
-          "minutes": 33,
+          "minutes": 37,
           "points": 1,
           "counted_points": 1
         },
@@ -1570,7 +1570,7 @@
           "opponent": "AVL",
           "home": true,
           "kickoff_time": "2026-12-21T20:00:00Z",
-          "minutes": 33,
+          "minutes": 37,
           "points": 1,
           "counted_points": 1
         },
@@ -1654,8 +1654,8 @@
           "opponent": "CHE",
           "home": false,
           "kickoff_time": "2026-12-21T20:00:00Z",
-          "minutes": 33,
-          "points": 9,
+          "minutes": 37,
+          "points": 14,
           "counted_points": 0
         },
         {
@@ -2295,7 +2295,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1009,
-      "overall_rank": 433459,
+      "overall_rank": 436880,
       "latest_gameweek": 16,
       "gameweek_points": 92,
       "transfer_cost": 0,
@@ -2546,7 +2546,7 @@
           "out": "N.Jackson",
           "out_id": 166,
           "out_points": 1,
-          "out_minutes": 33,
+          "out_minutes": 37,
           "gross_pl": 1,
           "time": "2026-12-19T09:25:37.781372Z"
         }
@@ -3066,7 +3066,7 @@
           "out": "N.Jackson",
           "out_id": 166,
           "out_points": 1,
-          "out_minutes": 33,
+          "out_minutes": 37,
           "gross_pl": 1,
           "time": "2026-12-19T09:25:37.781372Z"
         }
@@ -3821,7 +3821,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 936,
-      "overall_rank": 2118084,
+      "overall_rank": 2128541,
       "latest_gameweek": 16,
       "gameweek_points": 97,
       "transfer_cost": 0,
@@ -3922,7 +3922,7 @@
             "opponent": "AVL",
             "home": true,
             "kickoff_time": "2026-12-21T20:00:00Z",
-            "minutes": 33,
+            "minutes": 37,
             "points": 1,
             "counted_points": 1
           },
@@ -4072,7 +4072,7 @@
           "out": "N.Jackson",
           "out_id": 166,
           "out_points": 1,
-          "out_minutes": 33,
+          "out_minutes": 37,
           "gross_pl": 4,
           "time": "2026-12-19T10:49:10.324096Z"
         },
@@ -4082,7 +4082,7 @@
           "in": "Neto",
           "in_id": 156,
           "in_points": 1,
-          "in_minutes": 33,
+          "in_minutes": 37,
           "out": "Barnes",
           "out_id": 453,
           "out_points": 18,
@@ -4480,7 +4480,7 @@
           "out": "N.Jackson",
           "out_id": 166,
           "out_points": 1,
-          "out_minutes": 33,
+          "out_minutes": 37,
           "gross_pl": 4,
           "time": "2026-12-19T10:49:10.324096Z"
         },
@@ -4490,7 +4490,7 @@
           "in": "Neto",
           "in_id": 156,
           "in_points": 1,
-          "in_minutes": 33,
+          "in_minutes": 37,
           "out": "Barnes",
           "out_id": 453,
           "out_points": 18,
@@ -4926,7 +4926,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 33,
+          "minutes": 37,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5249,8 +5249,8 @@
           "gameweek": 16,
           "points": 97,
           "net_points": 97,
-          "total_points": 935,
-          "overall_rank": 2103876,
+          "total_points": 910,
+          "overall_rank": 1992665,
           "transfer_cost": 0,
           "points_on_bench": 0,
           "chip": "bboost"
@@ -5263,7 +5263,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 934,
-      "overall_rank": 2178402,
+      "overall_rank": 2188826,
       "latest_gameweek": 16,
       "gameweek_points": 64,
       "transfer_cost": 0,
@@ -5420,7 +5420,7 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-21T20:00:00Z",
-            "minutes": 33,
+            "minutes": 37,
             "points": 1,
             "counted_points": 1
           },
@@ -6142,7 +6142,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 33,
+          "minutes": 37,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6401,7 +6401,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 924,
-      "overall_rank": 2516675,
+      "overall_rank": 2527483,
       "latest_gameweek": 16,
       "gameweek_points": 87,
       "transfer_cost": 0,
@@ -6572,7 +6572,7 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-21T20:00:00Z",
-            "minutes": 33,
+            "minutes": 37,
             "points": 1,
             "counted_points": 1
           },
@@ -7468,7 +7468,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 33,
+          "minutes": 37,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7720,7 +7720,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 874,
-      "overall_rank": 4377100,
+      "overall_rank": 4386060,
       "latest_gameweek": 16,
       "gameweek_points": 83,
       "transfer_cost": 0,
@@ -7835,7 +7835,7 @@
             "opponent": "AVL",
             "home": true,
             "kickoff_time": "2026-12-21T20:00:00Z",
-            "minutes": 33,
+            "minutes": 37,
             "points": 1,
             "counted_points": 1
           },
@@ -7919,8 +7919,8 @@
             "opponent": "CHE",
             "home": false,
             "kickoff_time": "2026-12-21T20:00:00Z",
-            "minutes": 33,
-            "points": 9,
+            "minutes": 37,
+            "points": 14,
             "counted_points": 0
           },
           {
@@ -8802,14 +8802,14 @@
           "player_id": 52,
           "team": "AVL",
           "position": 13,
-          "raw_points": 9,
+          "raw_points": 14,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 33,
-          "goals": 1,
+          "minutes": 37,
+          "goals": 2,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 3
@@ -8963,7 +8963,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 33,
+          "minutes": 37,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -9059,14 +9059,14 @@
           "player_id": 52,
           "team": "AVL",
           "position": 13,
-          "raw_points": 9,
+          "raw_points": 14,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 33,
-          "goals": 1,
+          "minutes": 37,
+          "goals": 2,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 3
