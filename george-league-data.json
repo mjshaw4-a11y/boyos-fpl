@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-21T20:05:24.815Z",
+  "generated_at": "2026-12-21T20:10:26.662Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -392,7 +392,7 @@
       "finished": false,
       "finished_provisional": false,
       "team_h_score": 0,
-      "team_a_score": 0
+      "team_a_score": 1
     }
   ],
   "teams": [
@@ -1752,7 +1752,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 3,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1958,7 +1958,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 3,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2009,7 +2009,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 3,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2256,7 +2256,7 @@
           "out": "N.Jackson",
           "out_id": 166,
           "out_points": 1,
-          "out_minutes": 3,
+          "out_minutes": 9,
           "gross_pl": 1,
           "time": "2026-12-19T09:25:37.781372Z"
         }
@@ -2776,7 +2776,7 @@
           "out": "N.Jackson",
           "out_id": 166,
           "out_points": 1,
-          "out_minutes": 3,
+          "out_minutes": 9,
           "gross_pl": 1,
           "time": "2026-12-19T09:25:37.781372Z"
         }
@@ -3927,8 +3927,8 @@
           "gameweek": 16,
           "points": 92,
           "net_points": 92,
-          "total_points": 983,
-          "overall_rank": 373715,
+          "total_points": 1010,
+          "overall_rank": 407292,
           "transfer_cost": 0,
           "points_on_bench": 0,
           "chip": "bboost"
@@ -5248,14 +5248,14 @@
           "team": "AVL",
           "player_id": 52,
           "position": 13,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 3,
-          "goals": 0,
+          "minutes": 9,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
@@ -5409,7 +5409,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 3,
+          "minutes": 9,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5505,14 +5505,14 @@
           "team": "AVL",
           "player_id": 52,
           "position": 13,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 3,
-          "goals": 0,
+          "minutes": 9,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
