@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-21T21:35:23.374Z",
+  "generated_at": "2026-12-21T21:40:26.399Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -391,7 +391,7 @@
       "started": true,
       "finished": false,
       "finished_provisional": false,
-      "team_h_score": 1,
+      "team_h_score": 0,
       "team_a_score": 2
     }
   ],
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 80,
       "total_points": 1011,
-      "overall_rank": 422889,
+      "overall_rank": 422892,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 92,
       "total_points": 1009,
-      "overall_rank": 453037,
+      "overall_rank": 453042,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 83,
       "total_points": 875,
-      "overall_rank": 4404153,
+      "overall_rank": 4404289,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -969,7 +969,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1011,
-      "overall_rank": 422889,
+      "overall_rank": 422892,
       "latest_gameweek": 16,
       "gameweek_points": 80,
       "transfer_cost": 0,
@@ -1752,7 +1752,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 75,
+          "minutes": 80,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1958,7 +1958,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 80,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -2009,7 +2009,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 75,
+          "minutes": 80,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2227,7 +2227,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1009,
-      "overall_rank": 453037,
+      "overall_rank": 453042,
       "latest_gameweek": 16,
       "gameweek_points": 92,
       "transfer_cost": 0,
@@ -2256,7 +2256,7 @@
           "out": "N.Jackson",
           "out_id": 166,
           "out_points": 2,
-          "out_minutes": 75,
+          "out_minutes": 80,
           "gross_pl": 0,
           "time": "2026-12-19T09:25:37.781372Z"
         }
@@ -2776,7 +2776,7 @@
           "out": "N.Jackson",
           "out_id": 166,
           "out_points": 2,
-          "out_minutes": 75,
+          "out_minutes": 80,
           "gross_pl": 0,
           "time": "2026-12-19T09:25:37.781372Z"
         }
@@ -3927,8 +3927,8 @@
           "gameweek": 16,
           "points": 92,
           "net_points": 92,
-          "total_points": 1010,
-          "overall_rank": 407292,
+          "total_points": 983,
+          "overall_rank": 373715,
           "transfer_cost": 0,
           "points_on_bench": 0,
           "chip": "bboost"
@@ -3941,7 +3941,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 875,
-      "overall_rank": 4404153,
+      "overall_rank": 4404289,
       "latest_gameweek": 16,
       "gameweek_points": 83,
       "transfer_cost": 0,
@@ -5409,7 +5409,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 80,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
