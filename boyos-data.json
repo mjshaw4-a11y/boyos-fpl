@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-21T20:00:37.825Z",
+  "generated_at": "2026-12-21T20:05:24.112Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -388,11 +388,11 @@
       "team_h": 6,
       "team_a": 2,
       "kickoff_time": "2026-12-21T20:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "finished_provisional": false,
-      "team_h_score": null,
-      "team_a_score": null
+      "team_h_score": 0,
+      "team_a_score": 0
     }
   ],
   "teams": [
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 92,
       "total_points": 1009,
-      "overall_rank": 416132,
+      "overall_rank": 428290,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -539,8 +539,8 @@
       "gameweek_points": 97,
       "transfer_cost": 0,
       "net_gameweek_points": 97,
-      "total_points": 935,
-      "overall_rank": 2098260,
+      "total_points": 936,
+      "overall_rank": 2100487,
       "previous_boyos_rank": 3,
       "rank_change": 1
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 64,
       "transfer_cost": 0,
       "net_gameweek_points": 64,
-      "total_points": 933,
-      "overall_rank": 2158518,
+      "total_points": 934,
+      "overall_rank": 2160595,
       "previous_boyos_rank": 2,
       "rank_change": -1
     },
@@ -565,8 +565,8 @@
       "gameweek_points": 87,
       "transfer_cost": 0,
       "net_gameweek_points": 87,
-      "total_points": 923,
-      "overall_rank": 2496559,
+      "total_points": 924,
+      "overall_rank": 2498714,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -578,8 +578,8 @@
       "gameweek_points": 83,
       "transfer_cost": 0,
       "net_gameweek_points": 83,
-      "total_points": 873,
-      "overall_rank": 4359428,
+      "total_points": 874,
+      "overall_rank": 4360455,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -881,6 +881,20 @@
           "counted_points": 8
         },
         {
+          "player": "Neto",
+          "team": "CHE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "AVL",
+          "home": true,
+          "kickoff_time": "2026-12-21T20:00:00Z",
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
+        },
+        {
           "player": "Szoboszlai",
           "team": "LIV",
           "bench": false,
@@ -1007,28 +1021,13 @@
           "counted_points": 6
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Neto",
-          "team": "CHE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "AVL",
-          "home": true,
-          "kickoff_time": "2026-12-21T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Haaland",
       "gameweek_points": 97,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Ben": {
       "played": [],
@@ -1160,6 +1159,20 @@
           "counted_points": 13
         },
         {
+          "player": "N.Jackson",
+          "team": "AVL",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CHE",
+          "home": false,
+          "kickoff_time": "2026-12-21T20:00:00Z",
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
+        },
+        {
           "player": "Calvert-Lewin",
           "team": "LEE",
           "bench": false,
@@ -1230,28 +1243,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "N.Jackson",
-          "team": "AVL",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CHE",
-          "home": false,
-          "kickoff_time": "2026-12-21T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Cunha",
       "gameweek_points": 64,
       "bench_points": 11,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Dave": {
       "played": [],
@@ -1397,6 +1395,20 @@
           "counted_points": 13
         },
         {
+          "player": "N.Jackson",
+          "team": "AVL",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CHE",
+          "home": false,
+          "kickoff_time": "2026-12-21T20:00:00Z",
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
+        },
+        {
           "player": "Kinsky",
           "team": "TOT",
           "bench": true,
@@ -1453,28 +1465,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "N.Jackson",
-          "team": "AVL",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CHE",
-          "home": false,
-          "kickoff_time": "2026-12-21T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "De Cuyper",
       "gameweek_points": 87,
       "bench_points": 13,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Curlo": {
       "played": [],
@@ -1564,6 +1561,20 @@
           "counted_points": 2
         },
         {
+          "player": "Rogers",
+          "team": "CHE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "AVL",
+          "home": true,
+          "kickoff_time": "2026-12-21T20:00:00Z",
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 1
+        },
+        {
           "player": "Wirtz",
           "team": "LIV",
           "bench": false,
@@ -1634,6 +1645,20 @@
           "counted_points": 0
         },
         {
+          "player": "Alysson",
+          "team": "AVL",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CHE",
+          "home": false,
+          "kickoff_time": "2026-12-21T20:00:00Z",
+          "minutes": 3,
+          "points": 1,
+          "counted_points": 0
+        },
+        {
           "player": "Konsa",
           "team": "ARS",
           "bench": true,
@@ -1662,42 +1687,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Rogers",
-          "team": "CHE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "AVL",
-          "home": true,
-          "kickoff_time": "2026-12-21T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Alysson",
-          "team": "AVL",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CHE",
-          "home": false,
-          "kickoff_time": "2026-12-21T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Haaland",
       "gameweek_points": 83,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     }
   },
   "league_insights": {
@@ -1756,7 +1752,7 @@
       },
       {
         "name": "Joe",
-        "value": 34
+        "value": 33
       },
       {
         "name": "Curlo",
@@ -2299,7 +2295,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1009,
-      "overall_rank": 416132,
+      "overall_rank": 428290,
       "latest_gameweek": 16,
       "gameweek_points": 92,
       "transfer_cost": 0,
@@ -2549,9 +2545,9 @@
           "in_minutes": 64,
           "out": "N.Jackson",
           "out_id": 166,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 2,
+          "out_points": 1,
+          "out_minutes": 3,
+          "gross_pl": 1,
           "time": "2026-12-19T09:25:37.781372Z"
         }
       ],
@@ -3069,9 +3065,9 @@
           "in_minutes": 64,
           "out": "N.Jackson",
           "out_id": 166,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 2,
+          "out_points": 1,
+          "out_minutes": 3,
+          "gross_pl": 1,
           "time": "2026-12-19T09:25:37.781372Z"
         }
       ],
@@ -3079,10 +3075,10 @@
         "total_transfers": 37,
         "normal_transfers": 13,
         "hit_cost": 0,
-        "gross_player_points_all": 61,
-        "gross_player_points_normal": 34,
-        "net_pl_all": 61,
-        "net_pl_normal": 34
+        "gross_player_points_all": 60,
+        "gross_player_points_normal": 33,
+        "net_pl_all": 60,
+        "net_pl_normal": 33
       },
       "captain_history": [
         {
@@ -3824,8 +3820,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 935,
-      "overall_rank": 2098260,
+      "total_points": 936,
+      "overall_rank": 2100487,
       "latest_gameweek": 16,
       "gameweek_points": 97,
       "transfer_cost": 0,
@@ -3915,6 +3911,20 @@
             "minutes": 90,
             "points": 8,
             "counted_points": 8
+          },
+          {
+            "player": "Neto",
+            "team": "CHE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "AVL",
+            "home": true,
+            "kickoff_time": "2026-12-21T20:00:00Z",
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Szoboszlai",
@@ -4043,28 +4053,13 @@
             "counted_points": 6
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Neto",
-            "team": "CHE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "AVL",
-            "home": true,
-            "kickoff_time": "2026-12-21T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Haaland",
         "gameweek_points": 97,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
@@ -4076,9 +4071,9 @@
           "in_minutes": 80,
           "out": "N.Jackson",
           "out_id": 166,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 5,
+          "out_points": 1,
+          "out_minutes": 3,
+          "gross_pl": 4,
           "time": "2026-12-19T10:49:10.324096Z"
         },
         {
@@ -4086,13 +4081,13 @@
           "chip": "bboost",
           "in": "Neto",
           "in_id": 156,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Barnes",
           "out_id": 453,
           "out_points": 18,
           "out_minutes": 90,
-          "gross_pl": -18,
+          "gross_pl": -17,
           "time": "2026-12-19T10:49:10.327773Z"
         },
         {
@@ -4484,9 +4479,9 @@
           "in_minutes": 80,
           "out": "N.Jackson",
           "out_id": 166,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 5,
+          "out_points": 1,
+          "out_minutes": 3,
+          "gross_pl": 4,
           "time": "2026-12-19T10:49:10.324096Z"
         },
         {
@@ -4494,13 +4489,13 @@
           "chip": "bboost",
           "in": "Neto",
           "in_id": 156,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 3,
           "out": "Barnes",
           "out_id": 453,
           "out_points": 18,
           "out_minutes": 90,
-          "gross_pl": -18,
+          "gross_pl": -17,
           "time": "2026-12-19T10:49:10.327773Z"
         },
         {
@@ -4925,13 +4920,13 @@
           "player_id": 156,
           "team": "CHE",
           "position": 6,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5267,8 +5262,8 @@
       "manager": "Ben Burt",
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
-      "total_points": 933,
-      "overall_rank": 2158518,
+      "total_points": 934,
+      "overall_rank": 2160595,
       "latest_gameweek": 16,
       "gameweek_points": 64,
       "transfer_cost": 0,
@@ -5416,6 +5411,20 @@
             "counted_points": 13
           },
           {
+            "player": "N.Jackson",
+            "team": "AVL",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CHE",
+            "home": false,
+            "kickoff_time": "2026-12-21T20:00:00Z",
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
+          },
+          {
             "player": "Calvert-Lewin",
             "team": "LEE",
             "bench": false,
@@ -5486,28 +5495,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "N.Jackson",
-            "team": "AVL",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CHE",
-            "home": false,
-            "kickoff_time": "2026-12-21T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Cunha",
         "gameweek_points": 64,
         "bench_points": 11,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [],
       "transfer_history": [
@@ -6142,13 +6136,13 @@
           "player_id": 166,
           "team": "AVL",
           "position": 10,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6406,8 +6400,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 923,
-      "overall_rank": 2496559,
+      "total_points": 924,
+      "overall_rank": 2498714,
       "latest_gameweek": 16,
       "gameweek_points": 87,
       "transfer_cost": 0,
@@ -6569,6 +6563,20 @@
             "counted_points": 13
           },
           {
+            "player": "N.Jackson",
+            "team": "AVL",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CHE",
+            "home": false,
+            "kickoff_time": "2026-12-21T20:00:00Z",
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
+          },
+          {
             "player": "Kinsky",
             "team": "TOT",
             "bench": true,
@@ -6625,28 +6633,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "N.Jackson",
-            "team": "AVL",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CHE",
-            "home": false,
-            "kickoff_time": "2026-12-21T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "De Cuyper",
         "gameweek_points": 87,
         "bench_points": 13,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [],
       "transfer_history": [
@@ -7469,13 +7462,13 @@
           "player_id": 166,
           "team": "AVL",
           "position": 11,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7726,8 +7719,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 873,
-      "overall_rank": 4359428,
+      "total_points": 874,
+      "overall_rank": 4360455,
       "latest_gameweek": 16,
       "gameweek_points": 83,
       "transfer_cost": 0,
@@ -7833,6 +7826,20 @@
             "counted_points": 2
           },
           {
+            "player": "Rogers",
+            "team": "CHE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "AVL",
+            "home": true,
+            "kickoff_time": "2026-12-21T20:00:00Z",
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 1
+          },
+          {
             "player": "Wirtz",
             "team": "LIV",
             "bench": false,
@@ -7903,6 +7910,20 @@
             "counted_points": 0
           },
           {
+            "player": "Alysson",
+            "team": "AVL",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CHE",
+            "home": false,
+            "kickoff_time": "2026-12-21T20:00:00Z",
+            "minutes": 3,
+            "points": 1,
+            "counted_points": 0
+          },
+          {
             "player": "Konsa",
             "team": "ARS",
             "bench": true,
@@ -7931,42 +7952,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Rogers",
-            "team": "CHE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "AVL",
-            "home": true,
-            "kickoff_time": "2026-12-21T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Alysson",
-            "team": "AVL",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CHE",
-            "home": false,
-            "kickoff_time": "2026-12-21T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Haaland",
         "gameweek_points": 83,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
@@ -8810,13 +8802,13 @@
           "player_id": 52,
           "team": "AVL",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8965,13 +8957,13 @@
           "player_id": 40,
           "team": "CHE",
           "position": 7,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -9067,13 +9059,13 @@
           "player_id": 52,
           "team": "AVL",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 3,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
