@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-22T12:00:39.610Z",
+  "generated_at": "2026-12-22T12:10:28.988Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -115,7 +115,7 @@
       "id": 16,
       "name": "Gameweek 16",
       "deadline_time": "2026-12-19T11:00:00Z",
-      "finished": false,
+      "finished": true,
       "data_checked": false
     },
     {
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 86,
       "total_points": 876,
-      "overall_rank": 4442873,
+      "overall_rank": 4442872,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -3941,7 +3941,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 876,
-      "overall_rank": 4442873,
+      "overall_rank": 4442872,
       "latest_gameweek": 16,
       "gameweek_points": 86,
       "transfer_cost": 0,
