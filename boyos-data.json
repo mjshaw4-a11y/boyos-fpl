@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-22T06:10:39.670Z",
+  "generated_at": "2026-12-22T06:15:37.173Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -1809,12 +1809,12 @@
     ],
     "captain_efficiency": [
       {
-        "name": "Ben",
-        "value": 50.3
+        "name": "Joe",
+        "value": 51.8
       },
       {
-        "name": "Joe",
-        "value": 50.2
+        "name": "Ben",
+        "value": 50.3
       },
       {
         "name": "Curlo",
@@ -1835,16 +1835,16 @@
         "value": 104
       },
       {
-        "name": "Joe",
-        "value": 101
-      },
-      {
         "name": "Ben",
         "value": 98
       },
       {
         "name": "Dave",
         "value": 98
+      },
+      {
+        "name": "Joe",
+        "value": 93
       },
       {
         "name": "Curlo",
@@ -3131,14 +3131,14 @@
         },
         {
           "gameweek": 5,
-          "captain": "Calvert-Lewin",
-          "captain_points": 2,
-          "captain_minutes": 90,
-          "vice_captain": "Gibbs-White",
-          "vice_points": 2,
-          "best_starting_player": "Trafford",
-          "best_starting_points": 10,
-          "captain_points_missed_vs_best_starter": 8,
+          "captain": null,
+          "captain_points": null,
+          "captain_minutes": null,
+          "vice_captain": null,
+          "vice_points": null,
+          "best_starting_player": null,
+          "best_starting_points": null,
+          "captain_points_missed_vs_best_starter": null,
           "chip": "wildcard"
         },
         {
@@ -3291,9 +3291,9 @@
         },
         "total_bench_points": 149,
         "average_bench_points": 9.3,
-        "captain_raw_points": 102,
-        "captain_efficiency_pct_vs_best_starter": 50.2,
-        "captain_points_missed_vs_best_starter": 101,
+        "captain_raw_points": 100,
+        "captain_efficiency_pct_vs_best_starter": 51.8,
+        "captain_points_missed_vs_best_starter": 93,
         "chips_used": [
           {
             "name": "3xc",
