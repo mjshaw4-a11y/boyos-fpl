@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-22T10:50:28.588Z",
+  "generated_at": "2026-12-22T10:55:26.129Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -549,9 +549,9 @@
       "name": "Curlo",
       "manager": "Matthew Shaw",
       "team_name": "Victor Moses Lawn",
-      "gameweek_points": 85,
+      "gameweek_points": 86,
       "transfer_cost": 0,
-      "net_gameweek_points": 85,
+      "net_gameweek_points": 86,
       "total_points": 876,
       "overall_rank": 4442871,
       "previous_league_rank": 3,
@@ -622,7 +622,7 @@
       },
       {
         "name": "Curlo",
-        "value": 165
+        "value": 164
       },
       {
         "name": "Joe",
@@ -952,7 +952,7 @@
           },
           {
             "name": "Curlo",
-            "net_points": 85
+            "net_points": 86
           },
           {
             "name": "George",
@@ -3943,10 +3943,10 @@
       "total_points": 876,
       "overall_rank": 4442871,
       "latest_gameweek": 16,
-      "gameweek_points": 85,
+      "gameweek_points": 86,
       "transfer_cost": 0,
-      "net_gameweek_points": 85,
-      "points_on_bench": 15,
+      "net_gameweek_points": 86,
+      "points_on_bench": 14,
       "captain": {
         "player": "Haaland",
         "raw_points": 13,
@@ -5189,12 +5189,12 @@
       ],
       "season_insights": {
         "gameweeks_played": 16,
-        "average_net_gw_score": 54.7,
+        "average_net_gw_score": 54.8,
         "best_gameweek": {
           "gameweek": 16,
-          "points": 85,
+          "points": 86,
           "hit": 0,
-          "net_points": 85
+          "net_points": 86
         },
         "worst_gameweek": {
           "gameweek": 6,
@@ -5202,7 +5202,7 @@
           "hit": 4,
           "net_points": 29
         },
-        "total_bench_points": 165,
+        "total_bench_points": 164,
         "average_bench_points": 10.3,
         "captain_raw_points": 89,
         "captain_efficiency_pct_vs_best_starter": 49.7,
@@ -5713,12 +5713,12 @@
         },
         {
           "gameweek": 16,
-          "points": 85,
-          "net_points": 85,
+          "points": 86,
+          "net_points": 86,
           "total_points": 875,
           "overall_rank": 4406116,
           "transfer_cost": 0,
-          "points_on_bench": 15,
+          "points_on_bench": 14,
           "chip": "3xc"
         }
       ]
