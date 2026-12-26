@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-26T19:05:21.589Z",
+  "generated_at": "2026-12-26T19:10:25.285Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 1046,
-      "overall_rank": 395711,
+      "overall_rank": 395689,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 1030,
-      "overall_rank": 630556,
+      "overall_rank": 630520,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 892,
-      "overall_rank": 4805051,
+      "overall_rank": 4804783,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -987,7 +987,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1046,
-      "overall_rank": 395711,
+      "overall_rank": 395689,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1002,7 +1002,7 @@
       "vice_captain": {
         "player": "Wirtz",
         "raw_points": 1,
-        "minutes": 4
+        "minutes": 10
       },
       "active_chip": null,
       "transfers": [],
@@ -1680,7 +1680,7 @@
           "captain_minutes": 0,
           "vice_captain": "Wirtz",
           "vice_points": 1,
-          "vice_minutes": 4,
+          "vice_minutes": 10,
           "best_starting_player": "Van Hecke",
           "best_starting_points": 9,
           "captain_points_missed_vs_best_starter": 9,
@@ -1892,7 +1892,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 81,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
@@ -1909,7 +1909,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 4,
+          "minutes": 10,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2239,7 +2239,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1030,
-      "overall_rank": 630556,
+      "overall_rank": 630520,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3672,7 +3672,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
+          "minutes": 10,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4019,7 +4019,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 892,
-      "overall_rank": 4805051,
+      "overall_rank": 4804783,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4029,7 +4029,7 @@
         "player": "Wirtz",
         "raw_points": 1,
         "counted_points": 2,
-        "minutes": 4
+        "minutes": 10
       },
       "vice_captain": {
         "player": "Rogers",
@@ -5253,7 +5253,7 @@
           "gameweek": 17,
           "captain": "Wirtz",
           "captain_points": 1,
-          "captain_minutes": 4,
+          "captain_minutes": 10,
           "vice_captain": "Rogers",
           "vice_points": 0,
           "vice_minutes": 0,
@@ -5502,7 +5502,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
+          "minutes": 10,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
