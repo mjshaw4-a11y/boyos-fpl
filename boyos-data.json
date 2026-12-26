@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-26T12:25:24.307Z",
+  "generated_at": "2026-12-26T12:30:36.761Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -280,7 +280,7 @@
       "team_h": 2,
       "team_a": 13,
       "kickoff_time": "2026-12-26T12:30:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "finished_provisional": false,
       "team_h_score": null,
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 876,
-      "overall_rank": 4425048,
+      "overall_rank": 4425049,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -587,7 +587,36 @@
   "live_gameweek": {
     "Joe": {
       "played": [],
-      "playing_now": [],
+      "playing_now": [
+        {
+          "player": "Calvert-Lewin",
+          "team": "LEE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "AVL",
+          "home": false,
+          "kickoff_time": "2026-12-26T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "Trafford",
+          "team": "LEE",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "AVL",
+          "home": false,
+          "kickoff_time": "2026-12-26T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        }
+      ],
       "still_to_play": [
         {
           "player": "Verbruggen",
@@ -702,20 +731,6 @@
           "counted_points": 0
         },
         {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "AVL",
-          "home": false,
-          "kickoff_time": "2026-12-26T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "João Pedro",
           "team": "CHE",
           "bench": false,
@@ -739,20 +754,6 @@
           "opponent": "NEW",
           "home": false,
           "kickoff_time": "2026-12-26T20:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Trafford",
-          "team": "LEE",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "AVL",
-          "home": false,
-          "kickoff_time": "2026-12-26T12:30:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -804,12 +805,41 @@
       "gameweek_points": 0,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 0,
-      "starters_still_to_play": 11
+      "starters_playing_now": 1,
+      "starters_still_to_play": 10
     },
     "Manny": {
       "played": [],
-      "playing_now": [],
+      "playing_now": [
+        {
+          "player": "Calvert-Lewin",
+          "team": "LEE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "AVL",
+          "home": false,
+          "kickoff_time": "2026-12-26T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "Muharemović",
+          "team": "LEE",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "AVL",
+          "home": false,
+          "kickoff_time": "2026-12-26T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        }
+      ],
       "still_to_play": [
         {
           "player": "Verbruggen",
@@ -952,20 +982,6 @@
           "counted_points": 0
         },
         {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "AVL",
-          "home": false,
-          "kickoff_time": "2026-12-26T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Kinsky",
           "team": "TOT",
           "bench": true,
@@ -994,20 +1010,6 @@
           "counted_points": 0
         },
         {
-          "player": "Muharemović",
-          "team": "LEE",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "AVL",
-          "home": false,
-          "kickoff_time": "2026-12-26T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Silva",
           "team": "BOU",
           "bench": true,
@@ -1026,20 +1028,19 @@
       "gameweek_points": 0,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 0,
-      "starters_still_to_play": 11
+      "starters_playing_now": 1,
+      "starters_still_to_play": 10
     },
     "Ben": {
       "played": [],
-      "playing_now": [],
-      "still_to_play": [
+      "playing_now": [
         {
           "player": "Trafford",
           "team": "LEE",
           "bench": false,
           "captain": false,
           "vice_captain": false,
-          "status": "to_play",
+          "status": "playing",
           "opponent": "AVL",
           "home": false,
           "kickoff_time": "2026-12-26T12:30:00Z",
@@ -1047,6 +1048,50 @@
           "points": 0,
           "counted_points": 0
         },
+        {
+          "player": "N.Jackson",
+          "team": "AVL",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "LEE",
+          "home": true,
+          "kickoff_time": "2026-12-26T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "Calvert-Lewin",
+          "team": "LEE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "AVL",
+          "home": false,
+          "kickoff_time": "2026-12-26T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "Rodon",
+          "team": "LEE",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "AVL",
+          "home": false,
+          "kickoff_time": "2026-12-26T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        }
+      ],
+      "still_to_play": [
         {
           "player": "De Cuyper",
           "team": "BHA",
@@ -1160,34 +1205,6 @@
           "counted_points": 0
         },
         {
-          "player": "N.Jackson",
-          "team": "AVL",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "LEE",
-          "home": true,
-          "kickoff_time": "2026-12-26T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "AVL",
-          "home": false,
-          "kickoff_time": "2026-12-26T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "A.Becker",
           "team": "LIV",
           "bench": true,
@@ -1216,20 +1233,6 @@
           "counted_points": 0
         },
         {
-          "player": "Rodon",
-          "team": "LEE",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "AVL",
-          "home": false,
-          "kickoff_time": "2026-12-26T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Tavernier",
           "team": "BOU",
           "bench": true,
@@ -1248,12 +1251,41 @@
       "gameweek_points": 0,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 0,
-      "starters_still_to_play": 11
+      "starters_playing_now": 3,
+      "starters_still_to_play": 8
     },
     "Dave": {
       "played": [],
-      "playing_now": [],
+      "playing_now": [
+        {
+          "player": "Wright",
+          "team": "AVL",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "LEE",
+          "home": true,
+          "kickoff_time": "2026-12-26T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "Calvert-Lewin",
+          "team": "LEE",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "AVL",
+          "home": false,
+          "kickoff_time": "2026-12-26T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        }
+      ],
       "still_to_play": [
         {
           "player": "Pickford",
@@ -1410,20 +1442,6 @@
           "counted_points": 0
         },
         {
-          "player": "Wright",
-          "team": "AVL",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "LEE",
-          "home": true,
-          "kickoff_time": "2026-12-26T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Calafiori",
           "team": "ARS",
           "bench": true,
@@ -1433,20 +1451,6 @@
           "opponent": "CRY",
           "home": false,
           "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "AVL",
-          "home": false,
-          "kickoff_time": "2026-12-26T12:30:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -1475,7 +1479,50 @@
     },
     "Curlo": {
       "played": [],
-      "playing_now": [],
+      "playing_now": [
+        {
+          "player": "Muharemović",
+          "team": "LEE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "AVL",
+          "home": false,
+          "kickoff_time": "2026-12-26T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "Calvert-Lewin",
+          "team": "LEE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "AVL",
+          "home": false,
+          "kickoff_time": "2026-12-26T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "Alysson",
+          "team": "AVL",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "LEE",
+          "home": true,
+          "kickoff_time": "2026-12-26T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        }
+      ],
       "still_to_play": [
         {
           "player": "Verbruggen",
@@ -1515,20 +1562,6 @@
           "opponent": "MUN",
           "home": false,
           "kickoff_time": "2026-12-27T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Muharemović",
-          "team": "LEE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "AVL",
-          "home": false,
-          "kickoff_time": "2026-12-26T12:30:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -1604,20 +1637,6 @@
           "counted_points": 0
         },
         {
-          "player": "Calvert-Lewin",
-          "team": "LEE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "AVL",
-          "home": false,
-          "kickoff_time": "2026-12-26T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Evanilson",
           "team": "BOU",
           "bench": false,
@@ -1641,20 +1660,6 @@
           "opponent": "BOU",
           "home": true,
           "kickoff_time": "2026-12-26T15:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Alysson",
-          "team": "AVL",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "LEE",
-          "home": true,
-          "kickoff_time": "2026-12-26T12:30:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -1692,8 +1697,8 @@
       "gameweek_points": 0,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 0,
-      "starters_still_to_play": 11
+      "starters_playing_now": 2,
+      "starters_still_to_play": 9
     }
   },
   "league_insights": {
@@ -2341,7 +2346,36 @@
       "active_chip": null,
       "live_summary": {
         "played": [],
-        "playing_now": [],
+        "playing_now": [
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "AVL",
+            "home": false,
+            "kickoff_time": "2026-12-26T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "Trafford",
+            "team": "LEE",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "AVL",
+            "home": false,
+            "kickoff_time": "2026-12-26T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          }
+        ],
         "still_to_play": [
           {
             "player": "Verbruggen",
@@ -2456,20 +2490,6 @@
             "counted_points": 0
           },
           {
-            "player": "Calvert-Lewin",
-            "team": "LEE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "AVL",
-            "home": false,
-            "kickoff_time": "2026-12-26T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "João Pedro",
             "team": "CHE",
             "bench": false,
@@ -2493,20 +2513,6 @@
             "opponent": "NEW",
             "home": false,
             "kickoff_time": "2026-12-26T20:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Trafford",
-            "team": "LEE",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "AVL",
-            "home": false,
-            "kickoff_time": "2026-12-26T12:30:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -2558,8 +2564,8 @@
         "gameweek_points": 0,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 0,
-        "starters_still_to_play": 11
+        "starters_playing_now": 1,
+        "starters_still_to_play": 10
       },
       "transfers": [
         {
@@ -3903,7 +3909,36 @@
       "active_chip": null,
       "live_summary": {
         "played": [],
-        "playing_now": [],
+        "playing_now": [
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "AVL",
+            "home": false,
+            "kickoff_time": "2026-12-26T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "Muharemović",
+            "team": "LEE",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "AVL",
+            "home": false,
+            "kickoff_time": "2026-12-26T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          }
+        ],
         "still_to_play": [
           {
             "player": "Verbruggen",
@@ -4046,20 +4081,6 @@
             "counted_points": 0
           },
           {
-            "player": "Calvert-Lewin",
-            "team": "LEE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "AVL",
-            "home": false,
-            "kickoff_time": "2026-12-26T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Kinsky",
             "team": "TOT",
             "bench": true,
@@ -4088,20 +4109,6 @@
             "counted_points": 0
           },
           {
-            "player": "Muharemović",
-            "team": "LEE",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "AVL",
-            "home": false,
-            "kickoff_time": "2026-12-26T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Silva",
             "team": "BOU",
             "bench": true,
@@ -4120,8 +4127,8 @@
         "gameweek_points": 0,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 0,
-        "starters_still_to_play": 11
+        "starters_playing_now": 1,
+        "starters_still_to_play": 10
       },
       "transfers": [],
       "transfer_history": [
@@ -5324,15 +5331,14 @@
       "active_chip": null,
       "live_summary": {
         "played": [],
-        "playing_now": [],
-        "still_to_play": [
+        "playing_now": [
           {
             "player": "Trafford",
             "team": "LEE",
             "bench": false,
             "captain": false,
             "vice_captain": false,
-            "status": "to_play",
+            "status": "playing",
             "opponent": "AVL",
             "home": false,
             "kickoff_time": "2026-12-26T12:30:00Z",
@@ -5340,6 +5346,50 @@
             "points": 0,
             "counted_points": 0
           },
+          {
+            "player": "N.Jackson",
+            "team": "AVL",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "LEE",
+            "home": true,
+            "kickoff_time": "2026-12-26T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "AVL",
+            "home": false,
+            "kickoff_time": "2026-12-26T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "Rodon",
+            "team": "LEE",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "AVL",
+            "home": false,
+            "kickoff_time": "2026-12-26T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          }
+        ],
+        "still_to_play": [
           {
             "player": "De Cuyper",
             "team": "BHA",
@@ -5453,34 +5503,6 @@
             "counted_points": 0
           },
           {
-            "player": "N.Jackson",
-            "team": "AVL",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "LEE",
-            "home": true,
-            "kickoff_time": "2026-12-26T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Calvert-Lewin",
-            "team": "LEE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "AVL",
-            "home": false,
-            "kickoff_time": "2026-12-26T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "A.Becker",
             "team": "LIV",
             "bench": true,
@@ -5509,20 +5531,6 @@
             "counted_points": 0
           },
           {
-            "player": "Rodon",
-            "team": "LEE",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "AVL",
-            "home": false,
-            "kickoff_time": "2026-12-26T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Tavernier",
             "team": "BOU",
             "bench": true,
@@ -5541,8 +5549,8 @@
         "gameweek_points": 0,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 0,
-        "starters_still_to_play": 11
+        "starters_playing_now": 3,
+        "starters_still_to_play": 8
       },
       "transfers": [],
       "transfer_history": [
@@ -6484,7 +6492,36 @@
       "active_chip": "freehit",
       "live_summary": {
         "played": [],
-        "playing_now": [],
+        "playing_now": [
+          {
+            "player": "Wright",
+            "team": "AVL",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "LEE",
+            "home": true,
+            "kickoff_time": "2026-12-26T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "AVL",
+            "home": false,
+            "kickoff_time": "2026-12-26T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          }
+        ],
         "still_to_play": [
           {
             "player": "Pickford",
@@ -6641,20 +6678,6 @@
             "counted_points": 0
           },
           {
-            "player": "Wright",
-            "team": "AVL",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "LEE",
-            "home": true,
-            "kickoff_time": "2026-12-26T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Calafiori",
             "team": "ARS",
             "bench": true,
@@ -6664,20 +6687,6 @@
             "opponent": "CRY",
             "home": false,
             "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Calvert-Lewin",
-            "team": "LEE",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "AVL",
-            "home": false,
-            "kickoff_time": "2026-12-26T12:30:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -8091,7 +8100,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 876,
-      "overall_rank": 4425048,
+      "overall_rank": 4425049,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -8111,7 +8120,50 @@
       "active_chip": null,
       "live_summary": {
         "played": [],
-        "playing_now": [],
+        "playing_now": [
+          {
+            "player": "Muharemović",
+            "team": "LEE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "AVL",
+            "home": false,
+            "kickoff_time": "2026-12-26T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "Calvert-Lewin",
+            "team": "LEE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "AVL",
+            "home": false,
+            "kickoff_time": "2026-12-26T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "Alysson",
+            "team": "AVL",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "LEE",
+            "home": true,
+            "kickoff_time": "2026-12-26T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          }
+        ],
         "still_to_play": [
           {
             "player": "Verbruggen",
@@ -8151,20 +8203,6 @@
             "opponent": "MUN",
             "home": false,
             "kickoff_time": "2026-12-27T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Muharemović",
-            "team": "LEE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "AVL",
-            "home": false,
-            "kickoff_time": "2026-12-26T12:30:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -8240,20 +8278,6 @@
             "counted_points": 0
           },
           {
-            "player": "Calvert-Lewin",
-            "team": "LEE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "AVL",
-            "home": false,
-            "kickoff_time": "2026-12-26T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Evanilson",
             "team": "BOU",
             "bench": false,
@@ -8277,20 +8301,6 @@
             "opponent": "BOU",
             "home": true,
             "kickoff_time": "2026-12-26T15:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Alysson",
-            "team": "AVL",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "LEE",
-            "home": true,
-            "kickoff_time": "2026-12-26T12:30:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -8328,8 +8338,8 @@
         "gameweek_points": 0,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 0,
-        "starters_still_to_play": 11
+        "starters_playing_now": 2,
+        "starters_still_to_play": 9
       },
       "transfers": [],
       "transfer_history": [
