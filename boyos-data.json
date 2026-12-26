@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-26T19:25:23.840Z",
+  "generated_at": "2026-12-26T19:30:32.856Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -342,7 +342,7 @@
       "kickoff_time": "2026-12-26T17:30:00Z",
       "started": true,
       "finished": false,
-      "finished_provisional": false,
+      "finished_provisional": true,
       "team_h_score": 1,
       "team_a_score": 1
     },
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 1030,
-      "overall_rank": 631809,
+      "overall_rank": 630792,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 972,
-      "overall_rank": 2035422,
+      "overall_rank": 2033179,
       "previous_boyos_rank": 3,
       "rank_change": 1
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 972,
-      "overall_rank": 2038480,
+      "total_points": 971,
+      "overall_rank": 2067721,
       "previous_boyos_rank": 2,
       "rank_change": -1
     },
@@ -566,7 +566,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 949,
-      "overall_rank": 2791235,
+      "overall_rank": 2788382,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 892,
-      "overall_rank": 4810856,
+      "overall_rank": 4806449,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -1101,8 +1101,8 @@
           "home": false,
           "kickoff_time": "2026-12-26T17:30:00Z",
           "minutes": 90,
-          "points": 8,
-          "counted_points": 8
+          "points": 7,
+          "counted_points": 7
         },
         {
           "player": "Wirtz",
@@ -1827,7 +1827,7 @@
       },
       {
         "name": "Manny",
-        "value": 46.4
+        "value": 46.6
       },
       {
         "name": "Dave",
@@ -1836,11 +1836,11 @@
     ],
     "captain_regret": [
       {
-        "name": "Manny",
-        "value": 112
+        "name": "Joe",
+        "value": 111
       },
       {
-        "name": "Joe",
+        "name": "Manny",
         "value": 111
       },
       {
@@ -2326,7 +2326,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1030,
-      "overall_rank": 631809,
+      "overall_rank": 630792,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3889,7 +3889,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 972,
-      "overall_rank": 2035422,
+      "overall_rank": 2033179,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5049,8 +5049,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 972,
-      "overall_rank": 2038480,
+      "total_points": 971,
+      "overall_rank": 2067721,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5138,8 +5138,8 @@
             "home": false,
             "kickoff_time": "2026-12-26T17:30:00Z",
             "minutes": 90,
-            "points": 8,
-            "counted_points": 8
+            "points": 7,
+            "counted_points": 7
           },
           {
             "player": "Wirtz",
@@ -5909,9 +5909,9 @@
           "captain_minutes": 0,
           "vice_captain": "Thiago",
           "vice_points": 2,
-          "best_starting_player": "Szoboszlai",
-          "best_starting_points": 8,
-          "captain_points_missed_vs_best_starter": 8,
+          "best_starting_player": "Verbruggen",
+          "best_starting_points": 7,
+          "captain_points_missed_vs_best_starter": 7,
           "chip": null
         }
       ],
@@ -5933,8 +5933,8 @@
         "total_bench_points": 100,
         "average_bench_points": 5.9,
         "captain_raw_points": 97,
-        "captain_efficiency_pct_vs_best_starter": 46.4,
-        "captain_points_missed_vs_best_starter": 112,
+        "captain_efficiency_pct_vs_best_starter": 46.6,
+        "captain_points_missed_vs_best_starter": 111,
         "chips_used": [
           {
             "name": "3xc",
@@ -6136,9 +6136,9 @@
           "player_id": 368,
           "team": "LIV",
           "position": 7,
-          "raw_points": 8,
+          "raw_points": 7,
           "multiplier": 1,
-          "counted_points": 8,
+          "counted_points": 7,
           "captain": false,
           "vice_captain": false,
           "bench": false,
@@ -6146,7 +6146,7 @@
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
-          "bonus": 3
+          "bonus": 2
         },
         {
           "player": "Wirtz",
@@ -6472,7 +6472,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 949,
-      "overall_rank": 2791235,
+      "overall_rank": 2788382,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -8100,7 +8100,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 892,
-      "overall_rank": 4810856,
+      "overall_rank": 4806449,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
