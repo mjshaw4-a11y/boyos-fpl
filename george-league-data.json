@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-26T20:15:26.899Z",
+  "generated_at": "2026-12-26T20:20:27.304Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -356,7 +356,7 @@
       "finished": false,
       "finished_provisional": false,
       "team_h_score": 0,
-      "team_a_score": 0
+      "team_a_score": 1
     },
     {
       "id": 162,
@@ -526,8 +526,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 1051,
-      "overall_rank": 363995,
+      "total_points": 1059,
+      "overall_rank": 351139,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -539,8 +539,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 1032,
-      "overall_rank": 635927,
+      "total_points": 1036,
+      "overall_rank": 683739,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 893,
-      "overall_rank": 4864153,
+      "total_points": 897,
+      "overall_rank": 4949515,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -632,7 +632,7 @@
     "captain_efficiency": [
       {
         "name": "George",
-        "value": 51.4
+        "value": 53.2
       },
       {
         "name": "Curlo",
@@ -650,7 +650,7 @@
       },
       {
         "name": "George",
-        "value": 105
+        "value": 101
       },
       {
         "name": "Curlo",
@@ -986,8 +986,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 1051,
-      "overall_rank": 363995,
+      "total_points": 1059,
+      "overall_rank": 351139,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -995,9 +995,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Haaland",
-        "raw_points": 1,
-        "counted_points": 2,
-        "minutes": 14
+        "raw_points": 5,
+        "counted_points": 10,
+        "minutes": 17
       },
       "vice_captain": {
         "player": "Wirtz",
@@ -1676,14 +1676,14 @@
         {
           "gameweek": 17,
           "captain": "Haaland",
-          "captain_points": 1,
-          "captain_minutes": 14,
+          "captain_points": 5,
+          "captain_minutes": 17,
           "vice_captain": "Wirtz",
           "vice_points": 1,
           "vice_minutes": 19,
           "best_starting_player": "Szoboszlai",
           "best_starting_points": 10,
-          "captain_points_missed_vs_best_starter": 9,
+          "captain_points_missed_vs_best_starter": 5,
           "chip": null
         }
       ],
@@ -1704,9 +1704,9 @@
         },
         "total_bench_points": 203,
         "average_bench_points": 11.9,
-        "captain_raw_points": 111,
-        "captain_efficiency_pct_vs_best_starter": 51.4,
-        "captain_points_missed_vs_best_starter": 105,
+        "captain_raw_points": 115,
+        "captain_efficiency_pct_vs_best_starter": 53.2,
+        "captain_points_missed_vs_best_starter": 101,
         "chips_used": [
           {
             "name": "3xc",
@@ -1754,7 +1754,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 14,
+          "minutes": 17,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -1937,14 +1937,14 @@
           "team": "MCI",
           "player_id": 411,
           "position": 9,
-          "raw_points": 1,
+          "raw_points": 5,
           "multiplier": 2,
-          "counted_points": 2,
+          "counted_points": 10,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 14,
-          "goals": 0,
+          "minutes": 17,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
@@ -2011,7 +2011,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 14,
+          "minutes": 17,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2238,8 +2238,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 1032,
-      "overall_rank": 635927,
+      "total_points": 1036,
+      "overall_rank": 683739,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3562,15 +3562,15 @@
           "team": "MCI",
           "player_id": 391,
           "position": 15,
-          "raw_points": 1,
+          "raw_points": 4,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 14,
+          "minutes": 17,
           "goals": 0,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 0,
           "bonus": 0
         }
@@ -3706,7 +3706,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 14,
+          "minutes": 17,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3751,14 +3751,14 @@
           "team": "MCI",
           "player_id": 411,
           "position": 11,
-          "raw_points": 1,
+          "raw_points": 5,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 5,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 14,
-          "goals": 0,
+          "minutes": 17,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
@@ -3819,15 +3819,15 @@
           "team": "MCI",
           "player_id": 391,
           "position": 15,
-          "raw_points": 1,
+          "raw_points": 4,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 14,
+          "minutes": 17,
           "goals": 0,
-          "assists": 0,
+          "assists": 1,
           "clean_sheets": 0,
           "bonus": 0
         }
@@ -4018,8 +4018,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 893,
-      "overall_rank": 4864153,
+      "total_points": 897,
+      "overall_rank": 4949515,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5513,14 +5513,14 @@
           "team": "MCI",
           "player_id": 411,
           "position": 9,
-          "raw_points": 1,
+          "raw_points": 5,
           "multiplier": 1,
-          "counted_points": 1,
+          "counted_points": 5,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 14,
-          "goals": 0,
+          "minutes": 17,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
