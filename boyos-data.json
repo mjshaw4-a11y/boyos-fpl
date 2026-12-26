@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-26T17:30:30.960Z",
+  "generated_at": "2026-12-26T17:35:24.596Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -343,8 +343,8 @@
       "started": true,
       "finished": false,
       "finished_provisional": false,
-      "team_h_score": null,
-      "team_a_score": null
+      "team_h_score": 0,
+      "team_a_score": 0
     },
     {
       "id": 169,
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 1029,
-      "overall_rank": 615697,
+      "overall_rank": 622668,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 971,
-      "overall_rank": 2001592,
+      "overall_rank": 2015880,
       "previous_boyos_rank": 3,
       "rank_change": 1
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 963,
-      "overall_rank": 2255144,
+      "total_points": 964,
+      "overall_rank": 2238686,
       "previous_boyos_rank": 2,
       "rank_change": -1
     },
@@ -566,7 +566,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 948,
-      "overall_rank": 2748311,
+      "overall_rank": 2765802,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 890,
-      "overall_rank": 4783187,
+      "overall_rank": 4805766,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -919,8 +919,8 @@
           "opponent": "HUL",
           "home": false,
           "kickoff_time": "2026-12-26T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
+          "minutes": 4,
+          "points": 1,
           "counted_points": 0
         },
         {
@@ -1100,9 +1100,9 @@
           "opponent": "HUL",
           "home": false,
           "kickoff_time": "2026-12-26T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 4,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Wirtz",
@@ -2326,7 +2326,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1029,
-      "overall_rank": 615697,
+      "overall_rank": 622668,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3889,7 +3889,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 971,
-      "overall_rank": 2001592,
+      "overall_rank": 2015880,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4018,8 +4018,8 @@
             "opponent": "HUL",
             "home": false,
             "kickoff_time": "2026-12-26T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
+            "minutes": 4,
+            "points": 1,
             "counted_points": 0
           },
           {
@@ -4552,13 +4552,13 @@
           "player_id": 350,
           "team": "LIV",
           "position": 12,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4809,13 +4809,13 @@
           "player_id": 350,
           "team": "LIV",
           "position": 12,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5049,8 +5049,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 963,
-      "overall_rank": 2255144,
+      "total_points": 964,
+      "overall_rank": 2238686,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5137,9 +5137,9 @@
             "opponent": "HUL",
             "home": false,
             "kickoff_time": "2026-12-26T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 4,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Wirtz",
@@ -6136,13 +6136,13 @@
           "player_id": 368,
           "team": "LIV",
           "position": 7,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6472,7 +6472,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 948,
-      "overall_rank": 2748311,
+      "overall_rank": 2765802,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -6723,9 +6723,9 @@
           "in_minutes": 90,
           "out": "Isak",
           "out_id": 379,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 2,
+          "out_points": 1,
+          "out_minutes": 4,
+          "gross_pl": 1,
           "time": "2026-12-24T14:03:29.566937Z"
         },
         {
@@ -7201,9 +7201,9 @@
           "in_minutes": 90,
           "out": "Isak",
           "out_id": 379,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 2,
+          "out_points": 1,
+          "out_minutes": 4,
+          "gross_pl": 1,
           "time": "2026-12-24T14:03:29.566937Z"
         },
         {
@@ -7337,9 +7337,9 @@
         "total_transfers": 34,
         "normal_transfers": 13,
         "hit_cost": 8,
-        "gross_player_points_all": 32,
+        "gross_player_points_all": 31,
         "gross_player_points_normal": 45,
-        "net_pl_all": 24,
+        "net_pl_all": 23,
         "net_pl_normal": 37
       },
       "captain_history": [
@@ -8100,7 +8100,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 890,
-      "overall_rank": 4783187,
+      "overall_rank": 4805766,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
