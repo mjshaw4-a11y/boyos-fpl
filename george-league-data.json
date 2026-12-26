@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-26T16:50:30.026Z",
+  "generated_at": "2026-12-26T16:55:21.762Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -294,7 +294,7 @@
       "kickoff_time": "2026-12-26T15:00:00Z",
       "started": true,
       "finished": false,
-      "finished_provisional": false,
+      "finished_provisional": true,
       "team_h_score": 0,
       "team_a_score": 2
     },
@@ -330,7 +330,7 @@
       "kickoff_time": "2026-12-26T15:00:00Z",
       "started": true,
       "finished": false,
-      "finished_provisional": false,
+      "finished_provisional": true,
       "team_h_score": 1,
       "team_a_score": 0
     },
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 1038,
-      "overall_rank": 464988,
+      "overall_rank": 475049,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 1028,
-      "overall_rank": 620060,
+      "overall_rank": 619617,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 889,
-      "overall_rank": 4803664,
+      "total_points": 890,
+      "overall_rank": 4783195,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -635,12 +635,12 @@
         "value": 51.2
       },
       {
-        "name": "Curlo",
-        "value": 48.1
-      },
-      {
         "name": "Joe",
         "value": 47.9
+      },
+      {
+        "name": "Curlo",
+        "value": 47.8
       }
     ],
     "captain_regret": [
@@ -654,7 +654,7 @@
       },
       {
         "name": "Curlo",
-        "value": 96
+        "value": 97
       }
     ],
     "weekly_wins": [
@@ -987,7 +987,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1038,
-      "overall_rank": 464988,
+      "overall_rank": 475049,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1765,7 +1765,7 @@
           "team": "BOU",
           "player_id": 60,
           "position": 14,
-          "raw_points": 2,
+          "raw_points": 4,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
@@ -1788,7 +1788,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 89,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -2022,7 +2022,7 @@
           "team": "BOU",
           "player_id": 60,
           "position": 14,
-          "raw_points": 2,
+          "raw_points": 4,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
@@ -2045,7 +2045,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 89,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -2239,7 +2239,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1028,
-      "overall_rank": 620060,
+      "overall_rank": 619617,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3581,13 +3581,13 @@
           "team": "BHA",
           "player_id": 109,
           "position": 1,
-          "raw_points": 6,
+          "raw_points": 7,
           "multiplier": 1,
-          "counted_points": 6,
+          "counted_points": 7,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 89,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -3604,7 +3604,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 89,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4018,8 +4018,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 889,
-      "overall_rank": 4803664,
+      "total_points": 890,
+      "overall_rank": 4783195,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5258,8 +5258,8 @@
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Verbruggen",
-          "best_starting_points": 6,
-          "captain_points_missed_vs_best_starter": 6,
+          "best_starting_points": 7,
+          "captain_points_missed_vs_best_starter": 7,
           "chip": null
         }
       ],
@@ -5281,8 +5281,8 @@
         "total_bench_points": 164,
         "average_bench_points": 9.6,
         "captain_raw_points": 89,
-        "captain_efficiency_pct_vs_best_starter": 48.1,
-        "captain_points_missed_vs_best_starter": 96,
+        "captain_efficiency_pct_vs_best_starter": 47.8,
+        "captain_points_missed_vs_best_starter": 97,
         "chips_used": [
           {
             "name": "wildcard",
@@ -5377,13 +5377,13 @@
           "team": "BHA",
           "player_id": 109,
           "position": 1,
-          "raw_points": 6,
+          "raw_points": 7,
           "multiplier": 1,
-          "counted_points": 6,
+          "counted_points": 7,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 89,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -5451,7 +5451,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 89,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
