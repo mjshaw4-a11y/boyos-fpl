@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-26T19:00:43.568Z",
+  "generated_at": "2026-12-26T19:05:21.589Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -526,8 +526,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 1044,
-      "overall_rank": 410533,
+      "total_points": 1046,
+      "overall_rank": 395711,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -539,8 +539,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 1029,
-      "overall_rank": 634294,
+      "total_points": 1030,
+      "overall_rank": 630556,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 890,
-      "overall_rank": 4851712,
+      "total_points": 892,
+      "overall_rank": 4805051,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -635,12 +635,12 @@
         "value": 51.2
       },
       {
-        "name": "Joe",
-        "value": 47.9
+        "name": "Curlo",
+        "value": 48.4
       },
       {
-        "name": "Curlo",
-        "value": 47.8
+        "name": "Joe",
+        "value": 47.9
       }
     ],
     "captain_regret": [
@@ -654,7 +654,7 @@
       },
       {
         "name": "Curlo",
-        "value": 97
+        "value": 96
       }
     ],
     "weekly_wins": [
@@ -986,8 +986,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 1044,
-      "overall_rank": 410533,
+      "total_points": 1046,
+      "overall_rank": 395711,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1001,8 +1001,8 @@
       },
       "vice_captain": {
         "player": "Wirtz",
-        "raw_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "minutes": 4
       },
       "active_chip": null,
       "transfers": [],
@@ -1679,8 +1679,8 @@
           "captain_points": 0,
           "captain_minutes": 0,
           "vice_captain": "Wirtz",
-          "vice_points": 0,
-          "vice_minutes": 0,
+          "vice_points": 1,
+          "vice_minutes": 4,
           "best_starting_player": "Van Hecke",
           "best_starting_points": 9,
           "captain_points_missed_vs_best_starter": 9,
@@ -1886,30 +1886,30 @@
           "team": "LIV",
           "player_id": 368,
           "position": 6,
-          "raw_points": 6,
+          "raw_points": 7,
           "multiplier": 1,
-          "counted_points": 6,
+          "counted_points": 7,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 69,
+          "minutes": 75,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 2
         },
         {
           "player": "Wirtz",
           "team": "LIV",
           "player_id": 366,
           "position": 7,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2238,8 +2238,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 1029,
-      "overall_rank": 634294,
+      "total_points": 1030,
+      "overall_rank": 630556,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3666,13 +3666,13 @@
           "team": "LIV",
           "player_id": 366,
           "position": 6,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4018,8 +4018,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 890,
-      "overall_rank": 4851712,
+      "total_points": 892,
+      "overall_rank": 4805051,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4027,9 +4027,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Wirtz",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 4
       },
       "vice_captain": {
         "player": "Rogers",
@@ -5252,14 +5252,14 @@
         {
           "gameweek": 17,
           "captain": "Wirtz",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 4,
           "vice_captain": "Rogers",
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Verbruggen",
           "best_starting_points": 7,
-          "captain_points_missed_vs_best_starter": 7,
+          "captain_points_missed_vs_best_starter": 6,
           "chip": null
         }
       ],
@@ -5280,9 +5280,9 @@
         },
         "total_bench_points": 164,
         "average_bench_points": 9.6,
-        "captain_raw_points": 89,
-        "captain_efficiency_pct_vs_best_starter": 47.8,
-        "captain_points_missed_vs_best_starter": 97,
+        "captain_raw_points": 90,
+        "captain_efficiency_pct_vs_best_starter": 48.4,
+        "captain_points_missed_vs_best_starter": 96,
         "chips_used": [
           {
             "name": "wildcard",
@@ -5496,13 +5496,13 @@
           "team": "LIV",
           "player_id": 366,
           "position": 8,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,

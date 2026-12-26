@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-26T19:00:43.016Z",
+  "generated_at": "2026-12-26T19:05:20.887Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -526,8 +526,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 1029,
-      "overall_rank": 634294,
+      "total_points": 1030,
+      "overall_rank": 630556,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -539,8 +539,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 971,
-      "overall_rank": 2041367,
+      "total_points": 972,
+      "overall_rank": 2032161,
       "previous_boyos_rank": 3,
       "rank_change": 1
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 969,
-      "overall_rank": 2106908,
+      "total_points": 971,
+      "overall_rank": 2065165,
       "previous_boyos_rank": 2,
       "rank_change": -1
     },
@@ -565,8 +565,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 948,
-      "overall_rank": 2797749,
+      "total_points": 949,
+      "overall_rank": 2787170,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -578,8 +578,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 890,
-      "overall_rank": 4851712,
+      "total_points": 892,
+      "overall_rank": 4805051,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -640,9 +640,9 @@
           "opponent": "HUL",
           "home": false,
           "kickoff_time": "2026-12-26T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 4,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Calvert-Lewin",
@@ -877,9 +877,9 @@
           "opponent": "HUL",
           "home": false,
           "kickoff_time": "2026-12-26T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 4,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "N.Jackson",
@@ -919,7 +919,7 @@
           "opponent": "HUL",
           "home": false,
           "kickoff_time": "2026-12-26T17:30:00Z",
-          "minutes": 69,
+          "minutes": 75,
           "points": 2,
           "counted_points": 0
         },
@@ -1100,9 +1100,9 @@
           "opponent": "HUL",
           "home": false,
           "kickoff_time": "2026-12-26T17:30:00Z",
-          "minutes": 69,
-          "points": 6,
-          "counted_points": 6
+          "minutes": 75,
+          "points": 7,
+          "counted_points": 7
         },
         {
           "player": "Wirtz",
@@ -1114,9 +1114,9 @@
           "opponent": "HUL",
           "home": false,
           "kickoff_time": "2026-12-26T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 4,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Thiago",
@@ -1323,9 +1323,9 @@
           "opponent": "HUL",
           "home": false,
           "kickoff_time": "2026-12-26T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 4,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Thiago",
@@ -1532,9 +1532,9 @@
           "opponent": "HUL",
           "home": false,
           "kickoff_time": "2026-12-26T17:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 4,
+          "points": 1,
+          "counted_points": 2
         },
         {
           "player": "Calvert-Lewin",
@@ -1814,15 +1814,15 @@
     ],
     "captain_efficiency": [
       {
+        "name": "Curlo",
+        "value": 48.4
+      },
+      {
         "name": "Joe",
         "value": 47.9
       },
       {
         "name": "Ben",
-        "value": 47.8
-      },
-      {
-        "name": "Curlo",
         "value": 47.8
       },
       {
@@ -1853,7 +1853,7 @@
       },
       {
         "name": "Curlo",
-        "value": 97
+        "value": 96
       }
     ],
     "weekly_wins": [
@@ -2325,8 +2325,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 1029,
-      "overall_rank": 634294,
+      "total_points": 1030,
+      "overall_rank": 630556,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2399,9 +2399,9 @@
             "opponent": "HUL",
             "home": false,
             "kickoff_time": "2026-12-26T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 4,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Calvert-Lewin",
@@ -3536,13 +3536,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 6,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3888,8 +3888,8 @@
       "manager": "Ben Burt",
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
-      "total_points": 971,
-      "overall_rank": 2041367,
+      "total_points": 972,
+      "overall_rank": 2032161,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3976,9 +3976,9 @@
             "opponent": "HUL",
             "home": false,
             "kickoff_time": "2026-12-26T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 4,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "N.Jackson",
@@ -4018,7 +4018,7 @@
             "opponent": "HUL",
             "home": false,
             "kickoff_time": "2026-12-26T17:30:00Z",
-            "minutes": 69,
+            "minutes": 75,
             "points": 2,
             "counted_points": 0
           },
@@ -4558,7 +4558,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 69,
+          "minutes": 75,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4741,13 +4741,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 8,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4815,7 +4815,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 69,
+          "minutes": 75,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5049,8 +5049,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 969,
-      "overall_rank": 2106908,
+      "total_points": 971,
+      "overall_rank": 2065165,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5137,9 +5137,9 @@
             "opponent": "HUL",
             "home": false,
             "kickoff_time": "2026-12-26T17:30:00Z",
-            "minutes": 69,
-            "points": 6,
-            "counted_points": 6
+            "minutes": 75,
+            "points": 7,
+            "counted_points": 7
           },
           {
             "player": "Wirtz",
@@ -5151,9 +5151,9 @@
             "opponent": "HUL",
             "home": false,
             "kickoff_time": "2026-12-26T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 4,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Thiago",
@@ -6136,30 +6136,30 @@
           "player_id": 368,
           "team": "LIV",
           "position": 7,
-          "raw_points": 6,
+          "raw_points": 7,
           "multiplier": 1,
-          "counted_points": 6,
+          "counted_points": 7,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 69,
+          "minutes": 75,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 2
         },
         {
           "player": "Wirtz",
           "player_id": 366,
           "team": "LIV",
           "position": 8,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6471,8 +6471,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 948,
-      "overall_rank": 2797749,
+      "total_points": 949,
+      "overall_rank": 2787170,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -6559,9 +6559,9 @@
             "opponent": "HUL",
             "home": false,
             "kickoff_time": "2026-12-26T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 4,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Thiago",
@@ -6724,7 +6724,7 @@
           "out": "Isak",
           "out_id": 379,
           "out_points": 2,
-          "out_minutes": 69,
+          "out_minutes": 75,
           "gross_pl": 0,
           "time": "2026-12-24T14:03:29.566937Z"
         },
@@ -7202,7 +7202,7 @@
           "out": "Isak",
           "out_id": 379,
           "out_points": 2,
-          "out_minutes": 69,
+          "out_minutes": 75,
           "gross_pl": 0,
           "time": "2026-12-24T14:03:29.566937Z"
         },
@@ -7798,13 +7798,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 9,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8099,8 +8099,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 890,
-      "overall_rank": 4851712,
+      "total_points": 892,
+      "overall_rank": 4805051,
       "latest_gameweek": 17,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -8108,9 +8108,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Wirtz",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 4
       },
       "vice_captain": {
         "player": "Rogers",
@@ -8173,9 +8173,9 @@
             "opponent": "HUL",
             "home": false,
             "kickoff_time": "2026-12-26T17:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 4,
+            "points": 1,
+            "counted_points": 2
           },
           {
             "player": "Calvert-Lewin",
@@ -9109,13 +9109,13 @@
         {
           "gameweek": 17,
           "captain": "Wirtz",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 4,
           "vice_captain": "Rogers",
           "vice_points": 0,
           "best_starting_player": "Verbruggen",
           "best_starting_points": 7,
-          "captain_points_missed_vs_best_starter": 7,
+          "captain_points_missed_vs_best_starter": 6,
           "chip": null
         }
       ],
@@ -9136,9 +9136,9 @@
         },
         "total_bench_points": 164,
         "average_bench_points": 9.6,
-        "captain_raw_points": 89,
-        "captain_efficiency_pct_vs_best_starter": 47.8,
-        "captain_points_missed_vs_best_starter": 97,
+        "captain_raw_points": 90,
+        "captain_efficiency_pct_vs_best_starter": 48.4,
+        "captain_points_missed_vs_best_starter": 96,
         "chips_used": [
           {
             "name": "wildcard",
@@ -9352,13 +9352,13 @@
           "player_id": 366,
           "team": "LIV",
           "position": 8,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 4,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
