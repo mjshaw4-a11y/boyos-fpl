@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-26T10:25:23.384Z",
+  "generated_at": "2026-12-26T10:30:32.994Z",
   "latest_gameweek": 16,
   "events": [
     {
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 86,
       "total_points": 876,
-      "overall_rank": 4442832,
+      "overall_rank": 4442831,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -636,7 +636,7 @@
       },
       {
         "name": "Joe",
-        "value": 51.6
+        "value": 50.2
       },
       {
         "name": "Curlo",
@@ -645,12 +645,12 @@
     ],
     "captain_regret": [
       {
-        "name": "George",
-        "value": 96
+        "name": "Joe",
+        "value": 101
       },
       {
-        "name": "Joe",
-        "value": 92
+        "name": "George",
+        "value": 96
       },
       {
         "name": "Curlo",
@@ -3265,15 +3265,15 @@
         },
         {
           "gameweek": 7,
-          "captain": null,
-          "captain_points": null,
-          "captain_minutes": null,
-          "vice_captain": null,
-          "vice_points": null,
-          "vice_minutes": null,
-          "best_starting_player": null,
-          "best_starting_points": null,
-          "captain_points_missed_vs_best_starter": null,
+          "captain": "Solanke",
+          "captain_points": 4,
+          "captain_minutes": 90,
+          "vice_captain": "Haaland",
+          "vice_points": 13,
+          "vice_minutes": 90,
+          "best_starting_player": "Haaland",
+          "best_starting_points": 13,
+          "captain_points_missed_vs_best_starter": 9,
           "chip": null
         },
         {
@@ -3411,9 +3411,9 @@
         },
         "total_bench_points": 149,
         "average_bench_points": 9.3,
-        "captain_raw_points": 98,
-        "captain_efficiency_pct_vs_best_starter": 51.6,
-        "captain_points_missed_vs_best_starter": 92,
+        "captain_raw_points": 102,
+        "captain_efficiency_pct_vs_best_starter": 50.2,
+        "captain_points_missed_vs_best_starter": 101,
         "chips_used": [
           {
             "name": "3xc",
@@ -3941,7 +3941,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 876,
-      "overall_rank": 4442832,
+      "overall_rank": 4442831,
       "latest_gameweek": 16,
       "gameweek_points": 86,
       "transfer_cost": 0,
