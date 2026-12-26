@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-26T23:00:57.126Z",
+  "generated_at": "2026-12-26T23:05:21.690Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -523,9 +523,9 @@
       "name": "Joe",
       "manager": "Joe Burke",
       "team_name": "Roper To Beat",
-      "gameweek_points": 0,
+      "gameweek_points": 35,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 35,
       "total_points": 1044,
       "overall_rank": 760843,
       "previous_boyos_rank": 1,
@@ -536,11 +536,11 @@
       "name": "Manny",
       "manager": "Manny Jandu",
       "team_name": "The Regent",
-      "gameweek_points": 0,
+      "gameweek_points": 61,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 61,
       "total_points": 998,
-      "overall_rank": 1889828,
+      "overall_rank": 1889829,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -549,11 +549,11 @@
       "name": "Ben",
       "manager": "Ben Burt",
       "team_name": "20 packs of ciggosss",
-      "gameweek_points": 0,
+      "gameweek_points": 49,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 49,
       "total_points": 984,
-      "overall_rank": 2327348,
+      "overall_rank": 2327349,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -562,11 +562,11 @@
       "name": "Dave",
       "manager": "David Eyre",
       "team_name": "Insufferable FC",
-      "gameweek_points": 0,
+      "gameweek_points": 22,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 22,
       "total_points": 953,
-      "overall_rank": 3389389,
+      "overall_rank": 3389390,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -575,11 +575,11 @@
       "name": "Curlo",
       "manager": "Matthew Shaw",
       "team_name": "Victor Moses Lawn",
-      "gameweek_points": 0,
+      "gameweek_points": 28,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 28,
       "total_points": 904,
-      "overall_rank": 5099792,
+      "overall_rank": 5099793,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -802,8 +802,8 @@
         }
       ],
       "captain": "João Pedro",
-      "gameweek_points": 0,
-      "bench_points": 0,
+      "gameweek_points": 35,
+      "bench_points": 9,
       "starters_played": 0,
       "starters_playing_now": 7,
       "starters_still_to_play": 4
@@ -1025,8 +1025,8 @@
         }
       ],
       "captain": "Haaland",
-      "gameweek_points": 0,
-      "bench_points": 0,
+      "gameweek_points": 61,
+      "bench_points": 14,
       "starters_played": 0,
       "starters_playing_now": 9,
       "starters_still_to_play": 2
@@ -1248,8 +1248,8 @@
         }
       ],
       "captain": "Cunha",
-      "gameweek_points": 0,
-      "bench_points": 0,
+      "gameweek_points": 49,
+      "bench_points": 8,
       "starters_played": 0,
       "starters_playing_now": 8,
       "starters_still_to_play": 3
@@ -1471,8 +1471,8 @@
         }
       ],
       "captain": "Gibbs-White",
-      "gameweek_points": 0,
-      "bench_points": 0,
+      "gameweek_points": 22,
+      "bench_points": 8,
       "starters_played": 0,
       "starters_playing_now": 8,
       "starters_still_to_play": 3
@@ -1694,8 +1694,8 @@
         }
       ],
       "captain": "Wirtz",
-      "gameweek_points": 0,
-      "bench_points": 0,
+      "gameweek_points": 28,
+      "bench_points": 9,
       "starters_played": 0,
       "starters_playing_now": 7,
       "starters_still_to_play": 4
@@ -1793,23 +1793,23 @@
     "bench_points": [
       {
         "name": "Dave",
-        "value": 216
+        "value": 224
       },
       {
         "name": "Curlo",
-        "value": 164
+        "value": 173
       },
       {
         "name": "Joe",
-        "value": 149
+        "value": 158
       },
       {
         "name": "Ben",
-        "value": 127
+        "value": 135
       },
       {
         "name": "Manny",
-        "value": 100
+        "value": 114
       }
     ],
     "captain_efficiency": [
@@ -1862,16 +1862,16 @@
         "wins": 5
       },
       {
-        "name": "Joe",
-        "wins": 4
-      },
-      {
         "name": "Curlo",
         "wins": 4
       },
       {
+        "name": "Joe",
+        "wins": 3
+      },
+      {
         "name": "Manny",
-        "wins": 2
+        "wins": 3
       },
       {
         "name": "Dave",
@@ -2292,28 +2292,28 @@
         ]
       },
       "17": {
-        "winner": "Joe",
-        "score": 0,
+        "winner": "Manny",
+        "score": 61,
         "rankings": [
           {
-            "name": "Joe",
-            "net_points": 0
-          },
-          {
             "name": "Manny",
-            "net_points": 0
+            "net_points": 61
           },
           {
             "name": "Ben",
-            "net_points": 0
+            "net_points": 49
           },
           {
-            "name": "Dave",
-            "net_points": 0
+            "name": "Joe",
+            "net_points": 35
           },
           {
             "name": "Curlo",
-            "net_points": 0
+            "net_points": 28
+          },
+          {
+            "name": "Dave",
+            "net_points": 22
           }
         ]
       }
@@ -2328,10 +2328,10 @@
       "total_points": 1044,
       "overall_rank": 760843,
       "latest_gameweek": 17,
-      "gameweek_points": 0,
+      "gameweek_points": 35,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
-      "points_on_bench": 0,
+      "net_gameweek_points": 35,
+      "points_on_bench": 9,
       "captain": {
         "player": "João Pedro",
         "raw_points": 0,
@@ -2561,8 +2561,8 @@
           }
         ],
         "captain": "João Pedro",
-        "gameweek_points": 0,
-        "bench_points": 0,
+        "gameweek_points": 35,
+        "bench_points": 9,
         "starters_played": 0,
         "starters_playing_now": 7,
         "starters_still_to_play": 4
@@ -3334,7 +3334,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 17,
-        "average_net_gw_score": 59.4,
+        "average_net_gw_score": 61.4,
         "best_gameweek": {
           "gameweek": 6,
           "points": 100,
@@ -3342,13 +3342,13 @@
           "net_points": 100
         },
         "worst_gameweek": {
-          "gameweek": 17,
-          "points": 0,
+          "gameweek": 11,
+          "points": 31,
           "hit": 0,
-          "net_points": 0
+          "net_points": 31
         },
-        "total_bench_points": 149,
-        "average_bench_points": 8.8,
+        "total_bench_points": 158,
+        "average_bench_points": 9.3,
         "captain_raw_points": 102,
         "captain_efficiency_pct_vs_best_starter": 47.4,
         "captain_points_missed_vs_best_starter": 113,
@@ -3873,12 +3873,12 @@
         },
         {
           "gameweek": 17,
-          "points": 0,
-          "net_points": 0,
+          "points": 35,
+          "net_points": 35,
           "total_points": 1009,
           "overall_rank": 472936,
           "transfer_cost": 0,
-          "points_on_bench": 0,
+          "points_on_bench": 9,
           "chip": null
         }
       ]
@@ -3889,12 +3889,12 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 998,
-      "overall_rank": 1889828,
+      "overall_rank": 1889829,
       "latest_gameweek": 17,
-      "gameweek_points": 0,
+      "gameweek_points": 61,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
-      "points_on_bench": 0,
+      "net_gameweek_points": 61,
+      "points_on_bench": 14,
       "captain": {
         "player": "Haaland",
         "raw_points": 12,
@@ -4124,8 +4124,8 @@
           }
         ],
         "captain": "Haaland",
-        "gameweek_points": 0,
-        "bench_points": 0,
+        "gameweek_points": 61,
+        "bench_points": 14,
         "starters_played": 0,
         "starters_playing_now": 9,
         "starters_still_to_play": 2
@@ -4756,7 +4756,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 17,
-        "average_net_gw_score": 55.1,
+        "average_net_gw_score": 58.7,
         "best_gameweek": {
           "gameweek": 2,
           "points": 103,
@@ -4764,13 +4764,13 @@
           "net_points": 103
         },
         "worst_gameweek": {
-          "gameweek": 17,
-          "points": 0,
+          "gameweek": 5,
+          "points": 35,
           "hit": 0,
-          "net_points": 0
+          "net_points": 35
         },
-        "total_bench_points": 100,
-        "average_bench_points": 5.9,
+        "total_bench_points": 114,
+        "average_bench_points": 6.7,
         "captain_raw_points": 109,
         "captain_efficiency_pct_vs_best_starter": 51.2,
         "captain_points_missed_vs_best_starter": 104,
@@ -5295,12 +5295,12 @@
         },
         {
           "gameweek": 17,
-          "points": 0,
-          "net_points": 0,
+          "points": 61,
+          "net_points": 61,
           "total_points": 937,
           "overall_rank": 2200234,
           "transfer_cost": 0,
-          "points_on_bench": 0,
+          "points_on_bench": 14,
           "chip": null
         }
       ]
@@ -5311,12 +5311,12 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 984,
-      "overall_rank": 2327348,
+      "overall_rank": 2327349,
       "latest_gameweek": 17,
-      "gameweek_points": 0,
+      "gameweek_points": 49,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
-      "points_on_bench": 0,
+      "net_gameweek_points": 49,
+      "points_on_bench": 8,
       "captain": {
         "player": "Cunha",
         "raw_points": 0,
@@ -5546,8 +5546,8 @@
           }
         ],
         "captain": "Cunha",
-        "gameweek_points": 0,
-        "bench_points": 0,
+        "gameweek_points": 49,
+        "bench_points": 8,
         "starters_played": 0,
         "starters_playing_now": 8,
         "starters_still_to_play": 3
@@ -5942,7 +5942,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 16,
-        "average_net_gw_score": 58.4,
+        "average_net_gw_score": 61.5,
         "best_gameweek": {
           "gameweek": 15,
           "points": 93,
@@ -5950,13 +5950,13 @@
           "net_points": 93
         },
         "worst_gameweek": {
-          "gameweek": 17,
-          "points": 0,
+          "gameweek": 12,
+          "points": 41,
           "hit": 0,
-          "net_points": 0
+          "net_points": 41
         },
-        "total_bench_points": 127,
-        "average_bench_points": 7.9,
+        "total_bench_points": 135,
+        "average_bench_points": 8.4,
         "captain_raw_points": 99,
         "captain_efficiency_pct_vs_best_starter": 47.4,
         "captain_points_missed_vs_best_starter": 110,
@@ -6456,12 +6456,12 @@
         },
         {
           "gameweek": 17,
-          "points": 0,
-          "net_points": 0,
+          "points": 49,
+          "net_points": 49,
           "total_points": 935,
           "overall_rank": 2261409,
           "transfer_cost": 0,
-          "points_on_bench": 0,
+          "points_on_bench": 8,
           "chip": null
         }
       ]
@@ -6472,12 +6472,12 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 953,
-      "overall_rank": 3389389,
+      "overall_rank": 3389390,
       "latest_gameweek": 17,
-      "gameweek_points": 0,
+      "gameweek_points": 22,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
-      "points_on_bench": 0,
+      "net_gameweek_points": 22,
+      "points_on_bench": 8,
       "captain": {
         "player": "Gibbs-White",
         "raw_points": 0,
@@ -6707,8 +6707,8 @@
           }
         ],
         "captain": "Gibbs-White",
-        "gameweek_points": 0,
-        "bench_points": 0,
+        "gameweek_points": 22,
+        "bench_points": 8,
         "starters_played": 0,
         "starters_playing_now": 8,
         "starters_still_to_play": 3
@@ -7550,7 +7550,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 17,
-        "average_net_gw_score": 54.8,
+        "average_net_gw_score": 56.1,
         "best_gameweek": {
           "gameweek": 2,
           "points": 96,
@@ -7558,13 +7558,13 @@
           "net_points": 96
         },
         "worst_gameweek": {
-          "gameweek": 17,
-          "points": 0,
+          "gameweek": 11,
+          "points": 20,
           "hit": 0,
-          "net_points": 0
+          "net_points": 20
         },
-        "total_bench_points": 216,
-        "average_bench_points": 12.7,
+        "total_bench_points": 224,
+        "average_bench_points": 13.2,
         "captain_raw_points": 90,
         "captain_efficiency_pct_vs_best_starter": 45.5,
         "captain_points_missed_vs_best_starter": 108,
@@ -8084,12 +8084,12 @@
         },
         {
           "gameweek": 17,
-          "points": 0,
-          "net_points": 0,
+          "points": 22,
+          "net_points": 22,
           "total_points": 931,
           "overall_rank": 2396775,
           "transfer_cost": 0,
-          "points_on_bench": 0,
+          "points_on_bench": 8,
           "chip": "freehit"
         }
       ]
@@ -8100,12 +8100,12 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 904,
-      "overall_rank": 5099792,
+      "overall_rank": 5099793,
       "latest_gameweek": 17,
-      "gameweek_points": 0,
+      "gameweek_points": 28,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
-      "points_on_bench": 0,
+      "net_gameweek_points": 28,
+      "points_on_bench": 9,
       "captain": {
         "player": "Wirtz",
         "raw_points": 1,
@@ -8335,8 +8335,8 @@
           }
         ],
         "captain": "Wirtz",
-        "gameweek_points": 0,
-        "bench_points": 0,
+        "gameweek_points": 28,
+        "bench_points": 9,
         "starters_played": 0,
         "starters_playing_now": 7,
         "starters_still_to_play": 4
@@ -9121,7 +9121,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 17,
-        "average_net_gw_score": 51.5,
+        "average_net_gw_score": 53.2,
         "best_gameweek": {
           "gameweek": 16,
           "points": 86,
@@ -9130,12 +9130,12 @@
         },
         "worst_gameweek": {
           "gameweek": 17,
-          "points": 0,
+          "points": 28,
           "hit": 0,
-          "net_points": 0
+          "net_points": 28
         },
-        "total_bench_points": 164,
-        "average_bench_points": 9.6,
+        "total_bench_points": 173,
+        "average_bench_points": 10.2,
         "captain_raw_points": 90,
         "captain_efficiency_pct_vs_best_starter": 47.1,
         "captain_points_missed_vs_best_starter": 101,
@@ -9655,12 +9655,12 @@
         },
         {
           "gameweek": 17,
-          "points": 0,
-          "net_points": 0,
+          "points": 28,
+          "net_points": 28,
           "total_points": 876,
           "overall_rank": 4442870,
           "transfer_cost": 0,
-          "points_on_bench": 0,
+          "points_on_bench": 9,
           "chip": null
         }
       ]
