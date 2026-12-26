@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-26T23:40:24.958Z",
+  "generated_at": "2026-12-26T23:45:26.293Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 35,
       "total_points": 1044,
-      "overall_rank": 760847,
+      "overall_rank": 763149,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -539,8 +539,8 @@
       "gameweek_points": 61,
       "transfer_cost": 0,
       "net_gameweek_points": 61,
-      "total_points": 998,
-      "overall_rank": 1889827,
+      "total_points": 999,
+      "overall_rank": 1862616,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 49,
       "total_points": 984,
-      "overall_rank": 2327336,
+      "overall_rank": 2330073,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -566,7 +566,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 22,
       "total_points": 953,
-      "overall_rank": 3389355,
+      "overall_rank": 3391812,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 28,
       "total_points": 904,
-      "overall_rank": 5099703,
+      "overall_rank": 5101373,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -850,8 +850,8 @@
           "home": false,
           "kickoff_time": "2026-12-26T15:00:00Z",
           "minutes": 90,
-          "points": 6,
-          "counted_points": 6
+          "points": 7,
+          "counted_points": 7
         },
         {
           "player": "Groß",
@@ -1408,7 +1408,7 @@
           "home": false,
           "kickoff_time": "2026-12-26T15:00:00Z",
           "minutes": 90,
-          "points": 6,
+          "points": 7,
           "counted_points": 0
         }
       ],
@@ -2326,7 +2326,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1044,
-      "overall_rank": 760847,
+      "overall_rank": 763149,
       "latest_gameweek": 17,
       "gameweek_points": 35,
       "transfer_cost": 0,
@@ -3888,8 +3888,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 998,
-      "overall_rank": 1889827,
+      "total_points": 999,
+      "overall_rank": 1862616,
       "latest_gameweek": 17,
       "gameweek_points": 61,
       "transfer_cost": 0,
@@ -3949,8 +3949,8 @@
             "home": false,
             "kickoff_time": "2026-12-26T15:00:00Z",
             "minutes": 90,
-            "points": 6,
-            "counted_points": 6
+            "points": 7,
+            "counted_points": 7
           },
           {
             "player": "Groß",
@@ -4924,9 +4924,9 @@
           "player_id": 87,
           "team": "BRE",
           "position": 4,
-          "raw_points": 6,
+          "raw_points": 7,
           "multiplier": 1,
-          "counted_points": 6,
+          "counted_points": 7,
           "captain": false,
           "vice_captain": false,
           "bench": false,
@@ -4934,7 +4934,7 @@
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
-          "bonus": 0
+          "bonus": 1
         },
         {
           "player": "Groß",
@@ -5311,7 +5311,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 984,
-      "overall_rank": 2327336,
+      "overall_rank": 2330073,
       "latest_gameweek": 17,
       "gameweek_points": 49,
       "transfer_cost": 0,
@@ -6472,7 +6472,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 953,
-      "overall_rank": 3389355,
+      "overall_rank": 3391812,
       "latest_gameweek": 17,
       "gameweek_points": 22,
       "transfer_cost": 0,
@@ -6644,7 +6644,7 @@
             "home": false,
             "kickoff_time": "2026-12-26T15:00:00Z",
             "minutes": 90,
-            "points": 6,
+            "points": 7,
             "counted_points": 0
           }
         ],
@@ -6775,13 +6775,13 @@
           "chip": "freehit",
           "in": "Ajer",
           "in_id": 87,
-          "in_points": 6,
+          "in_points": 7,
           "in_minutes": 90,
           "out": "Muharemović",
           "out_id": 334,
           "out_points": 1,
           "out_minutes": 90,
-          "gross_pl": 5,
+          "gross_pl": 6,
           "time": "2026-12-24T14:13:38.080542Z"
         },
         {
@@ -7253,13 +7253,13 @@
           "chip": "freehit",
           "in": "Ajer",
           "in_id": 87,
-          "in_points": 6,
+          "in_points": 7,
           "in_minutes": 90,
           "out": "Muharemović",
           "out_id": 334,
           "out_points": 1,
           "out_minutes": 90,
-          "gross_pl": 5,
+          "gross_pl": 6,
           "time": "2026-12-24T14:13:38.080542Z"
         },
         {
@@ -7337,9 +7337,9 @@
         "total_transfers": 34,
         "normal_transfers": 13,
         "hit_cost": 8,
-        "gross_player_points_all": 20,
+        "gross_player_points_all": 21,
         "gross_player_points_normal": 45,
-        "net_pl_all": 12,
+        "net_pl_all": 13,
         "net_pl_normal": 37
       },
       "captain_history": [
@@ -7643,7 +7643,7 @@
           "player_id": 87,
           "team": "BRE",
           "position": 15,
-          "raw_points": 6,
+          "raw_points": 7,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
@@ -7653,7 +7653,7 @@
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
-          "bonus": 0
+          "bonus": 1
         }
       ],
       "squad": [
@@ -7900,7 +7900,7 @@
           "player_id": 87,
           "team": "BRE",
           "position": 15,
-          "raw_points": 6,
+          "raw_points": 7,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
@@ -7910,7 +7910,7 @@
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
-          "bonus": 0
+          "bonus": 1
         }
       ],
       "previous_gameweek": {
@@ -8100,7 +8100,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 904,
-      "overall_rank": 5099703,
+      "overall_rank": 5101373,
       "latest_gameweek": 17,
       "gameweek_points": 28,
       "transfer_cost": 0,
