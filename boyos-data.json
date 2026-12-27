@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-27T00:20:27.630Z",
+  "generated_at": "2026-12-27T00:25:21.449Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 35,
       "total_points": 1044,
-      "overall_rank": 763148,
+      "overall_rank": 764663,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 61,
       "total_points": 999,
-      "overall_rank": 1862615,
+      "overall_rank": 1864677,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 49,
       "total_points": 984,
-      "overall_rank": 2330072,
+      "overall_rank": 2332128,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -566,7 +566,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 22,
       "total_points": 953,
-      "overall_rank": 3391811,
+      "overall_rank": 3393774,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 28,
       "total_points": 904,
-      "overall_rank": 5101372,
+      "overall_rank": 5102934,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -948,7 +948,7 @@
           "home": true,
           "kickoff_time": "2026-12-26T15:00:00Z",
           "minutes": 90,
-          "points": 9,
+          "points": 10,
           "counted_points": 0
         },
         {
@@ -1589,7 +1589,7 @@
           "home": true,
           "kickoff_time": "2026-12-26T15:00:00Z",
           "minutes": 90,
-          "points": 9,
+          "points": 10,
           "counted_points": 0
         },
         {
@@ -2326,7 +2326,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1044,
-      "overall_rank": 763148,
+      "overall_rank": 764663,
       "latest_gameweek": 17,
       "gameweek_points": 35,
       "transfer_cost": 0,
@@ -3889,7 +3889,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 999,
-      "overall_rank": 1862615,
+      "overall_rank": 1864677,
       "latest_gameweek": 17,
       "gameweek_points": 61,
       "transfer_cost": 0,
@@ -4047,7 +4047,7 @@
             "home": true,
             "kickoff_time": "2026-12-26T15:00:00Z",
             "minutes": 90,
-            "points": 9,
+            "points": 10,
             "counted_points": 0
           },
           {
@@ -4803,7 +4803,7 @@
           "player_id": 496,
           "team": "TOT",
           "position": 12,
-          "raw_points": 9,
+          "raw_points": 10,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
@@ -4813,7 +4813,7 @@
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
-          "bonus": 2
+          "bonus": 3
         },
         {
           "player": "Kluivert",
@@ -5060,7 +5060,7 @@
           "player_id": 496,
           "team": "TOT",
           "position": 12,
-          "raw_points": 9,
+          "raw_points": 10,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
@@ -5070,7 +5070,7 @@
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
-          "bonus": 2
+          "bonus": 3
         },
         {
           "player": "Kluivert",
@@ -5311,7 +5311,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 984,
-      "overall_rank": 2330072,
+      "overall_rank": 2332128,
       "latest_gameweek": 17,
       "gameweek_points": 49,
       "transfer_cost": 0,
@@ -6472,7 +6472,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 953,
-      "overall_rank": 3391811,
+      "overall_rank": 3393774,
       "latest_gameweek": 17,
       "gameweek_points": 22,
       "transfer_cost": 0,
@@ -6751,9 +6751,9 @@
           "in_minutes": 0,
           "out": "Kinsky",
           "out_id": 496,
-          "out_points": 9,
+          "out_points": 10,
           "out_minutes": 90,
-          "gross_pl": -9,
+          "gross_pl": -10,
           "time": "2026-12-24T14:13:38.080324Z"
         },
         {
@@ -7229,9 +7229,9 @@
           "in_minutes": 0,
           "out": "Kinsky",
           "out_id": 496,
-          "out_points": 9,
+          "out_points": 10,
           "out_minutes": 90,
-          "gross_pl": -9,
+          "gross_pl": -10,
           "time": "2026-12-24T14:13:38.080324Z"
         },
         {
@@ -7337,9 +7337,9 @@
         "total_transfers": 34,
         "normal_transfers": 13,
         "hit_cost": 8,
-        "gross_player_points_all": 21,
+        "gross_player_points_all": 20,
         "gross_player_points_normal": 45,
-        "net_pl_all": 13,
+        "net_pl_all": 12,
         "net_pl_normal": 37
       },
       "captain_history": [
@@ -8100,7 +8100,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 904,
-      "overall_rank": 5101372,
+      "overall_rank": 5102934,
       "latest_gameweek": 17,
       "gameweek_points": 28,
       "transfer_cost": 0,
@@ -8230,7 +8230,7 @@
             "home": true,
             "kickoff_time": "2026-12-26T15:00:00Z",
             "minutes": 90,
-            "points": 9,
+            "points": 10,
             "counted_points": 0
           },
           {
@@ -9163,7 +9163,7 @@
           "player_id": 496,
           "team": "TOT",
           "position": 12,
-          "raw_points": 9,
+          "raw_points": 10,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
@@ -9173,7 +9173,7 @@
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
-          "bonus": 2
+          "bonus": 3
         },
         {
           "player": "Alysson",
@@ -9420,7 +9420,7 @@
           "player_id": 496,
           "team": "TOT",
           "position": 12,
-          "raw_points": 9,
+          "raw_points": 10,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
@@ -9430,7 +9430,7 @@
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
-          "bonus": 2
+          "bonus": 3
         },
         {
           "player": "Alysson",
