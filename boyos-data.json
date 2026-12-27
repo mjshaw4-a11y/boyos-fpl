@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-27T13:55:20.789Z",
+  "generated_at": "2026-12-27T14:00:38.975Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -364,7 +364,7 @@
       "team_h": 7,
       "team_a": 6,
       "kickoff_time": "2026-12-27T14:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "finished_provisional": false,
       "team_h_score": null,
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 28,
       "total_points": 904,
-      "overall_rank": 5102922,
+      "overall_rank": 5102923,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -645,6 +645,20 @@
           "counted_points": 1
         },
         {
+          "player": "Rudoni",
+          "team": "COV",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CHE",
+          "home": true,
+          "kickoff_time": "2026-12-27T14:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Enzo",
           "team": "MCI",
           "bench": false,
@@ -671,6 +685,20 @@
           "minutes": 90,
           "points": 2,
           "counted_points": 2
+        },
+        {
+          "player": "João Pedro",
+          "team": "CHE",
+          "bench": false,
+          "captain": true,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "COV",
+          "home": false,
+          "kickoff_time": "2026-12-27T14:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Haaland",
@@ -759,34 +787,6 @@
           "counted_points": 0
         },
         {
-          "player": "Rudoni",
-          "team": "COV",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CHE",
-          "home": true,
-          "kickoff_time": "2026-12-27T14:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "João Pedro",
-          "team": "CHE",
-          "bench": false,
-          "captain": true,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "COV",
-          "home": false,
-          "kickoff_time": "2026-12-27T14:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Konsa",
           "team": "ARS",
           "bench": true,
@@ -805,8 +805,8 @@
       "gameweek_points": 35,
       "bench_points": 9,
       "starters_played": 0,
-      "starters_playing_now": 7,
-      "starters_still_to_play": 4
+      "starters_playing_now": 9,
+      "starters_still_to_play": 2
     },
     "Manny": {
       "played": [],
@@ -866,6 +866,20 @@
           "minutes": 90,
           "points": 3,
           "counted_points": 3
+        },
+        {
+          "player": "Neto",
+          "team": "CHE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "COV",
+          "home": false,
+          "kickoff_time": "2026-12-27T14:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Szoboszlai",
@@ -1008,28 +1022,14 @@
           "minutes": 0,
           "points": 0,
           "counted_points": 0
-        },
-        {
-          "player": "Neto",
-          "team": "CHE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "COV",
-          "home": false,
-          "kickoff_time": "2026-12-27T14:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
         }
       ],
       "captain": "Haaland",
       "gameweek_points": 61,
       "bench_points": 14,
       "starters_played": 0,
-      "starters_playing_now": 9,
-      "starters_still_to_play": 2
+      "starters_playing_now": 10,
+      "starters_still_to_play": 1
     },
     "Ben": {
       "played": [],
@@ -1300,6 +1300,20 @@
           "counted_points": 0
         },
         {
+          "player": "Rogers",
+          "team": "CHE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "COV",
+          "home": false,
+          "kickoff_time": "2026-12-27T14:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Barnes",
           "team": "NEW",
           "bench": false,
@@ -1428,20 +1442,6 @@
           "counted_points": 0
         },
         {
-          "player": "Rogers",
-          "team": "CHE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "COV",
-          "home": false,
-          "kickoff_time": "2026-12-27T14:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Gibbs-White",
           "team": "NFO",
           "bench": false,
@@ -1474,8 +1474,8 @@
       "gameweek_points": 22,
       "bench_points": 8,
       "starters_played": 0,
-      "starters_playing_now": 8,
-      "starters_still_to_play": 3
+      "starters_playing_now": 9,
+      "starters_still_to_play": 2
     },
     "Curlo": {
       "played": [],
@@ -1521,6 +1521,20 @@
           "minutes": 90,
           "points": 3,
           "counted_points": 3
+        },
+        {
+          "player": "Rogers",
+          "team": "CHE",
+          "bench": false,
+          "captain": false,
+          "vice_captain": true,
+          "status": "playing",
+          "opponent": "COV",
+          "home": false,
+          "kickoff_time": "2026-12-27T14:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Wirtz",
@@ -1665,20 +1679,6 @@
           "counted_points": 0
         },
         {
-          "player": "Rogers",
-          "team": "CHE",
-          "bench": false,
-          "captain": false,
-          "vice_captain": true,
-          "status": "to_play",
-          "opponent": "COV",
-          "home": false,
-          "kickoff_time": "2026-12-27T14:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Konsa",
           "team": "ARS",
           "bench": true,
@@ -1697,8 +1697,8 @@
       "gameweek_points": 28,
       "bench_points": 9,
       "starters_played": 0,
-      "starters_playing_now": 7,
-      "starters_still_to_play": 4
+      "starters_playing_now": 8,
+      "starters_still_to_play": 3
     }
   },
   "league_insights": {
@@ -2404,6 +2404,20 @@
             "counted_points": 1
           },
           {
+            "player": "Rudoni",
+            "team": "COV",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CHE",
+            "home": true,
+            "kickoff_time": "2026-12-27T14:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Enzo",
             "team": "MCI",
             "bench": false,
@@ -2430,6 +2444,20 @@
             "minutes": 90,
             "points": 2,
             "counted_points": 2
+          },
+          {
+            "player": "João Pedro",
+            "team": "CHE",
+            "bench": false,
+            "captain": true,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "COV",
+            "home": false,
+            "kickoff_time": "2026-12-27T14:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Haaland",
@@ -2518,34 +2546,6 @@
             "counted_points": 0
           },
           {
-            "player": "Rudoni",
-            "team": "COV",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CHE",
-            "home": true,
-            "kickoff_time": "2026-12-27T14:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "João Pedro",
-            "team": "CHE",
-            "bench": false,
-            "captain": true,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "COV",
-            "home": false,
-            "kickoff_time": "2026-12-27T14:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Konsa",
             "team": "ARS",
             "bench": true,
@@ -2564,8 +2564,8 @@
         "gameweek_points": 35,
         "bench_points": 9,
         "starters_played": 0,
-        "starters_playing_now": 7,
-        "starters_still_to_play": 4
+        "starters_playing_now": 9,
+        "starters_still_to_play": 2
       },
       "transfers": [
         {
@@ -3967,6 +3967,20 @@
             "counted_points": 3
           },
           {
+            "player": "Neto",
+            "team": "CHE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "COV",
+            "home": false,
+            "kickoff_time": "2026-12-27T14:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Szoboszlai",
             "team": "LIV",
             "bench": false,
@@ -4107,28 +4121,14 @@
             "minutes": 0,
             "points": 0,
             "counted_points": 0
-          },
-          {
-            "player": "Neto",
-            "team": "CHE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "COV",
-            "home": false,
-            "kickoff_time": "2026-12-27T14:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
           }
         ],
         "captain": "Haaland",
         "gameweek_points": 61,
         "bench_points": 14,
         "starters_played": 0,
-        "starters_playing_now": 9,
-        "starters_still_to_play": 2
+        "starters_playing_now": 10,
+        "starters_still_to_play": 1
       },
       "transfers": [],
       "transfer_history": [
@@ -6536,6 +6536,20 @@
             "counted_points": 0
           },
           {
+            "player": "Rogers",
+            "team": "CHE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "COV",
+            "home": false,
+            "kickoff_time": "2026-12-27T14:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Barnes",
             "team": "NEW",
             "bench": false,
@@ -6664,20 +6678,6 @@
             "counted_points": 0
           },
           {
-            "player": "Rogers",
-            "team": "CHE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "COV",
-            "home": false,
-            "kickoff_time": "2026-12-27T14:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Gibbs-White",
             "team": "NFO",
             "bench": false,
@@ -6710,8 +6710,8 @@
         "gameweek_points": 22,
         "bench_points": 8,
         "starters_played": 0,
-        "starters_playing_now": 8,
-        "starters_still_to_play": 3
+        "starters_playing_now": 9,
+        "starters_still_to_play": 2
       },
       "transfers": [
         {
@@ -8100,7 +8100,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 904,
-      "overall_rank": 5102922,
+      "overall_rank": 5102923,
       "latest_gameweek": 17,
       "gameweek_points": 28,
       "transfer_cost": 0,
@@ -8162,6 +8162,20 @@
             "minutes": 90,
             "points": 3,
             "counted_points": 3
+          },
+          {
+            "player": "Rogers",
+            "team": "CHE",
+            "bench": false,
+            "captain": false,
+            "vice_captain": true,
+            "status": "playing",
+            "opponent": "COV",
+            "home": false,
+            "kickoff_time": "2026-12-27T14:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Wirtz",
@@ -8306,20 +8320,6 @@
             "counted_points": 0
           },
           {
-            "player": "Rogers",
-            "team": "CHE",
-            "bench": false,
-            "captain": false,
-            "vice_captain": true,
-            "status": "to_play",
-            "opponent": "COV",
-            "home": false,
-            "kickoff_time": "2026-12-27T14:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Konsa",
             "team": "ARS",
             "bench": true,
@@ -8338,8 +8338,8 @@
         "gameweek_points": 28,
         "bench_points": 9,
         "starters_played": 0,
-        "starters_playing_now": 7,
-        "starters_still_to_play": 4
+        "starters_playing_now": 8,
+        "starters_still_to_play": 3
       },
       "transfers": [],
       "transfer_history": [
