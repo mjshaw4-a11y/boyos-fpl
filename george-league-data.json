@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-27T14:45:45.681Z",
+  "generated_at": "2026-12-27T14:50:36.442Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 62,
       "total_points": 1074,
-      "overall_rank": 355927,
+      "overall_rank": 355933,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 35,
       "total_points": 1060,
-      "overall_rank": 542695,
+      "overall_rank": 542700,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 28,
       "total_points": 905,
-      "overall_rank": 5159485,
+      "overall_rank": 5159583,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -987,7 +987,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1074,
-      "overall_rank": 355927,
+      "overall_rank": 355933,
       "latest_gameweek": 17,
       "gameweek_points": 62,
       "transfer_cost": 0,
@@ -1926,7 +1926,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 43,
+          "minutes": 45,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2239,7 +2239,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1060,
-      "overall_rank": 542695,
+      "overall_rank": 542700,
       "latest_gameweek": 17,
       "gameweek_points": 35,
       "transfer_cost": 0,
@@ -2249,7 +2249,7 @@
         "player": "João Pedro",
         "raw_points": 8,
         "counted_points": 16,
-        "minutes": 43
+        "minutes": 45
       },
       "vice_captain": {
         "player": "De Cuyper",
@@ -2264,7 +2264,7 @@
           "in": "João Pedro",
           "in_id": 165,
           "in_points": 8,
-          "in_minutes": 43,
+          "in_minutes": 45,
           "out": "Evanilson",
           "out_id": 79,
           "out_points": 1,
@@ -2798,7 +2798,7 @@
           "in": "João Pedro",
           "in_id": 165,
           "in_points": 8,
-          "in_minutes": 43,
+          "in_minutes": 45,
           "out": "Evanilson",
           "out_id": 79,
           "out_points": 1,
@@ -3224,7 +3224,7 @@
             "in": "João Pedro",
             "in_id": 165,
             "in_points": 8,
-            "in_minutes": 43,
+            "in_minutes": 45,
             "out": "Evanilson",
             "out_id": 79,
             "out_points": 1,
@@ -3452,7 +3452,7 @@
           "gameweek": 17,
           "captain": "João Pedro",
           "captain_points": 8,
-          "captain_minutes": 43,
+          "captain_minutes": 45,
           "vice_captain": "De Cuyper",
           "vice_points": 10,
           "vice_minutes": 80,
@@ -3740,7 +3740,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 43,
+          "minutes": 45,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -4019,7 +4019,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 905,
-      "overall_rank": 5159485,
+      "overall_rank": 5159583,
       "latest_gameweek": 17,
       "gameweek_points": 28,
       "transfer_cost": 0,
@@ -4034,7 +4034,7 @@
       "vice_captain": {
         "player": "Rogers",
         "raw_points": 1,
-        "minutes": 43
+        "minutes": 45
       },
       "active_chip": null,
       "transfers": [],
@@ -5256,7 +5256,7 @@
           "captain_minutes": 19,
           "vice_captain": "Rogers",
           "vice_points": 1,
-          "vice_minutes": 43,
+          "vice_minutes": 45,
           "best_starting_player": "Haaland",
           "best_starting_points": 12,
           "captain_points_missed_vs_best_starter": 11,
@@ -5485,7 +5485,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 43,
+          "minutes": 45,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
