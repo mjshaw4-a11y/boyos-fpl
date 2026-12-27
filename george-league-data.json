@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-27T15:30:54.032Z",
+  "generated_at": "2026-12-27T15:35:20.793Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 35,
       "total_points": 1078,
-      "overall_rank": 396437,
+      "overall_rank": 388940,
       "previous_league_rank": 2,
       "rank_change": 1
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 62,
       "total_points": 1076,
-      "overall_rank": 409175,
+      "overall_rank": 409116,
       "previous_league_rank": 1,
       "rank_change": -1
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 28,
       "total_points": 910,
-      "overall_rank": 5181987,
+      "overall_rank": 5181915,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -987,7 +987,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1078,
-      "overall_rank": 396437,
+      "overall_rank": 388940,
       "latest_gameweek": 17,
       "gameweek_points": 35,
       "transfer_cost": 0,
@@ -2753,7 +2753,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1076,
-      "overall_rank": 409175,
+      "overall_rank": 409116,
       "latest_gameweek": 17,
       "gameweek_points": 62,
       "transfer_cost": 0,
@@ -3692,7 +3692,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 71,
+          "minutes": 76,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -4005,7 +4005,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 910,
-      "overall_rank": 5181987,
+      "overall_rank": 5181915,
       "latest_gameweek": 17,
       "gameweek_points": 28,
       "transfer_cost": 0,
@@ -4020,7 +4020,7 @@
       "vice_captain": {
         "player": "Rogers",
         "raw_points": 6,
-        "minutes": 71
+        "minutes": 76
       },
       "active_chip": null,
       "transfers": [],
@@ -5242,7 +5242,7 @@
           "captain_minutes": 19,
           "vice_captain": "Rogers",
           "vice_points": 6,
-          "vice_minutes": 71,
+          "vice_minutes": 76,
           "best_starting_player": "Haaland",
           "best_starting_points": 12,
           "captain_points_missed_vs_best_starter": 11,
@@ -5471,7 +5471,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 71,
+          "minutes": 76,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 1,
