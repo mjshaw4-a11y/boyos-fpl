@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-27T14:40:24.174Z",
+  "generated_at": "2026-12-27T14:45:45.253Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 61,
       "total_points": 1000,
-      "overall_rank": 1911622,
+      "overall_rank": 1911621,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 49,
       "total_points": 984,
-      "overall_rank": 2414195,
+      "overall_rank": 2414194,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -566,7 +566,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 22,
       "total_points": 954,
-      "overall_rank": 3445419,
+      "overall_rank": 3445418,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 28,
       "total_points": 905,
-      "overall_rank": 5159486,
+      "overall_rank": 5159485,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -696,7 +696,7 @@
           "opponent": "COV",
           "home": false,
           "kickoff_time": "2026-12-27T14:00:00Z",
-          "minutes": 39,
+          "minutes": 43,
           "points": 8,
           "counted_points": 16
         },
@@ -877,7 +877,7 @@
           "opponent": "COV",
           "home": false,
           "kickoff_time": "2026-12-27T14:00:00Z",
-          "minutes": 39,
+          "minutes": 43,
           "points": 1,
           "counted_points": 1
         },
@@ -1309,7 +1309,7 @@
           "opponent": "COV",
           "home": false,
           "kickoff_time": "2026-12-27T14:00:00Z",
-          "minutes": 39,
+          "minutes": 43,
           "points": 1,
           "counted_points": 1
         },
@@ -1532,7 +1532,7 @@
           "opponent": "COV",
           "home": false,
           "kickoff_time": "2026-12-27T14:00:00Z",
-          "minutes": 39,
+          "minutes": 43,
           "points": 1,
           "counted_points": 1
         },
@@ -2336,7 +2336,7 @@
         "player": "João Pedro",
         "raw_points": 8,
         "counted_points": 16,
-        "minutes": 39
+        "minutes": 43
       },
       "vice_captain": {
         "player": "De Cuyper",
@@ -2455,7 +2455,7 @@
             "opponent": "COV",
             "home": false,
             "kickoff_time": "2026-12-27T14:00:00Z",
-            "minutes": 39,
+            "minutes": 43,
             "points": 8,
             "counted_points": 16
           },
@@ -2574,7 +2574,7 @@
           "in": "João Pedro",
           "in_id": 165,
           "in_points": 8,
-          "in_minutes": 39,
+          "in_minutes": 43,
           "out": "Evanilson",
           "out_id": 79,
           "out_points": 1,
@@ -3108,7 +3108,7 @@
           "in": "João Pedro",
           "in_id": 165,
           "in_points": 8,
-          "in_minutes": 39,
+          "in_minutes": 43,
           "out": "Evanilson",
           "out_id": 79,
           "out_points": 1,
@@ -3323,7 +3323,7 @@
           "gameweek": 17,
           "captain": "João Pedro",
           "captain_points": 8,
-          "captain_minutes": 39,
+          "captain_minutes": 43,
           "vice_captain": "De Cuyper",
           "vice_points": 10,
           "best_starting_player": "Haaland",
@@ -3610,7 +3610,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 39,
+          "minutes": 43,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -3889,7 +3889,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 1000,
-      "overall_rank": 1911622,
+      "overall_rank": 1911621,
       "latest_gameweek": 17,
       "gameweek_points": 61,
       "transfer_cost": 0,
@@ -3976,7 +3976,7 @@
             "opponent": "COV",
             "home": false,
             "kickoff_time": "2026-12-27T14:00:00Z",
-            "minutes": 39,
+            "minutes": 43,
             "points": 1,
             "counted_points": 1
           },
@@ -4964,7 +4964,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 39,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5311,7 +5311,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 984,
-      "overall_rank": 2414195,
+      "overall_rank": 2414194,
       "latest_gameweek": 17,
       "gameweek_points": 49,
       "transfer_cost": 0,
@@ -6472,7 +6472,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 954,
-      "overall_rank": 3445419,
+      "overall_rank": 3445418,
       "latest_gameweek": 17,
       "gameweek_points": 22,
       "transfer_cost": 0,
@@ -6545,7 +6545,7 @@
             "opponent": "COV",
             "home": false,
             "kickoff_time": "2026-12-27T14:00:00Z",
-            "minutes": 39,
+            "minutes": 43,
             "points": 1,
             "counted_points": 1
           },
@@ -6804,7 +6804,7 @@
           "in": "Rogers",
           "in_id": 40,
           "in_points": 1,
-          "in_minutes": 39,
+          "in_minutes": 43,
           "out": "Rudoni",
           "out_id": 183,
           "out_points": 0,
@@ -7282,7 +7282,7 @@
           "in": "Rogers",
           "in_id": 40,
           "in_points": 1,
-          "in_minutes": 39,
+          "in_minutes": 43,
           "out": "Rudoni",
           "out_id": 183,
           "out_points": 0,
@@ -7736,7 +7736,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 39,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8100,7 +8100,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 905,
-      "overall_rank": 5159486,
+      "overall_rank": 5159485,
       "latest_gameweek": 17,
       "gameweek_points": 28,
       "transfer_cost": 0,
@@ -8115,7 +8115,7 @@
       "vice_captain": {
         "player": "Rogers",
         "raw_points": 1,
-        "minutes": 39
+        "minutes": 43
       },
       "active_chip": null,
       "live_summary": {
@@ -8173,7 +8173,7 @@
             "opponent": "COV",
             "home": false,
             "kickoff_time": "2026-12-27T14:00:00Z",
-            "minutes": 39,
+            "minutes": 43,
             "points": 1,
             "counted_points": 1
           },
@@ -9341,7 +9341,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 39,
+          "minutes": 43,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
