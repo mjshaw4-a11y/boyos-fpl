@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-27T16:25:21.695Z",
+  "generated_at": "2026-12-27T16:30:34.195Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -376,7 +376,7 @@
       "team_h": 16,
       "team_a": 18,
       "kickoff_time": "2026-12-27T16:30:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "finished_provisional": false,
       "team_h_score": null,
@@ -566,7 +566,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 22,
       "total_points": 958,
-      "overall_rank": 3472952,
+      "overall_rank": 3472951,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 28,
       "total_points": 909,
-      "overall_rank": 5194050,
+      "overall_rank": 5194046,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -629,6 +629,20 @@
           "minutes": 80,
           "points": 10,
           "counted_points": 10
+        },
+        {
+          "player": "Gibbs-White",
+          "team": "NFO",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": false,
+          "kickoff_time": "2026-12-27T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Wirtz",
@@ -773,20 +787,6 @@
           "counted_points": 0
         },
         {
-          "player": "Gibbs-White",
-          "team": "NFO",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": false,
-          "kickoff_time": "2026-12-27T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Konsa",
           "team": "ARS",
           "bench": true,
@@ -805,8 +805,8 @@
       "gameweek_points": 35,
       "bench_points": 9,
       "starters_played": 0,
-      "starters_playing_now": 9,
-      "starters_still_to_play": 2
+      "starters_playing_now": 10,
+      "starters_still_to_play": 1
     },
     "Manny": {
       "played": [],
@@ -1077,6 +1077,20 @@
           "counted_points": 10
         },
         {
+          "player": "Cunha",
+          "team": "MUN",
+          "bench": false,
+          "captain": true,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "NFO",
+          "home": true,
+          "kickoff_time": "2026-12-27T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Groß",
           "team": "BHA",
           "bench": false,
@@ -1219,20 +1233,6 @@
           "counted_points": 0
         },
         {
-          "player": "Cunha",
-          "team": "MUN",
-          "bench": false,
-          "captain": true,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "NFO",
-          "home": true,
-          "kickoff_time": "2026-12-27T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Ødegaard",
           "team": "ARS",
           "bench": false,
@@ -1251,8 +1251,8 @@
       "gameweek_points": 49,
       "bench_points": 8,
       "starters_played": 0,
-      "starters_playing_now": 8,
-      "starters_still_to_play": 3
+      "starters_playing_now": 9,
+      "starters_still_to_play": 2
     },
     "Dave": {
       "played": [],
@@ -1340,6 +1340,20 @@
           "minutes": 90,
           "points": 3,
           "counted_points": 3
+        },
+        {
+          "player": "Gibbs-White",
+          "team": "NFO",
+          "bench": false,
+          "captain": true,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": false,
+          "kickoff_time": "2026-12-27T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Wirtz",
@@ -1442,20 +1456,6 @@
           "counted_points": 0
         },
         {
-          "player": "Gibbs-White",
-          "team": "NFO",
-          "bench": false,
-          "captain": true,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": false,
-          "kickoff_time": "2026-12-27T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Calafiori",
           "team": "ARS",
           "bench": true,
@@ -1474,8 +1474,8 @@
       "gameweek_points": 22,
       "bench_points": 8,
       "starters_played": 0,
-      "starters_playing_now": 9,
-      "starters_still_to_play": 2
+      "starters_playing_now": 10,
+      "starters_still_to_play": 1
     },
     "Curlo": {
       "played": [],
@@ -1493,6 +1493,20 @@
           "minutes": 90,
           "points": 7,
           "counted_points": 7
+        },
+        {
+          "player": "N.Williams",
+          "team": "NFO",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": false,
+          "kickoff_time": "2026-12-27T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Muharemović",
@@ -1651,20 +1665,6 @@
           "counted_points": 0
         },
         {
-          "player": "N.Williams",
-          "team": "NFO",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": false,
-          "kickoff_time": "2026-12-27T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Ødegaard",
           "team": "ARS",
           "bench": false,
@@ -1697,8 +1697,8 @@
       "gameweek_points": 28,
       "bench_points": 9,
       "starters_played": 0,
-      "starters_playing_now": 8,
-      "starters_still_to_play": 3
+      "starters_playing_now": 9,
+      "starters_still_to_play": 2
     }
   },
   "league_insights": {
@@ -2390,6 +2390,20 @@
             "counted_points": 10
           },
           {
+            "player": "Gibbs-White",
+            "team": "NFO",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": false,
+            "kickoff_time": "2026-12-27T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Wirtz",
             "team": "LIV",
             "bench": false,
@@ -2532,20 +2546,6 @@
             "counted_points": 0
           },
           {
-            "player": "Gibbs-White",
-            "team": "NFO",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": false,
-            "kickoff_time": "2026-12-27T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Konsa",
             "team": "ARS",
             "bench": true,
@@ -2564,8 +2564,8 @@
         "gameweek_points": 35,
         "bench_points": 9,
         "starters_played": 0,
-        "starters_playing_now": 9,
-        "starters_still_to_play": 2
+        "starters_playing_now": 10,
+        "starters_still_to_play": 1
       },
       "transfers": [
         {
@@ -5375,6 +5375,20 @@
             "counted_points": 10
           },
           {
+            "player": "Cunha",
+            "team": "MUN",
+            "bench": false,
+            "captain": true,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "NFO",
+            "home": true,
+            "kickoff_time": "2026-12-27T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Groß",
             "team": "BHA",
             "bench": false,
@@ -5517,20 +5531,6 @@
             "counted_points": 0
           },
           {
-            "player": "Cunha",
-            "team": "MUN",
-            "bench": false,
-            "captain": true,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "NFO",
-            "home": true,
-            "kickoff_time": "2026-12-27T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Ødegaard",
             "team": "ARS",
             "bench": false,
@@ -5549,8 +5549,8 @@
         "gameweek_points": 49,
         "bench_points": 8,
         "starters_played": 0,
-        "starters_playing_now": 8,
-        "starters_still_to_play": 3
+        "starters_playing_now": 9,
+        "starters_still_to_play": 2
       },
       "transfers": [],
       "transfer_history": [
@@ -6472,7 +6472,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 958,
-      "overall_rank": 3472952,
+      "overall_rank": 3472951,
       "latest_gameweek": 17,
       "gameweek_points": 22,
       "transfer_cost": 0,
@@ -6578,6 +6578,20 @@
             "counted_points": 3
           },
           {
+            "player": "Gibbs-White",
+            "team": "NFO",
+            "bench": false,
+            "captain": true,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": false,
+            "kickoff_time": "2026-12-27T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Wirtz",
             "team": "LIV",
             "bench": false,
@@ -6678,20 +6692,6 @@
             "counted_points": 0
           },
           {
-            "player": "Gibbs-White",
-            "team": "NFO",
-            "bench": false,
-            "captain": true,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": false,
-            "kickoff_time": "2026-12-27T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Calafiori",
             "team": "ARS",
             "bench": true,
@@ -6710,8 +6710,8 @@
         "gameweek_points": 22,
         "bench_points": 8,
         "starters_played": 0,
-        "starters_playing_now": 9,
-        "starters_still_to_play": 2
+        "starters_playing_now": 10,
+        "starters_still_to_play": 1
       },
       "transfers": [
         {
@@ -8100,7 +8100,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 909,
-      "overall_rank": 5194050,
+      "overall_rank": 5194046,
       "latest_gameweek": 17,
       "gameweek_points": 28,
       "transfer_cost": 0,
@@ -8134,6 +8134,20 @@
             "minutes": 90,
             "points": 7,
             "counted_points": 7
+          },
+          {
+            "player": "N.Williams",
+            "team": "NFO",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": false,
+            "kickoff_time": "2026-12-27T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Muharemović",
@@ -8292,20 +8306,6 @@
             "counted_points": 0
           },
           {
-            "player": "N.Williams",
-            "team": "NFO",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": false,
-            "kickoff_time": "2026-12-27T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Ødegaard",
             "team": "ARS",
             "bench": false,
@@ -8338,8 +8338,8 @@
         "gameweek_points": 28,
         "bench_points": 9,
         "starters_played": 0,
-        "starters_playing_now": 8,
-        "starters_still_to_play": 3
+        "starters_playing_now": 9,
+        "starters_still_to_play": 2
       },
       "transfers": [],
       "transfer_history": [
