@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-27T16:30:34.195Z",
+  "generated_at": "2026-12-27T16:35:19.473Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -379,8 +379,8 @@
       "started": true,
       "finished": false,
       "finished_provisional": false,
-      "team_h_score": null,
-      "team_a_score": null
+      "team_h_score": 0,
+      "team_a_score": 0
     },
     {
       "id": 163,
@@ -526,8 +526,8 @@
       "gameweek_points": 35,
       "transfer_cost": 0,
       "net_gameweek_points": 35,
-      "total_points": 1078,
-      "overall_rank": 380437,
+      "total_points": 1079,
+      "overall_rank": 373712,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 61,
       "total_points": 1001,
-      "overall_rank": 2034349,
+      "overall_rank": 2047548,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 49,
       "total_points": 984,
-      "overall_rank": 2574976,
+      "overall_rank": 2589759,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -565,8 +565,8 @@
       "gameweek_points": 22,
       "transfer_cost": 0,
       "net_gameweek_points": 22,
-      "total_points": 958,
-      "overall_rank": 3472951,
+      "total_points": 960,
+      "overall_rank": 3418664,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 28,
       "total_points": 909,
-      "overall_rank": 5194046,
+      "overall_rank": 5214060,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -640,9 +640,9 @@
           "opponent": "MUN",
           "home": false,
           "kickoff_time": "2026-12-27T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Wirtz",
@@ -1351,9 +1351,9 @@
           "opponent": "MUN",
           "home": false,
           "kickoff_time": "2026-12-27T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 2,
+          "points": 1,
+          "counted_points": 2
         },
         {
           "player": "Wirtz",
@@ -1831,7 +1831,7 @@
       },
       {
         "name": "Dave",
-        "value": 45.5
+        "value": 46
       }
     ],
     "captain_regret": [
@@ -1841,7 +1841,7 @@
       },
       {
         "name": "Dave",
-        "value": 108
+        "value": 107
       },
       {
         "name": "Manny",
@@ -2325,8 +2325,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 1078,
-      "overall_rank": 380437,
+      "total_points": 1079,
+      "overall_rank": 373712,
       "latest_gameweek": 17,
       "gameweek_points": 35,
       "transfer_cost": 0,
@@ -2399,9 +2399,9 @@
             "opponent": "MUN",
             "home": false,
             "kickoff_time": "2026-12-27T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Wirtz",
@@ -3519,13 +3519,13 @@
           "player_id": 480,
           "team": "NFO",
           "position": 5,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3889,7 +3889,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 1001,
-      "overall_rank": 2034349,
+      "overall_rank": 2047548,
       "latest_gameweek": 17,
       "gameweek_points": 61,
       "transfer_cost": 0,
@@ -5311,7 +5311,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 984,
-      "overall_rank": 2574976,
+      "overall_rank": 2589759,
       "latest_gameweek": 17,
       "gameweek_points": 49,
       "transfer_cost": 0,
@@ -6471,8 +6471,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 958,
-      "overall_rank": 3472951,
+      "total_points": 960,
+      "overall_rank": 3418664,
       "latest_gameweek": 17,
       "gameweek_points": 22,
       "transfer_cost": 0,
@@ -6480,9 +6480,9 @@
       "points_on_bench": 8,
       "captain": {
         "player": "Gibbs-White",
-        "raw_points": 0,
-        "counted_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "counted_points": 2,
+        "minutes": 2
       },
       "vice_captain": {
         "player": "Barnes",
@@ -6587,9 +6587,9 @@
             "opponent": "MUN",
             "home": false,
             "kickoff_time": "2026-12-27T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 2,
+            "points": 1,
+            "counted_points": 2
           },
           {
             "player": "Wirtz",
@@ -6789,13 +6789,13 @@
           "chip": "freehit",
           "in": "Gibbs-White",
           "in_id": 480,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 2,
           "out": "Tavernier",
           "out_id": 68,
           "out_points": 2,
           "out_minutes": 90,
-          "gross_pl": -2,
+          "gross_pl": -1,
           "time": "2026-12-24T14:13:38.080649Z"
         },
         {
@@ -7267,13 +7267,13 @@
           "chip": "freehit",
           "in": "Gibbs-White",
           "in_id": 480,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 2,
           "out": "Tavernier",
           "out_id": 68,
           "out_points": 2,
           "out_minutes": 90,
-          "gross_pl": -2,
+          "gross_pl": -1,
           "time": "2026-12-24T14:13:38.080649Z"
         },
         {
@@ -7337,9 +7337,9 @@
         "total_transfers": 34,
         "normal_transfers": 13,
         "hit_cost": 8,
-        "gross_player_points_all": 25,
+        "gross_player_points_all": 26,
         "gross_player_points_normal": 45,
-        "net_pl_all": 17,
+        "net_pl_all": 18,
         "net_pl_normal": 37
       },
       "captain_history": [
@@ -7538,13 +7538,13 @@
         {
           "gameweek": 17,
           "captain": "Gibbs-White",
-          "captain_points": 0,
-          "captain_minutes": 0,
+          "captain_points": 1,
+          "captain_minutes": 2,
           "vice_captain": "Barnes",
           "vice_points": 2,
           "best_starting_player": "De Cuyper",
           "best_starting_points": 10,
-          "captain_points_missed_vs_best_starter": 10,
+          "captain_points_missed_vs_best_starter": 9,
           "chip": "freehit"
         }
       ],
@@ -7565,9 +7565,9 @@
         },
         "total_bench_points": 224,
         "average_bench_points": 13.2,
-        "captain_raw_points": 90,
-        "captain_efficiency_pct_vs_best_starter": 45.5,
-        "captain_points_missed_vs_best_starter": 108,
+        "captain_raw_points": 91,
+        "captain_efficiency_pct_vs_best_starter": 46,
+        "captain_points_missed_vs_best_starter": 107,
         "chips_used": [
           {
             "name": "3xc",
@@ -7781,13 +7781,13 @@
           "player_id": 480,
           "team": "NFO",
           "position": 8,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 2,
-          "counted_points": 0,
+          "counted_points": 2,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 2,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8100,7 +8100,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 909,
-      "overall_rank": 5194046,
+      "overall_rank": 5214060,
       "latest_gameweek": 17,
       "gameweek_points": 28,
       "transfer_cost": 0,
