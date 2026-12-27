@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-27T15:40:27.954Z",
+  "generated_at": "2026-12-27T15:45:24.154Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 61,
       "total_points": 1001,
-      "overall_rank": 2034271,
+      "overall_rank": 2034270,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -566,7 +566,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 22,
       "total_points": 958,
-      "overall_rank": 3472770,
+      "overall_rank": 3472771,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -877,7 +877,7 @@
           "opponent": "COV",
           "home": false,
           "kickoff_time": "2026-12-27T14:00:00Z",
-          "minutes": 82,
+          "minutes": 86,
           "points": 2,
           "counted_points": 2
         },
@@ -1309,7 +1309,7 @@
           "opponent": "COV",
           "home": false,
           "kickoff_time": "2026-12-27T14:00:00Z",
-          "minutes": 82,
+          "minutes": 86,
           "points": 5,
           "counted_points": 5
         },
@@ -1532,7 +1532,7 @@
           "opponent": "COV",
           "home": false,
           "kickoff_time": "2026-12-27T14:00:00Z",
-          "minutes": 82,
+          "minutes": 86,
           "points": 5,
           "counted_points": 5
         },
@@ -3889,7 +3889,7 @@
       "entry_id": 2368930,
       "team_name": "The Regent",
       "total_points": 1001,
-      "overall_rank": 2034271,
+      "overall_rank": 2034270,
       "latest_gameweek": 17,
       "gameweek_points": 61,
       "transfer_cost": 0,
@@ -3976,7 +3976,7 @@
             "opponent": "COV",
             "home": false,
             "kickoff_time": "2026-12-27T14:00:00Z",
-            "minutes": 82,
+            "minutes": 86,
             "points": 2,
             "counted_points": 2
           },
@@ -4964,7 +4964,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 82,
+          "minutes": 86,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6472,7 +6472,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 958,
-      "overall_rank": 3472770,
+      "overall_rank": 3472771,
       "latest_gameweek": 17,
       "gameweek_points": 22,
       "transfer_cost": 0,
@@ -6545,7 +6545,7 @@
             "opponent": "COV",
             "home": false,
             "kickoff_time": "2026-12-27T14:00:00Z",
-            "minutes": 82,
+            "minutes": 86,
             "points": 5,
             "counted_points": 5
           },
@@ -6804,7 +6804,7 @@
           "in": "Rogers",
           "in_id": 40,
           "in_points": 5,
-          "in_minutes": 82,
+          "in_minutes": 86,
           "out": "Rudoni",
           "out_id": 183,
           "out_points": 0,
@@ -7282,7 +7282,7 @@
           "in": "Rogers",
           "in_id": 40,
           "in_points": 5,
-          "in_minutes": 82,
+          "in_minutes": 86,
           "out": "Rudoni",
           "out_id": 183,
           "out_points": 0,
@@ -7736,7 +7736,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 82,
+          "minutes": 86,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
@@ -8115,7 +8115,7 @@
       "vice_captain": {
         "player": "Rogers",
         "raw_points": 5,
-        "minutes": 82
+        "minutes": 86
       },
       "active_chip": null,
       "live_summary": {
@@ -8173,7 +8173,7 @@
             "opponent": "COV",
             "home": false,
             "kickoff_time": "2026-12-27T14:00:00Z",
-            "minutes": 82,
+            "minutes": 86,
             "points": 5,
             "counted_points": 5
           },
@@ -9341,7 +9341,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 82,
+          "minutes": 86,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,

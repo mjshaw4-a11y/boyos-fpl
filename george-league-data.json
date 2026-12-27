@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-27T15:40:28.514Z",
+  "generated_at": "2026-12-27T15:45:24.723Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -3692,7 +3692,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 82,
+          "minutes": 86,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4020,7 +4020,7 @@
       "vice_captain": {
         "player": "Rogers",
         "raw_points": 5,
-        "minutes": 82
+        "minutes": 86
       },
       "active_chip": null,
       "transfers": [],
@@ -5242,7 +5242,7 @@
           "captain_minutes": 19,
           "vice_captain": "Rogers",
           "vice_points": 5,
-          "vice_minutes": 82,
+          "vice_minutes": 86,
           "best_starting_player": "Haaland",
           "best_starting_points": 12,
           "captain_points_missed_vs_best_starter": 11,
@@ -5471,7 +5471,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 82,
+          "minutes": 86,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
