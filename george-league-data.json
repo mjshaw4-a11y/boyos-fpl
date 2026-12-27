@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-27T14:05:22.769Z",
+  "generated_at": "2026-12-27T14:10:29.015Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -368,7 +368,7 @@
       "finished": false,
       "finished_provisional": false,
       "team_h_score": 0,
-      "team_a_score": 0
+      "team_a_score": 1
     },
     {
       "id": 168,
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 62,
       "total_points": 1074,
-      "overall_rank": 337674,
+      "overall_rank": 347570,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 28,
       "total_points": 905,
-      "overall_rank": 5103101,
+      "overall_rank": 5135258,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -590,7 +590,7 @@
     "transfer_pnl_normal": [
       {
         "name": "Joe",
-        "value": 32
+        "value": 36
       },
       {
         "name": "Curlo",
@@ -636,7 +636,7 @@
       },
       {
         "name": "Joe",
-        "value": 47.9
+        "value": 49.8
       },
       {
         "name": "Curlo",
@@ -646,7 +646,7 @@
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 112
+        "value": 108
       },
       {
         "name": "Curlo",
@@ -987,7 +987,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1074,
-      "overall_rank": 337674,
+      "overall_rank": 347570,
       "latest_gameweek": 17,
       "gameweek_points": 62,
       "transfer_cost": 0,
@@ -1926,7 +1926,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2247,9 +2247,9 @@
       "points_on_bench": 9,
       "captain": {
         "player": "João Pedro",
-        "raw_points": 1,
-        "counted_points": 2,
-        "minutes": 4
+        "raw_points": 5,
+        "counted_points": 10,
+        "minutes": 8
       },
       "vice_captain": {
         "player": "De Cuyper",
@@ -2263,13 +2263,13 @@
           "chip": null,
           "in": "João Pedro",
           "in_id": 165,
-          "in_points": 1,
-          "in_minutes": 4,
+          "in_points": 5,
+          "in_minutes": 8,
           "out": "Evanilson",
           "out_id": 79,
           "out_points": 1,
           "out_minutes": 27,
-          "gross_pl": 0,
+          "gross_pl": 4,
           "time": "2026-12-24T22:18:45.259259Z"
         }
       ],
@@ -2797,13 +2797,13 @@
           "chip": null,
           "in": "João Pedro",
           "in_id": 165,
-          "in_points": 1,
-          "in_minutes": 4,
+          "in_points": 5,
+          "in_minutes": 8,
           "out": "Evanilson",
           "out_id": 79,
           "out_points": 1,
           "out_minutes": 27,
-          "gross_pl": 0,
+          "gross_pl": 4,
           "time": "2026-12-24T22:18:45.259259Z"
         }
       ],
@@ -3143,23 +3143,23 @@
             "count": 1,
             "chip": null,
             "transfer_cost": 0,
-            "gross_pl": 0,
-            "net_pl": 0,
+            "gross_pl": 4,
+            "net_pl": 4,
             "transfers": [
               {
                 "in": "João Pedro",
                 "out": "Evanilson",
-                "gross_pl": 0
+                "gross_pl": 4
               }
             ]
           }
         ],
-        "gross_player_points_all": 59,
-        "gross_player_points_normal": 32,
+        "gross_player_points_all": 63,
+        "gross_player_points_normal": 36,
         "hit_cost": 0,
         "hit_count_equivalent": 0,
-        "net_pl_all": 59,
-        "net_pl_normal": 32,
+        "net_pl_all": 63,
+        "net_pl_normal": 36,
         "best_normal_transfer": {
           "gameweek": 10,
           "chip": null,
@@ -3223,21 +3223,21 @@
             "chip": null,
             "in": "João Pedro",
             "in_id": 165,
-            "in_points": 1,
-            "in_minutes": 4,
+            "in_points": 5,
+            "in_minutes": 8,
             "out": "Evanilson",
             "out_id": 79,
             "out_points": 1,
             "out_minutes": 27,
-            "gross_pl": 0,
+            "gross_pl": 4,
             "time": "2026-12-24T22:18:45.259259Z"
           }
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 59,
+        "gross_player_points": 63,
         "hit_cost": 0,
-        "net": 59
+        "net": 63
       },
       "captain_history": [
         {
@@ -3451,14 +3451,14 @@
         {
           "gameweek": 17,
           "captain": "João Pedro",
-          "captain_points": 1,
-          "captain_minutes": 4,
+          "captain_points": 5,
+          "captain_minutes": 8,
           "vice_captain": "De Cuyper",
           "vice_points": 10,
           "vice_minutes": 80,
           "best_starting_player": "Haaland",
           "best_starting_points": 12,
-          "captain_points_missed_vs_best_starter": 11,
+          "captain_points_missed_vs_best_starter": 7,
           "chip": null
         }
       ],
@@ -3479,9 +3479,9 @@
         },
         "total_bench_points": 158,
         "average_bench_points": 9.3,
-        "captain_raw_points": 103,
-        "captain_efficiency_pct_vs_best_starter": 47.9,
-        "captain_points_missed_vs_best_starter": 112,
+        "captain_raw_points": 107,
+        "captain_efficiency_pct_vs_best_starter": 49.8,
+        "captain_points_missed_vs_best_starter": 108,
         "chips_used": [
           {
             "name": "3xc",
@@ -3734,14 +3734,14 @@
           "team": "CHE",
           "player_id": 165,
           "position": 10,
-          "raw_points": 1,
+          "raw_points": 5,
           "multiplier": 2,
-          "counted_points": 2,
+          "counted_points": 10,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
-          "goals": 0,
+          "minutes": 8,
+          "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
           "bonus": 0
@@ -4019,7 +4019,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 905,
-      "overall_rank": 5103101,
+      "overall_rank": 5135258,
       "latest_gameweek": 17,
       "gameweek_points": 28,
       "transfer_cost": 0,
@@ -4034,7 +4034,7 @@
       "vice_captain": {
         "player": "Rogers",
         "raw_points": 1,
-        "minutes": 4
+        "minutes": 8
       },
       "active_chip": null,
       "transfers": [],
@@ -5256,7 +5256,7 @@
           "captain_minutes": 19,
           "vice_captain": "Rogers",
           "vice_points": 1,
-          "vice_minutes": 4,
+          "vice_minutes": 8,
           "best_starting_player": "Haaland",
           "best_starting_points": 12,
           "captain_points_missed_vs_best_starter": 11,
@@ -5485,7 +5485,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
