@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-27T18:55:23.018Z",
+  "generated_at": "2026-12-27T19:00:38.312Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -388,7 +388,7 @@
       "team_h": 8,
       "team_a": 1,
       "kickoff_time": "2026-12-27T19:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "finished_provisional": false,
       "team_h_score": null,
@@ -631,6 +631,20 @@
           "counted_points": 10
         },
         {
+          "player": "Calafiori",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CRY",
+          "home": false,
+          "kickoff_time": "2026-12-27T19:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Gibbs-White",
           "team": "NFO",
           "bench": false,
@@ -743,6 +757,20 @@
           "counted_points": 0
         },
         {
+          "player": "Konsa",
+          "team": "ARS",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CRY",
+          "home": false,
+          "kickoff_time": "2026-12-27T19:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Kroupi.Jr",
           "team": "BOU",
           "bench": true,
@@ -771,42 +799,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Calafiori",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CRY",
-          "home": false,
-          "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Konsa",
-          "team": "ARS",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CRY",
-          "home": false,
-          "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "João Pedro",
       "gameweek_points": 35,
       "bench_points": 9,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Manny": {
       "played": [],
@@ -838,6 +837,20 @@
           "minutes": 90,
           "points": 6,
           "counted_points": 6
+        },
+        {
+          "player": "Gabriel",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CRY",
+          "home": false,
+          "kickoff_time": "2026-12-27T19:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Ajer",
@@ -1008,28 +1021,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Gabriel",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CRY",
-          "home": false,
-          "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Haaland",
       "gameweek_points": 61,
       "bench_points": 14,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Ben": {
       "played": [],
@@ -1077,6 +1075,20 @@
           "counted_points": 10
         },
         {
+          "player": "Konsa",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CRY",
+          "home": false,
+          "kickoff_time": "2026-12-27T19:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Cunha",
           "team": "MUN",
           "bench": false,
@@ -1086,6 +1098,20 @@
           "opponent": "NFO",
           "home": true,
           "kickoff_time": "2026-12-27T16:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "Ødegaard",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CRY",
+          "home": false,
+          "kickoff_time": "2026-12-27T19:00:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -1217,42 +1243,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Konsa",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CRY",
-          "home": false,
-          "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Ødegaard",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CRY",
-          "home": false,
-          "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Cunha",
       "gameweek_points": 49,
       "bench_points": 8,
       "starters_played": 0,
-      "starters_playing_now": 9,
-      "starters_still_to_play": 2
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Dave": {
       "played": [],
@@ -1296,6 +1293,20 @@
           "home": true,
           "kickoff_time": "2026-12-26T15:00:00Z",
           "minutes": 90,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "Gabriel",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CRY",
+          "home": false,
+          "kickoff_time": "2026-12-27T19:00:00Z",
+          "minutes": 0,
           "points": 0,
           "counted_points": 0
         },
@@ -1412,6 +1423,20 @@
           "counted_points": 0
         },
         {
+          "player": "Calafiori",
+          "team": "ARS",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CRY",
+          "home": false,
+          "kickoff_time": "2026-12-27T19:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Calvert-Lewin",
           "team": "LEE",
           "bench": true,
@@ -1440,42 +1465,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Gabriel",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CRY",
-          "home": false,
-          "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Calafiori",
-          "team": "ARS",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CRY",
-          "home": false,
-          "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Gibbs-White",
       "gameweek_points": 22,
       "bench_points": 8,
       "starters_played": 0,
-      "starters_playing_now": 10,
-      "starters_still_to_play": 1
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     },
     "Curlo": {
       "played": [],
@@ -1493,6 +1489,20 @@
           "minutes": 90,
           "points": 7,
           "counted_points": 7
+        },
+        {
+          "player": "Calafiori",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CRY",
+          "home": false,
+          "kickoff_time": "2026-12-27T19:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "N.Williams",
@@ -1535,6 +1545,20 @@
           "minutes": 90,
           "points": 3,
           "counted_points": 3
+        },
+        {
+          "player": "Ødegaard",
+          "team": "ARS",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CRY",
+          "home": false,
+          "kickoff_time": "2026-12-27T19:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Rogers",
@@ -1635,6 +1659,20 @@
           "counted_points": 0
         },
         {
+          "player": "Konsa",
+          "team": "ARS",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "CRY",
+          "home": false,
+          "kickoff_time": "2026-12-27T19:00:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Robinson",
           "team": "FUL",
           "bench": true,
@@ -1649,56 +1687,13 @@
           "counted_points": 0
         }
       ],
-      "still_to_play": [
-        {
-          "player": "Calafiori",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CRY",
-          "home": false,
-          "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Ødegaard",
-          "team": "ARS",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CRY",
-          "home": false,
-          "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Konsa",
-          "team": "ARS",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "CRY",
-          "home": false,
-          "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        }
-      ],
+      "still_to_play": [],
       "captain": "Wirtz",
       "gameweek_points": 28,
       "bench_points": 9,
       "starters_played": 0,
-      "starters_playing_now": 9,
-      "starters_still_to_play": 2
+      "starters_playing_now": 11,
+      "starters_still_to_play": 0
     }
   },
   "league_insights": {
@@ -2390,6 +2385,20 @@
             "counted_points": 10
           },
           {
+            "player": "Calafiori",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CRY",
+            "home": false,
+            "kickoff_time": "2026-12-27T19:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Gibbs-White",
             "team": "NFO",
             "bench": false,
@@ -2502,6 +2511,20 @@
             "counted_points": 0
           },
           {
+            "player": "Konsa",
+            "team": "ARS",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CRY",
+            "home": false,
+            "kickoff_time": "2026-12-27T19:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Kroupi.Jr",
             "team": "BOU",
             "bench": true,
@@ -2530,42 +2553,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Calafiori",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CRY",
-            "home": false,
-            "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Konsa",
-            "team": "ARS",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CRY",
-            "home": false,
-            "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "João Pedro",
         "gameweek_points": 35,
         "bench_points": 9,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
@@ -3939,6 +3933,20 @@
             "counted_points": 6
           },
           {
+            "player": "Gabriel",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CRY",
+            "home": false,
+            "kickoff_time": "2026-12-27T19:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Ajer",
             "team": "BRE",
             "bench": false,
@@ -4107,28 +4115,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Gabriel",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CRY",
-            "home": false,
-            "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Haaland",
         "gameweek_points": 61,
         "bench_points": 14,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [],
       "transfer_history": [
@@ -5375,6 +5368,20 @@
             "counted_points": 10
           },
           {
+            "player": "Konsa",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CRY",
+            "home": false,
+            "kickoff_time": "2026-12-27T19:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Cunha",
             "team": "MUN",
             "bench": false,
@@ -5384,6 +5391,20 @@
             "opponent": "NFO",
             "home": true,
             "kickoff_time": "2026-12-27T16:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "Ødegaard",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CRY",
+            "home": false,
+            "kickoff_time": "2026-12-27T19:00:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -5515,42 +5536,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Konsa",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CRY",
-            "home": false,
-            "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Ødegaard",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CRY",
-            "home": false,
-            "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Cunha",
         "gameweek_points": 49,
         "bench_points": 8,
         "starters_played": 0,
-        "starters_playing_now": 9,
-        "starters_still_to_play": 2
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [],
       "transfer_history": [
@@ -6536,6 +6528,20 @@
             "counted_points": 0
           },
           {
+            "player": "Gabriel",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CRY",
+            "home": false,
+            "kickoff_time": "2026-12-27T19:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Rogers",
             "team": "CHE",
             "bench": false,
@@ -6648,6 +6654,20 @@
             "counted_points": 0
           },
           {
+            "player": "Calafiori",
+            "team": "ARS",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CRY",
+            "home": false,
+            "kickoff_time": "2026-12-27T19:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Calvert-Lewin",
             "team": "LEE",
             "bench": true,
@@ -6676,42 +6696,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Gabriel",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CRY",
-            "home": false,
-            "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Calafiori",
-            "team": "ARS",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CRY",
-            "home": false,
-            "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Gibbs-White",
         "gameweek_points": 22,
         "bench_points": 8,
         "starters_played": 0,
-        "starters_playing_now": 10,
-        "starters_still_to_play": 1
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [
         {
@@ -8136,6 +8127,20 @@
             "counted_points": 7
           },
           {
+            "player": "Calafiori",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CRY",
+            "home": false,
+            "kickoff_time": "2026-12-27T19:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "N.Williams",
             "team": "NFO",
             "bench": false,
@@ -8176,6 +8181,20 @@
             "minutes": 90,
             "points": 3,
             "counted_points": 3
+          },
+          {
+            "player": "Ødegaard",
+            "team": "ARS",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CRY",
+            "home": false,
+            "kickoff_time": "2026-12-27T19:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Rogers",
@@ -8276,6 +8295,20 @@
             "counted_points": 0
           },
           {
+            "player": "Konsa",
+            "team": "ARS",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "CRY",
+            "home": false,
+            "kickoff_time": "2026-12-27T19:00:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Robinson",
             "team": "FUL",
             "bench": true,
@@ -8290,56 +8323,13 @@
             "counted_points": 0
           }
         ],
-        "still_to_play": [
-          {
-            "player": "Calafiori",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CRY",
-            "home": false,
-            "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Ødegaard",
-            "team": "ARS",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CRY",
-            "home": false,
-            "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Konsa",
-            "team": "ARS",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "CRY",
-            "home": false,
-            "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          }
-        ],
+        "still_to_play": [],
         "captain": "Wirtz",
         "gameweek_points": 28,
         "bench_points": 9,
         "starters_played": 0,
-        "starters_playing_now": 9,
-        "starters_still_to_play": 2
+        "starters_playing_now": 11,
+        "starters_still_to_play": 0
       },
       "transfers": [],
       "transfer_history": [
