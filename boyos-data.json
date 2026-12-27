@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-27T20:35:24.729Z",
+  "generated_at": "2026-12-27T20:40:26.534Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -391,7 +391,7 @@
       "started": true,
       "finished": false,
       "finished_provisional": false,
-      "team_h_score": 0,
+      "team_h_score": 1,
       "team_a_score": 1
     }
   ],
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 35,
       "total_points": 1080,
-      "overall_rank": 454400,
+      "overall_rank": 413965,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -539,8 +539,8 @@
       "gameweek_points": 61,
       "transfer_cost": 0,
       "net_gameweek_points": 61,
-      "total_points": 1008,
-      "overall_rank": 2076623,
+      "total_points": 1003,
+      "overall_rank": 2134680,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 49,
       "total_points": 990,
-      "overall_rank": 2660159,
+      "overall_rank": 2553999,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -565,8 +565,8 @@
       "gameweek_points": 22,
       "transfer_cost": 0,
       "net_gameweek_points": 22,
-      "total_points": 969,
-      "overall_rank": 3397526,
+      "total_points": 964,
+      "overall_rank": 3459704,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 28,
       "total_points": 915,
-      "overall_rank": 5325460,
+      "overall_rank": 5207765,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -848,9 +848,9 @@
           "opponent": "CRY",
           "home": false,
           "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 75,
-          "points": 7,
-          "counted_points": 7
+          "minutes": 81,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Ajer",
@@ -1112,7 +1112,7 @@
           "opponent": "CRY",
           "home": false,
           "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 75,
+          "minutes": 81,
           "points": 6,
           "counted_points": 6
         },
@@ -1306,9 +1306,9 @@
           "opponent": "CRY",
           "home": false,
           "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 75,
-          "points": 7,
-          "counted_points": 7
+          "minutes": 81,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Rogers",
@@ -1556,7 +1556,7 @@
           "opponent": "CRY",
           "home": false,
           "kickoff_time": "2026-12-27T19:00:00Z",
-          "minutes": 75,
+          "minutes": 81,
           "points": 6,
           "counted_points": 6
         },
@@ -2321,7 +2321,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1080,
-      "overall_rank": 454400,
+      "overall_rank": 413965,
       "latest_gameweek": 17,
       "gameweek_points": 35,
       "transfer_cost": 0,
@@ -3882,8 +3882,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 1008,
-      "overall_rank": 2076623,
+      "total_points": 1003,
+      "overall_rank": 2134680,
       "latest_gameweek": 17,
       "gameweek_points": 61,
       "transfer_cost": 0,
@@ -3942,9 +3942,9 @@
             "opponent": "CRY",
             "home": false,
             "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 75,
-            "points": 7,
-            "counted_points": 7
+            "minutes": 81,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Ajer",
@@ -4900,17 +4900,17 @@
           "player_id": 4,
           "team": "ARS",
           "position": 3,
-          "raw_points": 7,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 7,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 81,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
-          "bonus": 1
+          "clean_sheets": 0,
+          "bonus": 0
         },
         {
           "player": "Ajer",
@@ -5304,7 +5304,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 990,
-      "overall_rank": 2660159,
+      "overall_rank": 2553999,
       "latest_gameweek": 17,
       "gameweek_points": 49,
       "transfer_cost": 0,
@@ -5405,7 +5405,7 @@
             "opponent": "CRY",
             "home": false,
             "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 75,
+            "minutes": 81,
             "points": 6,
             "counted_points": 6
           },
@@ -6127,11 +6127,11 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 81,
           "goals": 0,
           "assists": 1,
-          "clean_sheets": 1,
-          "bonus": 0
+          "clean_sheets": 0,
+          "bonus": 1
         },
         {
           "player": "Groß",
@@ -6463,8 +6463,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 969,
-      "overall_rank": 3397526,
+      "total_points": 964,
+      "overall_rank": 3459704,
       "latest_gameweek": 17,
       "gameweek_points": 22,
       "transfer_cost": 0,
@@ -6537,9 +6537,9 @@
             "opponent": "CRY",
             "home": false,
             "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 75,
-            "points": 7,
-            "counted_points": 7
+            "minutes": 81,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Rogers",
@@ -6808,13 +6808,13 @@
           "chip": "freehit",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 7,
-          "in_minutes": 75,
+          "in_points": 2,
+          "in_minutes": 81,
           "out": "Konsa",
           "out_id": 31,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 7,
+          "gross_pl": 2,
           "time": "2026-12-26T10:46:41.194609Z"
         },
         {
@@ -7286,13 +7286,13 @@
           "chip": "freehit",
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 7,
-          "in_minutes": 75,
+          "in_points": 2,
+          "in_minutes": 81,
           "out": "Konsa",
           "out_id": 31,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 7,
+          "gross_pl": 2,
           "time": "2026-12-26T10:46:41.194609Z"
         },
         {
@@ -7328,9 +7328,9 @@
         "total_transfers": 34,
         "normal_transfers": 13,
         "hit_cost": 8,
-        "gross_player_points_all": 34,
+        "gross_player_points_all": 29,
         "gross_player_points_normal": 45,
-        "net_pl_all": 26,
+        "net_pl_all": 21,
         "net_pl_normal": 37
       },
       "captain_history": [
@@ -7704,17 +7704,17 @@
           "player_id": 4,
           "team": "ARS",
           "position": 4,
-          "raw_points": 7,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 7,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 81,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
-          "bonus": 1
+          "clean_sheets": 0,
+          "bonus": 0
         },
         {
           "player": "Rogers",
@@ -8091,7 +8091,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 915,
-      "overall_rank": 5325460,
+      "overall_rank": 5207765,
       "latest_gameweek": 17,
       "gameweek_points": 28,
       "transfer_cost": 0,
@@ -8192,7 +8192,7 @@
             "opponent": "CRY",
             "home": false,
             "kickoff_time": "2026-12-27T19:00:00Z",
-            "minutes": 75,
+            "minutes": 81,
             "points": 6,
             "counted_points": 6
           },
@@ -9314,11 +9314,11 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 75,
+          "minutes": 81,
           "goals": 0,
           "assists": 1,
-          "clean_sheets": 1,
-          "bonus": 0
+          "clean_sheets": 0,
+          "bonus": 1
         },
         {
           "player": "Rogers",
