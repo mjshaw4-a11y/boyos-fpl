@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-28T10:50:31.348Z",
+  "generated_at": "2026-12-28T10:55:26.226Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -536,9 +536,9 @@
       "name": "Ben",
       "manager": "Ben Burt",
       "team_name": "20 packs of ciggosss",
-      "gameweek_points": 55,
+      "gameweek_points": 73,
       "transfer_cost": 0,
-      "net_gameweek_points": 55,
+      "net_gameweek_points": 73,
       "total_points": 1008,
       "overall_rank": 2016992,
       "previous_boyos_rank": 3,
@@ -566,7 +566,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 33,
       "total_points": 964,
-      "overall_rank": 3522766,
+      "overall_rank": 3522765,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 39,
       "total_points": 915,
-      "overall_rank": 5291474,
+      "overall_rank": 5291473,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -1023,8 +1023,8 @@
       "playing_now": [],
       "still_to_play": [],
       "captain": "Cunha",
-      "gameweek_points": 55,
-      "bench_points": 8,
+      "gameweek_points": 73,
+      "bench_points": 2,
       "starters_played": 11,
       "starters_playing_now": 0,
       "starters_still_to_play": 0
@@ -1800,7 +1800,7 @@
       },
       {
         "name": "Ben",
-        "value": 135
+        "value": 129
       },
       {
         "name": "Manny",
@@ -2295,12 +2295,12 @@
             "net_points": 73
           },
           {
-            "name": "Manny",
-            "net_points": 66
+            "name": "Ben",
+            "net_points": 73
           },
           {
-            "name": "Ben",
-            "net_points": 55
+            "name": "Manny",
+            "net_points": 66
           },
           {
             "name": "Curlo",
@@ -3885,10 +3885,10 @@
       "total_points": 1008,
       "overall_rank": 2016992,
       "latest_gameweek": 17,
-      "gameweek_points": 55,
+      "gameweek_points": 73,
       "transfer_cost": 0,
-      "net_gameweek_points": 55,
-      "points_on_bench": 8,
+      "net_gameweek_points": 73,
+      "points_on_bench": 2,
       "captain": {
         "player": "Cunha",
         "raw_points": 0,
@@ -4117,8 +4117,8 @@
         "playing_now": [],
         "still_to_play": [],
         "captain": "Cunha",
-        "gameweek_points": 55,
-        "bench_points": 8,
+        "gameweek_points": 73,
+        "bench_points": 2,
         "starters_played": 11,
         "starters_playing_now": 0,
         "starters_still_to_play": 0
@@ -4513,7 +4513,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 16,
-        "average_net_gw_score": 61.9,
+        "average_net_gw_score": 63,
         "best_gameweek": {
           "gameweek": 15,
           "points": 93,
@@ -4526,8 +4526,8 @@
           "hit": 0,
           "net_points": 41
         },
-        "total_bench_points": 135,
-        "average_bench_points": 8.4,
+        "total_bench_points": 129,
+        "average_bench_points": 8.1,
         "captain_raw_points": 99,
         "captain_efficiency_pct_vs_best_starter": 47.4,
         "captain_points_missed_vs_best_starter": 110,
@@ -5027,12 +5027,12 @@
         },
         {
           "gameweek": 17,
-          "points": 55,
-          "net_points": 55,
+          "points": 73,
+          "net_points": 73,
           "total_points": 990,
           "overall_rank": 2557168,
           "transfer_cost": 0,
-          "points_on_bench": 8,
+          "points_on_bench": 2,
           "chip": null
         }
       ]
@@ -6464,7 +6464,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 964,
-      "overall_rank": 3522766,
+      "overall_rank": 3522765,
       "latest_gameweek": 17,
       "gameweek_points": 33,
       "transfer_cost": 0,
@@ -8091,7 +8091,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 915,
-      "overall_rank": 5291474,
+      "overall_rank": 5291473,
       "latest_gameweek": 17,
       "gameweek_points": 39,
       "transfer_cost": 0,
