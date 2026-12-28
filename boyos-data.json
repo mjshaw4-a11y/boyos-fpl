@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-28T12:30:45.250Z",
+  "generated_at": "2026-12-28T12:35:20.661Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -123,7 +123,7 @@
       "name": "Gameweek 17",
       "deadline_time": "2026-12-26T11:00:00Z",
       "finished": true,
-      "data_checked": false
+      "data_checked": true
     },
     {
       "id": 18,
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 39,
       "total_points": 915,
-      "overall_rank": 5291471,
+      "overall_rank": 5291470,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -3869,8 +3869,8 @@
           "gameweek": 17,
           "points": 73,
           "net_points": 73,
-          "total_points": 1080,
-          "overall_rank": 414764,
+          "total_points": 1082,
+          "overall_rank": 398543,
           "transfer_cost": 0,
           "points_on_bench": 7,
           "chip": null
@@ -5029,8 +5029,8 @@
           "gameweek": 17,
           "points": 73,
           "net_points": 73,
-          "total_points": 990,
-          "overall_rank": 2557168,
+          "total_points": 1008,
+          "overall_rank": 2016992,
           "transfer_cost": 0,
           "points_on_bench": 2,
           "chip": null
@@ -6451,7 +6451,7 @@
           "points": 66,
           "net_points": 66,
           "total_points": 1003,
-          "overall_rank": 2137472,
+          "overall_rank": 2177243,
           "transfer_cost": 0,
           "points_on_bench": 15,
           "chip": null
@@ -8078,7 +8078,7 @@
           "points": 33,
           "net_points": 33,
           "total_points": 964,
-          "overall_rank": 3463086,
+          "overall_rank": 3522766,
           "transfer_cost": 0,
           "points_on_bench": 9,
           "chip": "freehit"
@@ -8091,7 +8091,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 915,
-      "overall_rank": 5291471,
+      "overall_rank": 5291470,
       "latest_gameweek": 17,
       "gameweek_points": 39,
       "transfer_cost": 0,
@@ -9648,7 +9648,7 @@
           "points": 39,
           "net_points": 39,
           "total_points": 915,
-          "overall_rank": 5211314,
+          "overall_rank": 5291474,
           "transfer_cost": 0,
           "points_on_bench": 10,
           "chip": null
