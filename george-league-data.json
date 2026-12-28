@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-28T09:00:40.664Z",
+  "generated_at": "2026-12-28T09:05:27.625Z",
   "latest_gameweek": 17,
   "events": [
     {
@@ -281,7 +281,7 @@
       "team_a": 13,
       "kickoff_time": "2026-12-26T12:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 2,
       "team_a_score": 0
@@ -293,7 +293,7 @@
       "team_a": 20,
       "kickoff_time": "2026-12-26T15:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 0,
       "team_a_score": 2
@@ -305,7 +305,7 @@
       "team_a": 5,
       "kickoff_time": "2026-12-26T15:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 0,
       "team_a_score": 4
@@ -317,7 +317,7 @@
       "team_a": 4,
       "kickoff_time": "2026-12-26T15:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 0,
       "team_a_score": 0
@@ -329,7 +329,7 @@
       "team_a": 3,
       "kickoff_time": "2026-12-26T15:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 1,
       "team_a_score": 0
@@ -341,7 +341,7 @@
       "team_a": 14,
       "kickoff_time": "2026-12-26T17:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 1,
       "team_a_score": 1
@@ -353,7 +353,7 @@
       "team_a": 15,
       "kickoff_time": "2026-12-26T20:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 1,
       "team_a_score": 2
@@ -365,7 +365,7 @@
       "team_a": 6,
       "kickoff_time": "2026-12-27T14:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 1,
       "team_a_score": 3
@@ -377,7 +377,7 @@
       "team_a": 18,
       "kickoff_time": "2026-12-27T16:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 2,
       "team_a_score": 0
@@ -389,7 +389,7 @@
       "team_a": 1,
       "kickoff_time": "2026-12-27T19:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 1,
       "team_a_score": 1
