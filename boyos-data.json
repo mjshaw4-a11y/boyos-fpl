@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-29T20:25:21.655Z",
+  "generated_at": "2026-12-29T20:30:32.934Z",
   "latest_gameweek": 18,
   "events": [
     {
@@ -668,7 +668,7 @@
           "opponent": "EVE",
           "home": false,
           "kickoff_time": "2026-12-29T20:15:00Z",
-          "minutes": 7,
+          "minutes": 11,
           "points": 1,
           "counted_points": 2
         },
@@ -696,7 +696,7 @@
           "opponent": "MCI",
           "home": true,
           "kickoff_time": "2026-12-29T20:15:00Z",
-          "minutes": 7,
+          "minutes": 11,
           "points": 1,
           "counted_points": 0
         }
@@ -863,7 +863,7 @@
           "opponent": "EVE",
           "home": false,
           "kickoff_time": "2026-12-29T20:15:00Z",
-          "minutes": 7,
+          "minutes": 11,
           "points": 1,
           "counted_points": 1
         },
@@ -1086,7 +1086,7 @@
           "opponent": "EVE",
           "home": false,
           "kickoff_time": "2026-12-29T20:15:00Z",
-          "minutes": 7,
+          "minutes": 11,
           "points": 1,
           "counted_points": 2
         },
@@ -1295,7 +1295,7 @@
           "opponent": "EVE",
           "home": false,
           "kickoff_time": "2026-12-29T20:15:00Z",
-          "minutes": 7,
+          "minutes": 11,
           "points": 1,
           "counted_points": 2
         },
@@ -1532,7 +1532,7 @@
           "opponent": "EVE",
           "home": false,
           "kickoff_time": "2026-12-29T20:15:00Z",
-          "minutes": 7,
+          "minutes": 11,
           "points": 1,
           "counted_points": 2
         },
@@ -2362,7 +2362,7 @@
         "player": "Haaland",
         "raw_points": 1,
         "counted_points": 2,
-        "minutes": 7
+        "minutes": 11
       },
       "vice_captain": {
         "player": "João Pedro",
@@ -2453,7 +2453,7 @@
             "opponent": "EVE",
             "home": false,
             "kickoff_time": "2026-12-29T20:15:00Z",
-            "minutes": 7,
+            "minutes": 11,
             "points": 1,
             "counted_points": 2
           },
@@ -2481,7 +2481,7 @@
             "opponent": "MCI",
             "home": true,
             "kickoff_time": "2026-12-29T20:15:00Z",
-            "minutes": 7,
+            "minutes": 11,
             "points": 1,
             "counted_points": 0
           }
@@ -3375,7 +3375,7 @@
           "gameweek": 18,
           "captain": "Haaland",
           "captain_points": 1,
-          "captain_minutes": 7,
+          "captain_minutes": 11,
           "vice_captain": "João Pedro",
           "vice_points": 0,
           "best_starting_player": "Calvert-Lewin",
@@ -3490,7 +3490,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 7,
+          "minutes": 11,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3679,7 +3679,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 7,
+          "minutes": 11,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3747,7 +3747,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 7,
+          "minutes": 11,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3966,7 +3966,7 @@
       "vice_captain": {
         "player": "Haaland",
         "raw_points": 1,
-        "minutes": 7
+        "minutes": 11
       },
       "active_chip": null,
       "live_summary": {
@@ -4024,7 +4024,7 @@
             "opponent": "EVE",
             "home": false,
             "kickoff_time": "2026-12-29T20:15:00Z",
-            "minutes": 7,
+            "minutes": 11,
             "points": 1,
             "counted_points": 1
           },
@@ -4838,7 +4838,7 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 7,
+          "minutes": 11,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5144,7 +5144,7 @@
         "player": "Haaland",
         "raw_points": 1,
         "counted_points": 2,
-        "minutes": 7
+        "minutes": 11
       },
       "vice_captain": {
         "player": "Thiago",
@@ -5207,7 +5207,7 @@
             "opponent": "EVE",
             "home": false,
             "kickoff_time": "2026-12-29T20:15:00Z",
-            "minutes": 7,
+            "minutes": 11,
             "points": 1,
             "counted_points": 2
           },
@@ -6002,7 +6002,7 @@
           "gameweek": 18,
           "captain": "Haaland",
           "captain_points": 1,
-          "captain_minutes": 7,
+          "captain_minutes": 11,
           "vice_captain": "Thiago",
           "vice_points": 0,
           "best_starting_player": "Calvert-Lewin",
@@ -6272,7 +6272,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 7,
+          "minutes": 11,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6588,7 +6588,7 @@
         "player": "Haaland",
         "raw_points": 1,
         "counted_points": 2,
-        "minutes": 7
+        "minutes": 11
       },
       "vice_captain": {
         "player": "Wirtz",
@@ -6637,7 +6637,7 @@
             "opponent": "EVE",
             "home": false,
             "kickoff_time": "2026-12-29T20:15:00Z",
-            "minutes": 7,
+            "minutes": 11,
             "points": 1,
             "counted_points": 2
           },
@@ -7573,7 +7573,7 @@
           "gameweek": 18,
           "captain": "Haaland",
           "captain_points": 1,
-          "captain_minutes": 7,
+          "captain_minutes": 11,
           "vice_captain": "Wirtz",
           "vice_points": 0,
           "best_starting_player": "De Cuyper",
@@ -7855,7 +7855,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 7,
+          "minutes": 11,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8154,7 +8154,7 @@
         "player": "Haaland",
         "raw_points": 1,
         "counted_points": 2,
-        "minutes": 7
+        "minutes": 11
       },
       "vice_captain": {
         "player": "Rogers",
@@ -8217,7 +8217,7 @@
             "opponent": "EVE",
             "home": false,
             "kickoff_time": "2026-12-29T20:15:00Z",
-            "minutes": 7,
+            "minutes": 11,
             "points": 1,
             "counted_points": 2
           },
@@ -9223,7 +9223,7 @@
           "gameweek": 18,
           "captain": "Haaland",
           "captain_points": 1,
-          "captain_minutes": 7,
+          "captain_minutes": 11,
           "vice_captain": "Rogers",
           "vice_points": 0,
           "best_starting_player": "Calvert-Lewin",
@@ -9488,7 +9488,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 7,
+          "minutes": 11,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
