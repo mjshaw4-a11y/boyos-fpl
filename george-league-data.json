@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-29T21:45:31.757Z",
+  "generated_at": "2026-12-29T21:50:26.007Z",
   "latest_gameweek": 18,
   "events": [
     {
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 1101,
-      "overall_rank": 386339,
+      "overall_rank": 386235,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 1091,
-      "overall_rank": 508872,
+      "overall_rank": 508690,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 938,
-      "overall_rank": 5034947,
+      "overall_rank": 5029802,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -1005,7 +1005,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1101,
-      "overall_rank": 386339,
+      "overall_rank": 386235,
       "latest_gameweek": 18,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1015,7 +1015,7 @@
         "player": "Haaland",
         "raw_points": 2,
         "counted_points": 4,
-        "minutes": 68
+        "minutes": 72
       },
       "vice_captain": {
         "player": "João Pedro",
@@ -2260,7 +2260,7 @@
           "gameweek": 18,
           "captain": "Haaland",
           "captain_points": 2,
-          "captain_minutes": 68,
+          "captain_minutes": 72,
           "vice_captain": "João Pedro",
           "vice_points": 0,
           "vice_minutes": 0,
@@ -2376,7 +2376,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 68,
+          "minutes": 72,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -2514,7 +2514,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 4,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2565,7 +2565,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 68,
+          "minutes": 72,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -2633,7 +2633,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 68,
+          "minutes": 72,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -2837,7 +2837,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1091,
-      "overall_rank": 508872,
+      "overall_rank": 508690,
       "latest_gameweek": 18,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2847,7 +2847,7 @@
         "player": "Haaland",
         "raw_points": 2,
         "counted_points": 4,
-        "minutes": 68
+        "minutes": 72
       },
       "vice_captain": {
         "player": "Ødegaard",
@@ -3848,7 +3848,7 @@
           "gameweek": 18,
           "captain": "Haaland",
           "captain_points": 2,
-          "captain_minutes": 68,
+          "captain_minutes": 72,
           "vice_captain": "Ødegaard",
           "vice_points": 0,
           "vice_minutes": 0,
@@ -4119,7 +4119,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 68,
+          "minutes": 72,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
@@ -4425,7 +4425,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 938,
-      "overall_rank": 5034947,
+      "overall_rank": 5029802,
       "latest_gameweek": 18,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4435,7 +4435,7 @@
         "player": "Haaland",
         "raw_points": 2,
         "counted_points": 4,
-        "minutes": 68
+        "minutes": 72
       },
       "vice_captain": {
         "player": "Rogers",
@@ -5763,7 +5763,7 @@
           "gameweek": 18,
           "captain": "Haaland",
           "captain_points": 2,
-          "captain_minutes": 68,
+          "captain_minutes": 72,
           "vice_captain": "Rogers",
           "vice_points": 0,
           "vice_minutes": 0,
@@ -6029,7 +6029,7 @@
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 68,
+          "minutes": 72,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
