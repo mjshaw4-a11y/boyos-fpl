@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-29T21:35:22.847Z",
+  "generated_at": "2026-12-29T21:40:28.221Z",
   "latest_gameweek": 18,
   "events": [
     {
@@ -526,8 +526,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 1098,
-      "overall_rank": 398876,
+      "total_points": 1100,
+      "overall_rank": 397915,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -539,8 +539,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 1089,
-      "overall_rank": 509588,
+      "total_points": 1091,
+      "overall_rank": 508670,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 936,
-      "overall_rank": 4989640,
+      "total_points": 938,
+      "overall_rank": 5030461,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -632,29 +632,29 @@
     "captain_efficiency": [
       {
         "name": "George",
-        "value": 54.9
+        "value": 55.4
       },
       {
         "name": "Joe",
-        "value": 53.1
+        "value": 53.5
       },
       {
         "name": "Curlo",
-        "value": 46.2
+        "value": 46.7
       }
     ],
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 106
+        "value": 105
       },
       {
         "name": "Curlo",
-        "value": 106
+        "value": 105
       },
       {
         "name": "George",
-        "value": 101
+        "value": 100
       }
     ],
     "weekly_wins": [
@@ -1004,8 +1004,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 1098,
-      "overall_rank": 398876,
+      "total_points": 1100,
+      "overall_rank": 397915,
       "latest_gameweek": 18,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -1013,9 +1013,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Haaland",
-        "raw_points": 1,
-        "counted_points": 2,
-        "minutes": 59
+        "raw_points": 2,
+        "counted_points": 4,
+        "minutes": 63
       },
       "vice_captain": {
         "player": "João Pedro",
@@ -2259,14 +2259,14 @@
         {
           "gameweek": 18,
           "captain": "Haaland",
-          "captain_points": 1,
-          "captain_minutes": 59,
+          "captain_points": 2,
+          "captain_minutes": 63,
           "vice_captain": "João Pedro",
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Trafford",
           "best_starting_points": 6,
-          "captain_points_missed_vs_best_starter": 5,
+          "captain_points_missed_vs_best_starter": 4,
           "chip": null
         }
       ],
@@ -2287,9 +2287,9 @@
         },
         "total_bench_points": 156,
         "average_bench_points": 8.7,
-        "captain_raw_points": 120,
-        "captain_efficiency_pct_vs_best_starter": 53.1,
-        "captain_points_missed_vs_best_starter": 106,
+        "captain_raw_points": 121,
+        "captain_efficiency_pct_vs_best_starter": 53.5,
+        "captain_points_missed_vs_best_starter": 105,
         "chips_used": [
           {
             "name": "3xc",
@@ -2370,16 +2370,16 @@
           "team": "EVE",
           "player_id": 233,
           "position": 15,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 59,
+          "minutes": 63,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         }
       ],
@@ -2559,16 +2559,16 @@
           "team": "MCI",
           "player_id": 411,
           "position": 11,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 2,
-          "counted_points": 2,
+          "counted_points": 4,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 59,
+          "minutes": 63,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         },
         {
@@ -2627,16 +2627,16 @@
           "team": "EVE",
           "player_id": 233,
           "position": 15,
-          "raw_points": 1,
+          "raw_points": 6,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 59,
+          "minutes": 63,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         }
       ],
@@ -2836,8 +2836,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 1089,
-      "overall_rank": 509588,
+      "total_points": 1091,
+      "overall_rank": 508670,
       "latest_gameweek": 18,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2845,9 +2845,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Haaland",
-        "raw_points": 1,
-        "counted_points": 2,
-        "minutes": 59
+        "raw_points": 2,
+        "counted_points": 4,
+        "minutes": 63
       },
       "vice_captain": {
         "player": "Ødegaard",
@@ -3847,14 +3847,14 @@
         {
           "gameweek": 18,
           "captain": "Haaland",
-          "captain_points": 1,
-          "captain_minutes": 59,
+          "captain_points": 2,
+          "captain_minutes": 63,
           "vice_captain": "Ødegaard",
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Calvert-Lewin",
           "best_starting_points": 6,
-          "captain_points_missed_vs_best_starter": 5,
+          "captain_points_missed_vs_best_starter": 4,
           "chip": "freehit"
         }
       ],
@@ -3875,9 +3875,9 @@
         },
         "total_bench_points": 225,
         "average_bench_points": 12.5,
-        "captain_raw_points": 123,
-        "captain_efficiency_pct_vs_best_starter": 54.9,
-        "captain_points_missed_vs_best_starter": 101,
+        "captain_raw_points": 124,
+        "captain_efficiency_pct_vs_best_starter": 55.4,
+        "captain_points_missed_vs_best_starter": 100,
         "chips_used": [
           {
             "name": "3xc",
@@ -4113,16 +4113,16 @@
           "team": "MCI",
           "player_id": 411,
           "position": 9,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 2,
-          "counted_points": 2,
+          "counted_points": 4,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 59,
+          "minutes": 63,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         },
         {
@@ -4424,8 +4424,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 936,
-      "overall_rank": 4989640,
+      "total_points": 938,
+      "overall_rank": 5030461,
       "latest_gameweek": 18,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4433,9 +4433,9 @@
       "points_on_bench": 0,
       "captain": {
         "player": "Haaland",
-        "raw_points": 1,
-        "counted_points": 2,
-        "minutes": 59
+        "raw_points": 2,
+        "counted_points": 4,
+        "minutes": 63
       },
       "vice_captain": {
         "player": "Rogers",
@@ -5762,14 +5762,14 @@
         {
           "gameweek": 18,
           "captain": "Haaland",
-          "captain_points": 1,
-          "captain_minutes": 59,
+          "captain_points": 2,
+          "captain_minutes": 63,
           "vice_captain": "Rogers",
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Muharemović",
           "best_starting_points": 6,
-          "captain_points_missed_vs_best_starter": 5,
+          "captain_points_missed_vs_best_starter": 4,
           "chip": null
         }
       ],
@@ -5790,9 +5790,9 @@
         },
         "total_bench_points": 174,
         "average_bench_points": 9.7,
-        "captain_raw_points": 91,
-        "captain_efficiency_pct_vs_best_starter": 46.2,
-        "captain_points_missed_vs_best_starter": 106,
+        "captain_raw_points": 92,
+        "captain_efficiency_pct_vs_best_starter": 46.7,
+        "captain_points_missed_vs_best_starter": 105,
         "chips_used": [
           {
             "name": "wildcard",
@@ -6023,16 +6023,16 @@
           "team": "MCI",
           "player_id": 411,
           "position": 9,
-          "raw_points": 1,
+          "raw_points": 2,
           "multiplier": 2,
-          "counted_points": 2,
+          "counted_points": 4,
           "captain": true,
           "vice_captain": false,
           "bench": false,
-          "minutes": 59,
+          "minutes": 63,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         },
         {
