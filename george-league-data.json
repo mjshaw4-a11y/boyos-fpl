@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-30T19:35:24.552Z",
+  "generated_at": "2026-12-30T19:40:28.127Z",
   "latest_gameweek": 18,
   "events": [
     {
@@ -320,7 +320,7 @@
       "finished": false,
       "finished_provisional": false,
       "team_h_score": 0,
-      "team_a_score": 0
+      "team_a_score": 1
     },
     {
       "id": 173,
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 18,
       "total_points": 1107,
-      "overall_rank": 353517,
+      "overall_rank": 375368,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -539,8 +539,8 @@
       "gameweek_points": 12,
       "transfer_cost": 0,
       "net_gameweek_points": 12,
-      "total_points": 1098,
-      "overall_rank": 455531,
+      "total_points": 1101,
+      "overall_rank": 441880,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 23,
       "transfer_cost": 0,
       "net_gameweek_points": 23,
-      "total_points": 939,
-      "overall_rank": 5091283,
+      "total_points": 941,
+      "overall_rank": 5070872,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -594,7 +594,7 @@
       },
       {
         "name": "Curlo",
-        "value": 31
+        "value": 32
       },
       {
         "name": "George",
@@ -1005,7 +1005,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1107,
-      "overall_rank": 353517,
+      "overall_rank": 375368,
       "latest_gameweek": 18,
       "gameweek_points": 18,
       "transfer_cost": 0,
@@ -1030,11 +1030,11 @@
           "in": "Rashford",
           "in_id": 429,
           "in_points": 6,
-          "in_minutes": 3,
+          "in_minutes": 5,
           "out": "Kroupi.Jr",
           "out_id": 78,
           "out_points": 1,
-          "out_minutes": 3,
+          "out_minutes": 7,
           "gross_pl": 5,
           "time": "2026-12-28T15:22:00.195777Z"
         }
@@ -1578,11 +1578,11 @@
           "in": "Rashford",
           "in_id": 429,
           "in_points": 6,
-          "in_minutes": 3,
+          "in_minutes": 5,
           "out": "Kroupi.Jr",
           "out_id": 78,
           "out_points": 1,
-          "out_minutes": 3,
+          "out_minutes": 7,
           "gross_pl": 5,
           "time": "2026-12-28T15:22:00.195777Z"
         }
@@ -2019,11 +2019,11 @@
             "in": "Rashford",
             "in_id": 429,
             "in_points": 6,
-            "in_minutes": 3,
+            "in_minutes": 5,
             "out": "Kroupi.Jr",
             "out_id": 78,
             "out_points": 1,
-            "out_minutes": 3,
+            "out_minutes": 7,
             "gross_pl": 5,
             "time": "2026-12-28T15:22:00.195777Z"
           }
@@ -2342,7 +2342,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 3,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2463,7 +2463,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 3,
+          "minutes": 5,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -2497,7 +2497,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 3,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2599,7 +2599,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 3,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2836,8 +2836,8 @@
       "manager": "George Lane",
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
-      "total_points": 1098,
-      "overall_rank": 455531,
+      "total_points": 1101,
+      "overall_rank": 441880,
       "latest_gameweek": 18,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -2851,8 +2851,8 @@
       },
       "vice_captain": {
         "player": "Ødegaard",
-        "raw_points": 0,
-        "minutes": 0
+        "raw_points": 1,
+        "minutes": 7
       },
       "active_chip": "freehit",
       "transfers": [
@@ -2893,9 +2893,9 @@
           "in_minutes": 0,
           "out": "Hill",
           "out_id": 60,
-          "out_points": 1,
-          "out_minutes": 3,
-          "gross_pl": -1,
+          "out_points": 0,
+          "out_minutes": 7,
+          "gross_pl": 0,
           "time": "2026-12-29T09:30:48.886339Z"
         },
         {
@@ -2904,7 +2904,7 @@
           "in": "van Ewijk",
           "in_id": 175,
           "in_points": 1,
-          "in_minutes": 3,
+          "in_minutes": 7,
           "out": "F.Kadıoğlu",
           "out_id": 113,
           "out_points": 3,
@@ -2918,7 +2918,7 @@
           "in": "Rashford",
           "in_id": 429,
           "in_points": 6,
-          "in_minutes": 3,
+          "in_minutes": 5,
           "out": "Tavernier",
           "out_id": 68,
           "out_points": 0,
@@ -2932,7 +2932,7 @@
           "in": "Lewis-Potter",
           "in_id": 86,
           "in_points": 1,
-          "in_minutes": 3,
+          "in_minutes": 7,
           "out": "Szoboszlai",
           "out_id": 368,
           "out_points": 0,
@@ -2945,13 +2945,13 @@
           "chip": "freehit",
           "in": "Ødegaard",
           "in_id": 15,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 7,
           "out": "Wirtz",
           "out_id": 366,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-29T09:30:48.886811Z"
         },
         {
@@ -2978,7 +2978,7 @@
           "out": "Evanilson",
           "out_id": 79,
           "out_points": 1,
-          "out_minutes": 3,
+          "out_minutes": 7,
           "gross_pl": 5,
           "time": "2026-12-29T09:30:48.887019Z"
         }
@@ -3273,9 +3273,9 @@
           "in_minutes": 0,
           "out": "Hill",
           "out_id": 60,
-          "out_points": 1,
-          "out_minutes": 3,
-          "gross_pl": -1,
+          "out_points": 0,
+          "out_minutes": 7,
+          "gross_pl": 0,
           "time": "2026-12-29T09:30:48.886339Z"
         },
         {
@@ -3284,7 +3284,7 @@
           "in": "van Ewijk",
           "in_id": 175,
           "in_points": 1,
-          "in_minutes": 3,
+          "in_minutes": 7,
           "out": "F.Kadıoğlu",
           "out_id": 113,
           "out_points": 3,
@@ -3298,7 +3298,7 @@
           "in": "Rashford",
           "in_id": 429,
           "in_points": 6,
-          "in_minutes": 3,
+          "in_minutes": 5,
           "out": "Tavernier",
           "out_id": 68,
           "out_points": 0,
@@ -3312,7 +3312,7 @@
           "in": "Lewis-Potter",
           "in_id": 86,
           "in_points": 1,
-          "in_minutes": 3,
+          "in_minutes": 7,
           "out": "Szoboszlai",
           "out_id": 368,
           "out_points": 0,
@@ -3325,13 +3325,13 @@
           "chip": "freehit",
           "in": "Ødegaard",
           "in_id": 15,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 7,
           "out": "Wirtz",
           "out_id": 366,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-29T09:30:48.886811Z"
         },
         {
@@ -3358,7 +3358,7 @@
           "out": "Evanilson",
           "out_id": 79,
           "out_points": 1,
-          "out_minutes": 3,
+          "out_minutes": 7,
           "gross_pl": 5,
           "time": "2026-12-29T09:30:48.887019Z"
         }
@@ -3514,8 +3514,8 @@
             "count": 9,
             "chip": "freehit",
             "transfer_cost": 0,
-            "gross_pl": 9,
-            "net_pl": 9,
+            "gross_pl": 11,
+            "net_pl": 11,
             "transfers": [
               {
                 "in": "Colwill",
@@ -3530,7 +3530,7 @@
               {
                 "in": "Diop",
                 "out": "Hill",
-                "gross_pl": -1
+                "gross_pl": 0
               },
               {
                 "in": "van Ewijk",
@@ -3550,7 +3550,7 @@
               {
                 "in": "Ødegaard",
                 "out": "Wirtz",
-                "gross_pl": 0
+                "gross_pl": 1
               },
               {
                 "in": "João Pedro",
@@ -3565,11 +3565,11 @@
             ]
           }
         ],
-        "gross_player_points_all": 61,
+        "gross_player_points_all": 63,
         "gross_player_points_normal": 19,
         "hit_cost": 0,
         "hit_count_equivalent": 0,
-        "net_pl_all": 61,
+        "net_pl_all": 63,
         "net_pl_normal": 19,
         "best_normal_transfer": {
           "gameweek": 12,
@@ -3618,9 +3618,9 @@
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 61,
+        "gross_player_points": 63,
         "hit_cost": 0,
-        "net": 61
+        "net": 63
       },
       "captain_history": [
         {
@@ -3850,8 +3850,8 @@
           "captain_points": 2,
           "captain_minutes": 90,
           "vice_captain": "Ødegaard",
-          "vice_points": 0,
-          "vice_minutes": 0,
+          "vice_points": 1,
+          "vice_minutes": 7,
           "best_starting_player": "Rashford",
           "best_starting_points": 6,
           "captain_points_missed_vs_best_starter": 4,
@@ -3930,7 +3930,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 3,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3964,7 +3964,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 3,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3977,13 +3977,13 @@
           "team": "ARS",
           "player_id": 1,
           "position": 1,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4011,13 +4011,13 @@
           "team": "ARS",
           "player_id": 4,
           "position": 3,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4051,7 +4051,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 3,
+          "minutes": 5,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -4068,7 +4068,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 3,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4079,13 +4079,13 @@
           "team": "ARS",
           "player_id": 15,
           "position": 7,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 0,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4187,7 +4187,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 3,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4221,7 +4221,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 3,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4424,8 +4424,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 939,
-      "overall_rank": 5091283,
+      "total_points": 941,
+      "overall_rank": 5070872,
       "latest_gameweek": 18,
       "gameweek_points": 23,
       "transfer_cost": 0,
@@ -4449,13 +4449,13 @@
           "chip": null,
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 7,
           "out": "Konsa",
           "out_id": 31,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-29T15:49:11.867854Z"
         },
         {
@@ -4468,7 +4468,7 @@
           "out": "N.Williams",
           "out_id": 469,
           "out_points": 1,
-          "out_minutes": 3,
+          "out_minutes": 7,
           "gross_pl": 0,
           "time": "2026-12-29T15:49:11.871476Z"
         }
@@ -5039,13 +5039,13 @@
           "chip": null,
           "in": "Gabriel",
           "in_id": 4,
-          "in_points": 0,
-          "in_minutes": 0,
+          "in_points": 1,
+          "in_minutes": 7,
           "out": "Konsa",
           "out_id": 31,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 0,
+          "gross_pl": 1,
           "time": "2026-12-29T15:49:11.867854Z"
         },
         {
@@ -5058,7 +5058,7 @@
           "out": "N.Williams",
           "out_id": 469,
           "out_points": 1,
-          "out_minutes": 3,
+          "out_minutes": 7,
           "gross_pl": 0,
           "time": "2026-12-29T15:49:11.871476Z"
         }
@@ -5394,13 +5394,13 @@
             "count": 2,
             "chip": null,
             "transfer_cost": 0,
-            "gross_pl": 0,
-            "net_pl": 0,
+            "gross_pl": 1,
+            "net_pl": 1,
             "transfers": [
               {
                 "in": "Gabriel",
                 "out": "Konsa",
-                "gross_pl": 0
+                "gross_pl": 1
               },
               {
                 "in": "Egan",
@@ -5410,12 +5410,12 @@
             ]
           }
         ],
-        "gross_player_points_all": 45,
-        "gross_player_points_normal": 39,
+        "gross_player_points_all": 46,
+        "gross_player_points_normal": 40,
         "hit_cost": 8,
         "hit_count_equivalent": 2,
-        "net_pl_all": 37,
-        "net_pl_normal": 31,
+        "net_pl_all": 38,
+        "net_pl_normal": 32,
         "best_normal_transfer": {
           "gameweek": 15,
           "chip": null,
@@ -5521,21 +5521,21 @@
             "chip": null,
             "in": "Gabriel",
             "in_id": 4,
-            "in_points": 0,
-            "in_minutes": 0,
+            "in_points": 1,
+            "in_minutes": 7,
             "out": "Konsa",
             "out_id": 31,
             "out_points": 0,
             "out_minutes": 0,
-            "gross_pl": 0,
+            "gross_pl": 1,
             "time": "2026-12-29T15:49:11.867854Z"
           }
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 45,
+        "gross_player_points": 46,
         "hit_cost": 8,
-        "net": 37
+        "net": 38
       },
       "captain_history": [
         {
@@ -5868,13 +5868,13 @@
           "team": "FUL",
           "player_id": 254,
           "position": 15,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5921,13 +5921,13 @@
           "team": "ARS",
           "player_id": 4,
           "position": 3,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5972,13 +5972,13 @@
           "team": "ARS",
           "player_id": 15,
           "position": 6,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6063,7 +6063,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 3,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6125,13 +6125,13 @@
           "team": "FUL",
           "player_id": 254,
           "position": 15,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
