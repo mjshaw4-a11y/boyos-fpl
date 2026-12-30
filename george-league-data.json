@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-30T22:20:26.690Z",
+  "generated_at": "2026-12-30T22:24:32.520Z",
   "latest_gameweek": 18,
   "events": [
     {
@@ -378,7 +378,7 @@
       "kickoff_time": "2026-12-30T20:15:00Z",
       "started": true,
       "finished": false,
-      "finished_provisional": false,
+      "finished_provisional": true,
       "team_h_score": 2,
       "team_a_score": 5
     },
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 18,
       "total_points": 1145,
-      "overall_rank": 479872,
+      "overall_rank": 479871,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 12,
       "total_points": 1129,
-      "overall_rank": 695596,
+      "overall_rank": 695595,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 23,
       "total_points": 979,
-      "overall_rank": 4934675,
+      "overall_rank": 4934665,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -1005,7 +1005,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1145,
-      "overall_rank": 479872,
+      "overall_rank": 479871,
       "latest_gameweek": 18,
       "gameweek_points": 18,
       "transfer_cost": 0,
@@ -2823,7 +2823,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1129,
-      "overall_rank": 695596,
+      "overall_rank": 695595,
       "latest_gameweek": 18,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -4411,7 +4411,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 979,
-      "overall_rank": 4934675,
+      "overall_rank": 4934665,
       "latest_gameweek": 18,
       "gameweek_points": 23,
       "transfer_cost": 0,
