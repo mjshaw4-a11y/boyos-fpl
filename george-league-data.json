@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-30T22:10:27.239Z",
+  "generated_at": "2026-12-30T22:15:45.504Z",
   "latest_gameweek": 18,
   "events": [
     {
@@ -380,7 +380,7 @@
       "finished": false,
       "finished_provisional": false,
       "team_h_score": 2,
-      "team_a_score": 3
+      "team_a_score": 5
     },
     {
       "id": 177,
@@ -390,7 +390,7 @@
       "kickoff_time": "2026-12-30T20:15:00Z",
       "started": true,
       "finished": false,
-      "finished_provisional": false,
+      "finished_provisional": true,
       "team_h_score": 0,
       "team_a_score": 4
     }
@@ -526,8 +526,8 @@
       "gameweek_points": 18,
       "transfer_cost": 0,
       "net_gameweek_points": 18,
-      "total_points": 1135,
-      "overall_rank": 540665,
+      "total_points": 1145,
+      "overall_rank": 479873,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 12,
       "total_points": 1129,
-      "overall_rank": 618650,
+      "overall_rank": 695597,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 23,
       "transfer_cost": 0,
       "net_gameweek_points": 23,
-      "total_points": 969,
-      "overall_rank": 5140905,
+      "total_points": 979,
+      "overall_rank": 4934690,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -636,7 +636,7 @@
       },
       {
         "name": "Joe",
-        "value": 51.7
+        "value": 51.3
       },
       {
         "name": "Curlo",
@@ -650,7 +650,7 @@
       },
       {
         "name": "Joe",
-        "value": 113
+        "value": 115
       },
       {
         "name": "George",
@@ -1004,8 +1004,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 1135,
-      "overall_rank": 540665,
+      "total_points": 1145,
+      "overall_rank": 479873,
       "latest_gameweek": 18,
       "gameweek_points": 18,
       "transfer_cost": 0,
@@ -2250,9 +2250,9 @@
           "vice_captain": "João Pedro",
           "vice_points": 5,
           "vice_minutes": 10,
-          "best_starting_player": "Rashford",
-          "best_starting_points": 14,
-          "captain_points_missed_vs_best_starter": 12,
+          "best_starting_player": "Wirtz",
+          "best_starting_points": 16,
+          "captain_points_missed_vs_best_starter": 14,
           "chip": null
         }
       ],
@@ -2274,8 +2274,8 @@
         "total_bench_points": 164,
         "average_bench_points": 9.1,
         "captain_raw_points": 121,
-        "captain_efficiency_pct_vs_best_starter": 51.7,
-        "captain_points_missed_vs_best_starter": 113,
+        "captain_efficiency_pct_vs_best_starter": 51.3,
+        "captain_points_missed_vs_best_starter": 115,
         "chips_used": [
           {
             "name": "3xc",
@@ -2460,17 +2460,17 @@
           "team": "LIV",
           "player_id": 366,
           "position": 6,
-          "raw_points": 6,
+          "raw_points": 16,
           "multiplier": 1,
-          "counted_points": 6,
+          "counted_points": 16,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 87,
-          "goals": 0,
-          "assists": 1,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 2,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 3
         },
         {
           "player": "Rudoni",
@@ -2823,7 +2823,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1129,
-      "overall_rank": 618650,
+      "overall_rank": 695597,
       "latest_gameweek": 18,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -2921,9 +2921,9 @@
           "in_minutes": 81,
           "out": "Szoboszlai",
           "out_id": 368,
-          "out_points": 7,
-          "out_minutes": 87,
-          "gross_pl": -5,
+          "out_points": 11,
+          "out_minutes": 90,
+          "gross_pl": -9,
           "time": "2026-12-29T09:30:48.886688Z"
         },
         {
@@ -2935,9 +2935,9 @@
           "in_minutes": 90,
           "out": "Wirtz",
           "out_id": 366,
-          "out_points": 6,
-          "out_minutes": 87,
-          "gross_pl": -2,
+          "out_points": 16,
+          "out_minutes": 90,
+          "gross_pl": -12,
           "time": "2026-12-29T09:30:48.886811Z"
         },
         {
@@ -3301,9 +3301,9 @@
           "in_minutes": 81,
           "out": "Szoboszlai",
           "out_id": 368,
-          "out_points": 7,
-          "out_minutes": 87,
-          "gross_pl": -5,
+          "out_points": 11,
+          "out_minutes": 90,
+          "gross_pl": -9,
           "time": "2026-12-29T09:30:48.886688Z"
         },
         {
@@ -3315,9 +3315,9 @@
           "in_minutes": 90,
           "out": "Wirtz",
           "out_id": 366,
-          "out_points": 6,
-          "out_minutes": 87,
-          "gross_pl": -2,
+          "out_points": 16,
+          "out_minutes": 90,
+          "gross_pl": -12,
           "time": "2026-12-29T09:30:48.886811Z"
         },
         {
@@ -3500,8 +3500,8 @@
             "count": 9,
             "chip": "freehit",
             "transfer_cost": 0,
-            "gross_pl": 24,
-            "net_pl": 24,
+            "gross_pl": 10,
+            "net_pl": 10,
             "transfers": [
               {
                 "in": "Colwill",
@@ -3531,12 +3531,12 @@
               {
                 "in": "Lewis-Potter",
                 "out": "Szoboszlai",
-                "gross_pl": -5
+                "gross_pl": -9
               },
               {
                 "in": "Ødegaard",
                 "out": "Wirtz",
-                "gross_pl": -2
+                "gross_pl": -12
               },
               {
                 "in": "João Pedro",
@@ -3551,11 +3551,11 @@
             ]
           }
         ],
-        "gross_player_points_all": 76,
+        "gross_player_points_all": 62,
         "gross_player_points_normal": 19,
         "hit_cost": 0,
         "hit_count_equivalent": 0,
-        "net_pl_all": 76,
+        "net_pl_all": 62,
         "net_pl_normal": 19,
         "best_normal_transfer": {
           "gameweek": 12,
@@ -3604,9 +3604,9 @@
         ]
       },
       "transfer_pl": {
-        "gross_player_points": 76,
+        "gross_player_points": 62,
         "hit_cost": 0,
-        "net": 76
+        "net": 62
       },
       "captain_history": [
         {
@@ -4410,8 +4410,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 969,
-      "overall_rank": 5140905,
+      "total_points": 979,
+      "overall_rank": 4934690,
       "latest_gameweek": 18,
       "gameweek_points": 23,
       "transfer_cost": 0,
@@ -5812,7 +5812,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 26,
+          "minutes": 29,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5978,17 +5978,17 @@
           "team": "LIV",
           "player_id": 366,
           "position": 8,
-          "raw_points": 6,
+          "raw_points": 16,
           "multiplier": 1,
-          "counted_points": 6,
+          "counted_points": 16,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 87,
-          "goals": 0,
-          "assists": 1,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 2,
           "clean_sheets": 0,
-          "bonus": 1
+          "bonus": 3
         },
         {
           "player": "Haaland",
@@ -6069,7 +6069,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 26,
+          "minutes": 29,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
