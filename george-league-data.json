@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-30T23:20:41.705Z",
+  "generated_at": "2026-12-30T23:25:30.487Z",
   "latest_gameweek": 18,
   "events": [
     {
@@ -523,9 +523,9 @@
       "name": "Joe",
       "manager": "Joe Burke",
       "team_name": "Roper To Beat",
-      "gameweek_points": 18,
+      "gameweek_points": 63,
       "transfer_cost": 0,
-      "net_gameweek_points": 18,
+      "net_gameweek_points": 63,
       "total_points": 1145,
       "overall_rank": 479868,
       "previous_league_rank": 1,
@@ -536,9 +536,9 @@
       "name": "George",
       "manager": "George Lane",
       "team_name": "TheRoseGardeb",
-      "gameweek_points": 12,
+      "gameweek_points": 50,
       "transfer_cost": 0,
-      "net_gameweek_points": 12,
+      "net_gameweek_points": 50,
       "total_points": 1129,
       "overall_rank": 695589,
       "previous_league_rank": 2,
@@ -549,9 +549,9 @@
       "name": "Curlo",
       "manager": "Matthew Shaw",
       "team_name": "Victor Moses Lawn",
-      "gameweek_points": 23,
+      "gameweek_points": 64,
       "transfer_cost": 0,
-      "net_gameweek_points": 23,
+      "net_gameweek_points": 64,
       "total_points": 979,
       "overall_rank": 4934636,
       "previous_league_rank": 3,
@@ -618,15 +618,15 @@
     "bench_points": [
       {
         "name": "George",
-        "value": 228
+        "value": 251
       },
       {
         "name": "Curlo",
-        "value": 178
+        "value": 179
       },
       {
         "name": "Joe",
-        "value": 164
+        "value": 172
       }
     ],
     "captain_efficiency": [
@@ -980,19 +980,19 @@
       },
       "18": {
         "winner": "Curlo",
-        "score": 23,
+        "score": 64,
         "rankings": [
           {
             "name": "Curlo",
-            "net_points": 23
+            "net_points": 64
           },
           {
             "name": "Joe",
-            "net_points": 18
+            "net_points": 63
           },
           {
             "name": "George",
-            "net_points": 12
+            "net_points": 50
           }
         ]
       }
@@ -1007,10 +1007,10 @@
       "total_points": 1145,
       "overall_rank": 479868,
       "latest_gameweek": 18,
-      "gameweek_points": 18,
+      "gameweek_points": 63,
       "transfer_cost": 0,
-      "net_gameweek_points": 18,
-      "points_on_bench": 8,
+      "net_gameweek_points": 63,
+      "points_on_bench": 16,
       "captain": {
         "player": "Haaland",
         "raw_points": 2,
@@ -2258,7 +2258,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 18,
-        "average_net_gw_score": 61.1,
+        "average_net_gw_score": 63.6,
         "best_gameweek": {
           "gameweek": 6,
           "points": 100,
@@ -2266,13 +2266,13 @@
           "net_points": 100
         },
         "worst_gameweek": {
-          "gameweek": 18,
-          "points": 18,
+          "gameweek": 11,
+          "points": 31,
           "hit": 0,
-          "net_points": 18
+          "net_points": 31
         },
-        "total_bench_points": 164,
-        "average_bench_points": 9.1,
+        "total_bench_points": 172,
+        "average_bench_points": 9.6,
         "captain_raw_points": 121,
         "captain_efficiency_pct_vs_best_starter": 51.3,
         "captain_points_missed_vs_best_starter": 115,
@@ -2807,12 +2807,12 @@
         },
         {
           "gameweek": 18,
-          "points": 18,
-          "net_points": 18,
-          "total_points": 1082,
-          "overall_rank": 398543,
+          "points": 63,
+          "net_points": 63,
+          "total_points": 1100,
+          "overall_rank": 398389,
           "transfer_cost": 0,
-          "points_on_bench": 8,
+          "points_on_bench": 16,
           "chip": null
         }
       ]
@@ -2825,10 +2825,10 @@
       "total_points": 1129,
       "overall_rank": 695589,
       "latest_gameweek": 18,
-      "gameweek_points": 12,
+      "gameweek_points": 50,
       "transfer_cost": 0,
-      "net_gameweek_points": 12,
-      "points_on_bench": 3,
+      "net_gameweek_points": 50,
+      "points_on_bench": 26,
       "captain": {
         "player": "Haaland",
         "raw_points": 2,
@@ -3846,7 +3846,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 18,
-        "average_net_gw_score": 60.6,
+        "average_net_gw_score": 62.7,
         "best_gameweek": {
           "gameweek": 7,
           "points": 87,
@@ -3854,13 +3854,13 @@
           "net_points": 87
         },
         "worst_gameweek": {
-          "gameweek": 18,
-          "points": 12,
+          "gameweek": 14,
+          "points": 34,
           "hit": 0,
-          "net_points": 12
+          "net_points": 34
         },
-        "total_bench_points": 228,
-        "average_bench_points": 12.7,
+        "total_bench_points": 251,
+        "average_bench_points": 13.9,
         "captain_raw_points": 124,
         "captain_efficiency_pct_vs_best_starter": 53.4,
         "captain_points_missed_vs_best_starter": 108,
@@ -4395,12 +4395,12 @@
         },
         {
           "gameweek": 18,
-          "points": 12,
-          "net_points": 12,
-          "total_points": 1079,
-          "overall_rank": 432182,
+          "points": 50,
+          "net_points": 50,
+          "total_points": 1091,
+          "overall_rank": 509272,
           "transfer_cost": 0,
-          "points_on_bench": 3,
+          "points_on_bench": 26,
           "chip": "freehit"
         }
       ]
@@ -4413,10 +4413,10 @@
       "total_points": 979,
       "overall_rank": 4934636,
       "latest_gameweek": 18,
-      "gameweek_points": 23,
+      "gameweek_points": 64,
       "transfer_cost": 0,
-      "net_gameweek_points": 23,
-      "points_on_bench": 4,
+      "net_gameweek_points": 64,
+      "points_on_bench": 5,
       "captain": {
         "player": "Haaland",
         "raw_points": 2,
@@ -5747,7 +5747,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 18,
-        "average_net_gw_score": 52.1,
+        "average_net_gw_score": 54.4,
         "best_gameweek": {
           "gameweek": 16,
           "points": 86,
@@ -5755,12 +5755,12 @@
           "net_points": 86
         },
         "worst_gameweek": {
-          "gameweek": 18,
-          "points": 23,
-          "hit": 0,
-          "net_points": 23
+          "gameweek": 6,
+          "points": 33,
+          "hit": 4,
+          "net_points": 29
         },
-        "total_bench_points": 178,
+        "total_bench_points": 179,
         "average_bench_points": 9.9,
         "captain_raw_points": 92,
         "captain_efficiency_pct_vs_best_starter": 44.2,
@@ -6291,12 +6291,12 @@
         },
         {
           "gameweek": 18,
-          "points": 23,
-          "net_points": 23,
-          "total_points": 915,
-          "overall_rank": 5291474,
+          "points": 64,
+          "net_points": 64,
+          "total_points": 938,
+          "overall_rank": 5040337,
           "transfer_cost": 0,
-          "points_on_bench": 4,
+          "points_on_bench": 5,
           "chip": null
         }
       ]
