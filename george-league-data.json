@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-29T23:55:42.381Z",
+  "generated_at": "2026-12-30T00:00:45.733Z",
   "latest_gameweek": 18,
   "events": [
     {
@@ -536,9 +536,9 @@
       "name": "George",
       "manager": "George Lane",
       "team_name": "TheRoseGardeb",
-      "gameweek_points": 0,
+      "gameweek_points": 12,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 12,
       "total_points": 1091,
       "overall_rank": 509271,
       "previous_league_rank": 2,
@@ -618,7 +618,7 @@
     "bench_points": [
       {
         "name": "George",
-        "value": 225
+        "value": 228
       },
       {
         "name": "Curlo",
@@ -992,7 +992,7 @@
           },
           {
             "name": "George",
-            "net_points": 0
+            "net_points": 12
           }
         ]
       }
@@ -2839,10 +2839,10 @@
       "total_points": 1091,
       "overall_rank": 509271,
       "latest_gameweek": 18,
-      "gameweek_points": 0,
+      "gameweek_points": 12,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
-      "points_on_bench": 0,
+      "net_gameweek_points": 12,
+      "points_on_bench": 3,
       "captain": {
         "player": "Haaland",
         "raw_points": 2,
@@ -3860,7 +3860,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 18,
-        "average_net_gw_score": 59.9,
+        "average_net_gw_score": 60.6,
         "best_gameweek": {
           "gameweek": 7,
           "points": 87,
@@ -3869,12 +3869,12 @@
         },
         "worst_gameweek": {
           "gameweek": 18,
-          "points": 0,
+          "points": 12,
           "hit": 0,
-          "net_points": 0
+          "net_points": 12
         },
-        "total_bench_points": 225,
-        "average_bench_points": 12.5,
+        "total_bench_points": 228,
+        "average_bench_points": 12.7,
         "captain_raw_points": 124,
         "captain_efficiency_pct_vs_best_starter": 55.4,
         "captain_points_missed_vs_best_starter": 100,
@@ -4409,12 +4409,12 @@
         },
         {
           "gameweek": 18,
-          "points": 0,
-          "net_points": 0,
+          "points": 12,
+          "net_points": 12,
           "total_points": 1079,
           "overall_rank": 432182,
           "transfer_cost": 0,
-          "points_on_bench": 0,
+          "points_on_bench": 3,
           "chip": "freehit"
         }
       ]
