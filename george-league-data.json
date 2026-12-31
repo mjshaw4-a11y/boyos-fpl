@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-31T09:00:35.098Z",
+  "generated_at": "2026-12-31T09:05:27.567Z",
   "latest_gameweek": 18,
   "events": [
     {
@@ -281,7 +281,7 @@
       "team_a": 13,
       "kickoff_time": "2026-12-29T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 0,
       "team_a_score": 5
@@ -293,7 +293,7 @@
       "team_a": 5,
       "kickoff_time": "2026-12-29T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 1,
       "team_a_score": 1
@@ -305,7 +305,7 @@
       "team_a": 15,
       "kickoff_time": "2026-12-29T20:15:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 0,
       "team_a_score": 0
@@ -317,7 +317,7 @@
       "team_a": 4,
       "kickoff_time": "2026-12-30T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 1,
       "team_a_score": 3
@@ -329,7 +329,7 @@
       "team_a": 3,
       "kickoff_time": "2026-12-30T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 0,
       "team_a_score": 2
@@ -341,7 +341,7 @@
       "team_a": 1,
       "kickoff_time": "2026-12-30T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 1,
       "team_a_score": 2
@@ -353,7 +353,7 @@
       "team_a": 20,
       "kickoff_time": "2026-12-30T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 2,
       "team_a_score": 0
@@ -365,7 +365,7 @@
       "team_a": 18,
       "kickoff_time": "2026-12-30T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 2,
       "team_a_score": 2
@@ -377,7 +377,7 @@
       "team_a": 14,
       "kickoff_time": "2026-12-30T20:15:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 2,
       "team_a_score": 5
@@ -389,7 +389,7 @@
       "team_a": 6,
       "kickoff_time": "2026-12-30T20:15:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "team_h_score": 0,
       "team_a_score": 4
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 64,
       "total_points": 978,
-      "overall_rank": 4940355,
+      "overall_rank": 4940356,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -4411,7 +4411,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 978,
-      "overall_rank": 4940355,
+      "overall_rank": 4940356,
       "latest_gameweek": 18,
       "gameweek_points": 64,
       "transfer_cost": 0,
