@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-31T12:40:41.048Z",
+  "generated_at": "2026-12-31T12:45:22.482Z",
   "latest_gameweek": 18,
   "events": [
     {
@@ -129,7 +129,7 @@
       "id": 18,
       "name": "Gameweek 18",
       "deadline_time": "2026-12-29T18:00:00Z",
-      "finished": false,
+      "finished": true,
       "data_checked": false
     },
     {
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 46,
       "total_points": 1054,
-      "overall_rank": 2471433,
+      "overall_rank": 2471434,
       "previous_boyos_rank": 2,
       "rank_change": -1
     },
@@ -5388,7 +5388,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 1054,
-      "overall_rank": 2471433,
+      "overall_rank": 2471434,
       "latest_gameweek": 18,
       "gameweek_points": 46,
       "transfer_cost": 0,
