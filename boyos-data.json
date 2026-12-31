@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2026-12-31T12:45:22.482Z",
+  "generated_at": "2026-12-31T12:50:29.780Z",
   "latest_gameweek": 18,
   "events": [
     {
@@ -130,7 +130,7 @@
       "name": "Gameweek 18",
       "deadline_time": "2026-12-29T18:00:00Z",
       "finished": true,
-      "data_checked": false
+      "data_checked": true
     },
     {
       "id": 19,
@@ -3931,8 +3931,8 @@
           "gameweek": 18,
           "points": 69,
           "net_points": 69,
-          "total_points": 1145,
-          "overall_rank": 479868,
+          "total_points": 1151,
+          "overall_rank": 405705,
           "transfer_cost": 0,
           "points_on_bench": 11,
           "chip": null
@@ -5375,7 +5375,7 @@
           "points": 65,
           "net_points": 65,
           "total_points": 1068,
-          "overall_rank": 2041033,
+          "overall_rank": 2057951,
           "transfer_cost": 0,
           "points_on_bench": 36,
           "chip": null
@@ -6556,8 +6556,8 @@
           "gameweek": 18,
           "points": 46,
           "net_points": 46,
-          "total_points": 1052,
-          "overall_rank": 2509453,
+          "total_points": 1054,
+          "overall_rank": 2471429,
           "transfer_cost": 0,
           "points_on_bench": 10,
           "chip": null
@@ -8121,8 +8121,8 @@
           "gameweek": 18,
           "points": 69,
           "net_points": 69,
-          "total_points": 1028,
-          "overall_rank": 3279172,
+          "total_points": 1033,
+          "overall_rank": 3147072,
           "transfer_cost": 0,
           "points_on_bench": 13,
           "chip": null
@@ -9771,7 +9771,7 @@
           "points": 64,
           "net_points": 64,
           "total_points": 979,
-          "overall_rank": 4934634,
+          "overall_rank": 4987826,
           "transfer_cost": 0,
           "points_on_bench": 6,
           "chip": null
