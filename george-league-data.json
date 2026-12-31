@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-31T10:15:41.789Z",
+  "generated_at": "2026-12-31T10:20:26.516Z",
   "latest_gameweek": 18,
   "events": [
     {
@@ -523,9 +523,9 @@
       "name": "Joe",
       "manager": "Joe Burke",
       "team_name": "Roper To Beat",
-      "gameweek_points": 63,
+      "gameweek_points": 69,
       "transfer_cost": 0,
-      "net_gameweek_points": 63,
+      "net_gameweek_points": 69,
       "total_points": 1145,
       "overall_rank": 465566,
       "previous_league_rank": 1,
@@ -622,11 +622,11 @@
       },
       {
         "name": "Curlo",
-        "value": 179
+        "value": 180
       },
       {
         "name": "Joe",
-        "value": 172
+        "value": 167
       }
     ],
     "captain_efficiency": [
@@ -660,7 +660,7 @@
     "weekly_wins": [
       {
         "name": "Joe",
-        "wins": 8
+        "wins": 9
       },
       {
         "name": "George",
@@ -668,7 +668,7 @@
       },
       {
         "name": "Curlo",
-        "wins": 4
+        "wins": 3
       }
     ],
     "weekly_winners": {
@@ -979,16 +979,16 @@
         ]
       },
       "18": {
-        "winner": "Curlo",
-        "score": 64,
+        "winner": "Joe",
+        "score": 69,
         "rankings": [
+          {
+            "name": "Joe",
+            "net_points": 69
+          },
           {
             "name": "Curlo",
             "net_points": 64
-          },
-          {
-            "name": "Joe",
-            "net_points": 63
           },
           {
             "name": "George",
@@ -1007,10 +1007,10 @@
       "total_points": 1145,
       "overall_rank": 465566,
       "latest_gameweek": 18,
-      "gameweek_points": 63,
+      "gameweek_points": 69,
       "transfer_cost": 0,
-      "net_gameweek_points": 63,
-      "points_on_bench": 16,
+      "net_gameweek_points": 69,
+      "points_on_bench": 11,
       "captain": {
         "player": "Haaland",
         "raw_points": 2,
@@ -2258,7 +2258,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 18,
-        "average_net_gw_score": 63.6,
+        "average_net_gw_score": 63.9,
         "best_gameweek": {
           "gameweek": 6,
           "points": 100,
@@ -2271,8 +2271,8 @@
           "hit": 0,
           "net_points": 31
         },
-        "total_bench_points": 172,
-        "average_bench_points": 9.6,
+        "total_bench_points": 167,
+        "average_bench_points": 9.3,
         "captain_raw_points": 121,
         "captain_efficiency_pct_vs_best_starter": 51.3,
         "captain_points_missed_vs_best_starter": 115,
@@ -2352,20 +2352,20 @@
           "bonus": 0
         },
         {
-          "player": "Mykolenko",
-          "team": "EVE",
-          "player_id": 233,
+          "player": "Gvardiol",
+          "team": "MCI",
+          "player_id": 391,
           "position": 15,
-          "raw_points": 6,
+          "raw_points": 0,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 90,
+          "minutes": 0,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 0
         }
       ],
@@ -2388,20 +2388,20 @@
           "bonus": 0
         },
         {
-          "player": "Gvardiol",
-          "team": "MCI",
-          "player_id": 391,
+          "player": "Mykolenko",
+          "team": "EVE",
+          "player_id": 233,
           "position": 2,
-          "raw_points": 0,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 90,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 0,
+          "clean_sheets": 1,
           "bonus": 0
         },
         {
@@ -2439,61 +2439,10 @@
           "bonus": 0
         },
         {
-          "player": "Rashford",
-          "team": "MUN",
-          "player_id": 429,
-          "position": 5,
-          "raw_points": 14,
-          "multiplier": 1,
-          "counted_points": 14,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 90,
-          "goals": 1,
-          "assists": 1,
-          "clean_sheets": 1,
-          "bonus": 3
-        },
-        {
-          "player": "Wirtz",
-          "team": "LIV",
-          "player_id": 366,
-          "position": 6,
-          "raw_points": 16,
-          "multiplier": 1,
-          "counted_points": 16,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 90,
-          "goals": 1,
-          "assists": 2,
-          "clean_sheets": 0,
-          "bonus": 3
-        },
-        {
-          "player": "Rudoni",
-          "team": "COV",
-          "player_id": 183,
-          "position": 7,
-          "raw_points": 9,
-          "multiplier": 1,
-          "counted_points": 9,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 80,
-          "goals": 1,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 2
-        },
-        {
           "player": "Enzo",
           "team": "MCI",
           "player_id": 155,
-          "position": 8,
+          "position": 5,
           "raw_points": 0,
           "multiplier": 1,
           "counted_points": 0,
@@ -2507,10 +2456,78 @@
           "bonus": 0
         },
         {
+          "player": "Rudoni",
+          "team": "COV",
+          "player_id": 183,
+          "position": 6,
+          "raw_points": 9,
+          "multiplier": 1,
+          "counted_points": 9,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 80,
+          "goals": 1,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 2
+        },
+        {
+          "player": "Wirtz",
+          "team": "LIV",
+          "player_id": 366,
+          "position": 7,
+          "raw_points": 16,
+          "multiplier": 1,
+          "counted_points": 16,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 2,
+          "clean_sheets": 0,
+          "bonus": 3
+        },
+        {
+          "player": "Rashford",
+          "team": "MUN",
+          "player_id": 429,
+          "position": 8,
+          "raw_points": 14,
+          "multiplier": 1,
+          "counted_points": 14,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 90,
+          "goals": 1,
+          "assists": 1,
+          "clean_sheets": 1,
+          "bonus": 3
+        },
+        {
+          "player": "Haaland",
+          "team": "MCI",
+          "player_id": 411,
+          "position": 9,
+          "raw_points": 2,
+          "multiplier": 2,
+          "counted_points": 4,
+          "captain": true,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 1,
+          "bonus": 0
+        },
+        {
           "player": "Calvert-Lewin",
           "team": "LEE",
           "player_id": 346,
-          "position": 9,
+          "position": 10,
           "raw_points": 6,
           "multiplier": 1,
           "counted_points": 6,
@@ -2527,7 +2544,7 @@
           "player": "João Pedro",
           "team": "CHE",
           "player_id": 165,
-          "position": 10,
+          "position": 11,
           "raw_points": 5,
           "multiplier": 1,
           "counted_points": 5,
@@ -2538,23 +2555,6 @@
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Haaland",
-          "team": "MCI",
-          "player_id": 411,
-          "position": 11,
-          "raw_points": 2,
-          "multiplier": 2,
-          "counted_points": 4,
-          "captain": true,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 1,
           "bonus": 0
         },
         {
@@ -2609,20 +2609,20 @@
           "bonus": 0
         },
         {
-          "player": "Mykolenko",
-          "team": "EVE",
-          "player_id": 233,
+          "player": "Gvardiol",
+          "team": "MCI",
+          "player_id": 391,
           "position": 15,
-          "raw_points": 6,
+          "raw_points": 0,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 90,
+          "minutes": 0,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 0
         }
       ],
@@ -2807,12 +2807,12 @@
         },
         {
           "gameweek": 18,
-          "points": 63,
-          "net_points": 63,
-          "total_points": 1100,
-          "overall_rank": 398389,
+          "points": 69,
+          "net_points": 69,
+          "total_points": 1145,
+          "overall_rank": 479868,
           "transfer_cost": 0,
-          "points_on_bench": 16,
+          "points_on_bench": 11,
           "chip": null
         }
       ]
@@ -4397,8 +4397,8 @@
           "gameweek": 18,
           "points": 50,
           "net_points": 50,
-          "total_points": 1091,
-          "overall_rank": 509272,
+          "total_points": 1129,
+          "overall_rank": 695589,
           "transfer_cost": 0,
           "points_on_bench": 26,
           "chip": "freehit"
@@ -4416,7 +4416,7 @@
       "gameweek_points": 64,
       "transfer_cost": 0,
       "net_gameweek_points": 64,
-      "points_on_bench": 5,
+      "points_on_bench": 6,
       "captain": {
         "player": "Haaland",
         "raw_points": 2,
@@ -5760,8 +5760,8 @@
           "hit": 4,
           "net_points": 29
         },
-        "total_bench_points": 179,
-        "average_bench_points": 9.9,
+        "total_bench_points": 180,
+        "average_bench_points": 10,
         "captain_raw_points": 92,
         "captain_efficiency_pct_vs_best_starter": 44.4,
         "captain_points_missed_vs_best_starter": 115,
@@ -5819,17 +5819,17 @@
           "bonus": 0
         },
         {
-          "player": "Egan",
-          "team": "HUL",
-          "player_id": 277,
+          "player": "Calafiori",
+          "team": "ARS",
+          "player_id": 8,
           "position": 14,
-          "raw_points": 1,
+          "raw_points": 0,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 68,
+          "minutes": 0,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5872,34 +5872,17 @@
           "bonus": 0
         },
         {
-          "player": "Calafiori",
-          "team": "ARS",
-          "player_id": 8,
+          "player": "Egan",
+          "team": "HUL",
+          "player_id": 277,
           "position": 2,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 0
-        },
-        {
-          "player": "Gabriel",
-          "team": "ARS",
-          "player_id": 4,
-          "position": 3,
-          "raw_points": 2,
-          "multiplier": 1,
-          "counted_points": 2,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 90,
+          "minutes": 68,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5909,7 +5892,7 @@
           "player": "Muharemović",
           "team": "LEE",
           "player_id": 334,
-          "position": 4,
+          "position": 3,
           "raw_points": 6,
           "multiplier": 1,
           "counted_points": 6,
@@ -5920,6 +5903,23 @@
           "goals": 0,
           "assists": 0,
           "clean_sheets": 1,
+          "bonus": 0
+        },
+        {
+          "player": "Gabriel",
+          "team": "ARS",
+          "player_id": 4,
+          "position": 4,
+          "raw_points": 2,
+          "multiplier": 1,
+          "counted_points": 2,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
           "bonus": 0
         },
         {
@@ -5940,27 +5940,10 @@
           "bonus": 0
         },
         {
-          "player": "Ødegaard",
-          "team": "ARS",
-          "player_id": 15,
-          "position": 6,
-          "raw_points": 4,
-          "multiplier": 1,
-          "counted_points": 4,
-          "captain": false,
-          "vice_captain": false,
-          "bench": false,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "bonus": 2
-        },
-        {
           "player": "Rogers",
           "team": "CHE",
           "player_id": 40,
-          "position": 7,
+          "position": 6,
           "raw_points": 16,
           "multiplier": 1,
           "counted_points": 16,
@@ -5977,7 +5960,7 @@
           "player": "Wirtz",
           "team": "LIV",
           "player_id": 366,
-          "position": 8,
+          "position": 7,
           "raw_points": 16,
           "multiplier": 1,
           "counted_points": 16,
@@ -5989,6 +5972,23 @@
           "assists": 2,
           "clean_sheets": 0,
           "bonus": 3
+        },
+        {
+          "player": "Ødegaard",
+          "team": "ARS",
+          "player_id": 15,
+          "position": 8,
+          "raw_points": 4,
+          "multiplier": 1,
+          "counted_points": 4,
+          "captain": false,
+          "vice_captain": false,
+          "bench": false,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "bonus": 2
         },
         {
           "player": "Haaland",
@@ -6076,17 +6076,17 @@
           "bonus": 0
         },
         {
-          "player": "Egan",
-          "team": "HUL",
-          "player_id": 277,
+          "player": "Calafiori",
+          "team": "ARS",
+          "player_id": 8,
           "position": 14,
-          "raw_points": 1,
+          "raw_points": 0,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 68,
+          "minutes": 0,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6293,10 +6293,10 @@
           "gameweek": 18,
           "points": 64,
           "net_points": 64,
-          "total_points": 938,
-          "overall_rank": 5040337,
+          "total_points": 979,
+          "overall_rank": 4934634,
           "transfer_cost": 0,
-          "points_on_bench": 5,
+          "points_on_bench": 6,
           "chip": null
         }
       ]
