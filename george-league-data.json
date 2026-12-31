@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2026-12-31T02:20:42.467Z",
+  "generated_at": "2026-12-31T02:25:25.266Z",
   "latest_gameweek": 18,
   "events": [
     {
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 63,
       "total_points": 1145,
-      "overall_rank": 481436,
+      "overall_rank": 473071,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 50,
       "total_points": 1129,
-      "overall_rank": 697250,
+      "overall_rank": 686728,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 64,
       "transfer_cost": 0,
       "net_gameweek_points": 64,
-      "total_points": 979,
-      "overall_rank": 4937780,
+      "total_points": 978,
+      "overall_rank": 4954588,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -640,16 +640,16 @@
       },
       {
         "name": "Curlo",
-        "value": 44.2
+        "value": 44.4
       }
     ],
     "captain_regret": [
       {
-        "name": "Curlo",
-        "value": 116
+        "name": "Joe",
+        "value": 115
       },
       {
-        "name": "Joe",
+        "name": "Curlo",
         "value": 115
       },
       {
@@ -1005,7 +1005,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1145,
-      "overall_rank": 481436,
+      "overall_rank": 473071,
       "latest_gameweek": 18,
       "gameweek_points": 63,
       "transfer_cost": 0,
@@ -2823,7 +2823,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1129,
-      "overall_rank": 697250,
+      "overall_rank": 686728,
       "latest_gameweek": 18,
       "gameweek_points": 50,
       "transfer_cost": 0,
@@ -4410,8 +4410,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 979,
-      "overall_rank": 4937780,
+      "total_points": 978,
+      "overall_rank": 4954588,
       "latest_gameweek": 18,
       "gameweek_points": 64,
       "transfer_cost": 0,
@@ -4425,7 +4425,7 @@
       },
       "vice_captain": {
         "player": "Rogers",
-        "raw_points": 17,
+        "raw_points": 16,
         "minutes": 90
       },
       "active_chip": null,
@@ -5737,11 +5737,11 @@
           "captain_points": 2,
           "captain_minutes": 90,
           "vice_captain": "Rogers",
-          "vice_points": 17,
+          "vice_points": 16,
           "vice_minutes": 90,
           "best_starting_player": "Rogers",
-          "best_starting_points": 17,
-          "captain_points_missed_vs_best_starter": 15,
+          "best_starting_points": 16,
+          "captain_points_missed_vs_best_starter": 14,
           "chip": null
         }
       ],
@@ -5763,8 +5763,8 @@
         "total_bench_points": 179,
         "average_bench_points": 9.9,
         "captain_raw_points": 92,
-        "captain_efficiency_pct_vs_best_starter": 44.2,
-        "captain_points_missed_vs_best_starter": 116,
+        "captain_efficiency_pct_vs_best_starter": 44.4,
+        "captain_points_missed_vs_best_starter": 115,
         "chips_used": [
           {
             "name": "wildcard",
@@ -5961,9 +5961,9 @@
           "team": "CHE",
           "player_id": 40,
           "position": 7,
-          "raw_points": 17,
+          "raw_points": 16,
           "multiplier": 1,
-          "counted_points": 17,
+          "counted_points": 16,
           "captain": false,
           "vice_captain": true,
           "bench": false,
@@ -5971,7 +5971,7 @@
           "goals": 1,
           "assists": 2,
           "clean_sheets": 1,
-          "bonus": 3
+          "bonus": 2
         },
         {
           "player": "Wirtz",
