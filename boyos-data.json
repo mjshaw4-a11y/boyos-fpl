@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2027-01-01T21:40:23.534Z",
+  "generated_at": "2027-01-01T21:45:24.463Z",
   "latest_gameweek": 19,
   "events": [
     {
@@ -284,7 +284,7 @@
       "finished": false,
       "finished_provisional": false,
       "team_h_score": 3,
-      "team_a_score": 0
+      "team_a_score": 1
     },
     {
       "id": 184,
@@ -526,8 +526,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 1169,
-      "overall_rank": 352394,
+      "total_points": 1165,
+      "overall_rank": 350200,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -539,8 +539,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 1087,
-      "overall_rank": 1825126,
+      "total_points": 1082,
+      "overall_rank": 1867730,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 1066,
-      "overall_rank": 2411876,
+      "overall_rank": 2324685,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -565,8 +565,8 @@
       "gameweek_points": 0,
       "transfer_cost": 4,
       "net_gameweek_points": -4,
-      "total_points": 1042,
-      "overall_rank": 3161974,
+      "total_points": 1033,
+      "overall_rank": 3370116,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -578,8 +578,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 998,
-      "overall_rank": 4606487,
+      "total_points": 993,
+      "overall_rank": 4701903,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -598,9 +598,9 @@
           "opponent": "EVE",
           "home": true,
           "kickoff_time": "2027-01-01T20:00:00Z",
-          "minutes": 78,
-          "points": 6,
-          "counted_points": 6
+          "minutes": 83,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Calvert-Lewin",
@@ -612,7 +612,7 @@
           "opponent": "EVE",
           "home": true,
           "kickoff_time": "2027-01-01T20:00:00Z",
-          "minutes": 78,
+          "minutes": 83,
           "points": 12,
           "counted_points": 12
         },
@@ -626,7 +626,7 @@
           "opponent": "LEE",
           "home": false,
           "kickoff_time": "2027-01-01T20:00:00Z",
-          "minutes": 78,
+          "minutes": 83,
           "points": 0,
           "counted_points": 0
         }
@@ -821,9 +821,9 @@
           "opponent": "EVE",
           "home": true,
           "kickoff_time": "2027-01-01T20:00:00Z",
-          "minutes": 78,
-          "points": 7,
-          "counted_points": 7
+          "minutes": 83,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Calvert-Lewin",
@@ -835,7 +835,7 @@
           "opponent": "EVE",
           "home": true,
           "kickoff_time": "2027-01-01T20:00:00Z",
-          "minutes": 78,
+          "minutes": 83,
           "points": 12,
           "counted_points": 12
         }
@@ -1044,7 +1044,7 @@
           "opponent": "EVE",
           "home": true,
           "kickoff_time": "2027-01-01T20:00:00Z",
-          "minutes": 78,
+          "minutes": 83,
           "points": 12,
           "counted_points": 12
         },
@@ -1058,8 +1058,8 @@
           "opponent": "EVE",
           "home": true,
           "kickoff_time": "2027-01-01T20:00:00Z",
-          "minutes": 78,
-          "points": 6,
+          "minutes": 83,
+          "points": 2,
           "counted_points": 0
         },
         {
@@ -1267,9 +1267,9 @@
           "opponent": "EVE",
           "home": true,
           "kickoff_time": "2027-01-01T20:00:00Z",
-          "minutes": 78,
-          "points": 7,
-          "counted_points": 7
+          "minutes": 83,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Elvedi",
@@ -1281,9 +1281,9 @@
           "opponent": "EVE",
           "home": true,
           "kickoff_time": "2027-01-01T20:00:00Z",
-          "minutes": 78,
-          "points": 6,
-          "counted_points": 6
+          "minutes": 83,
+          "points": 2,
+          "counted_points": 2
         }
       ],
       "still_to_play": [
@@ -1490,9 +1490,9 @@
           "opponent": "EVE",
           "home": true,
           "kickoff_time": "2027-01-01T20:00:00Z",
-          "minutes": 78,
-          "points": 7,
-          "counted_points": 7
+          "minutes": 83,
+          "points": 2,
+          "counted_points": 2
         },
         {
           "player": "Calvert-Lewin",
@@ -1504,7 +1504,7 @@
           "opponent": "EVE",
           "home": true,
           "kickoff_time": "2027-01-01T20:00:00Z",
-          "minutes": 78,
+          "minutes": 83,
           "points": 12,
           "counted_points": 12
         }
@@ -1757,7 +1757,7 @@
       },
       {
         "name": "Dave",
-        "value": 51
+        "value": 47
       },
       {
         "name": "Curlo",
@@ -1823,7 +1823,7 @@
       },
       {
         "name": "Dave",
-        "value": 42.5
+        "value": 43.5
       },
       {
         "name": "Curlo",
@@ -1848,12 +1848,12 @@
         "value": 127
       },
       {
-        "name": "Dave",
+        "name": "Curlo",
         "value": 127
       },
       {
-        "name": "Curlo",
-        "value": 127
+        "name": "Dave",
+        "value": 122
       }
     ],
     "weekly_wins": [
@@ -2377,8 +2377,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 1169,
-      "overall_rank": 352394,
+      "total_points": 1165,
+      "overall_rank": 350200,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2409,9 +2409,9 @@
             "opponent": "EVE",
             "home": true,
             "kickoff_time": "2027-01-01T20:00:00Z",
-            "minutes": 78,
-            "points": 6,
-            "counted_points": 6
+            "minutes": 83,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Calvert-Lewin",
@@ -2423,7 +2423,7 @@
             "opponent": "EVE",
             "home": true,
             "kickoff_time": "2027-01-01T20:00:00Z",
-            "minutes": 78,
+            "minutes": 83,
             "points": 12,
             "counted_points": 12
           },
@@ -2437,7 +2437,7 @@
             "opponent": "LEE",
             "home": false,
             "kickoff_time": "2027-01-01T20:00:00Z",
-            "minutes": 78,
+            "minutes": 83,
             "points": 0,
             "counted_points": 0
           }
@@ -3542,7 +3542,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3555,16 +3555,16 @@
           "player_id": 385,
           "team": "LEE",
           "position": 1,
-          "raw_points": 6,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 6,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 0
         },
         {
@@ -3697,10 +3697,10 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 1,
           "assists": 1,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 3
         },
         {
@@ -3799,7 +3799,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4012,8 +4012,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 1087,
-      "overall_rank": 1825126,
+      "total_points": 1082,
+      "overall_rank": 1867730,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4028,7 +4028,7 @@
       "vice_captain": {
         "player": "Calvert-Lewin",
         "raw_points": 12,
-        "minutes": 78
+        "minutes": 83
       },
       "active_chip": null,
       "live_summary": {
@@ -4044,9 +4044,9 @@
             "opponent": "EVE",
             "home": true,
             "kickoff_time": "2027-01-01T20:00:00Z",
-            "minutes": 78,
-            "points": 7,
-            "counted_points": 7
+            "minutes": 83,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Calvert-Lewin",
@@ -4058,7 +4058,7 @@
             "opponent": "EVE",
             "home": true,
             "kickoff_time": "2027-01-01T20:00:00Z",
-            "minutes": 78,
+            "minutes": 83,
             "points": 12,
             "counted_points": 12
           }
@@ -5072,17 +5072,17 @@
           "player_id": 334,
           "team": "LEE",
           "position": 4,
-          "raw_points": 7,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 7,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
-          "bonus": 1
+          "clean_sheets": 0,
+          "bonus": 0
         },
         {
           "player": "Groß",
@@ -5197,10 +5197,10 @@
           "captain": false,
           "vice_captain": true,
           "bench": false,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 1,
           "assists": 1,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 3
         },
         {
@@ -5479,7 +5479,7 @@
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
       "total_points": 1066,
-      "overall_rank": 2411876,
+      "overall_rank": 2324685,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5510,7 +5510,7 @@
             "opponent": "EVE",
             "home": true,
             "kickoff_time": "2027-01-01T20:00:00Z",
-            "minutes": 78,
+            "minutes": 83,
             "points": 12,
             "counted_points": 12
           },
@@ -5524,8 +5524,8 @@
             "opponent": "EVE",
             "home": true,
             "kickoff_time": "2027-01-01T20:00:00Z",
-            "minutes": 78,
-            "points": 6,
+            "minutes": 83,
+            "points": 2,
             "counted_points": 0
           },
           {
@@ -6256,16 +6256,16 @@
           "player_id": 385,
           "team": "LEE",
           "position": 12,
-          "raw_points": 6,
+          "raw_points": 2,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 0
         },
         {
@@ -6502,10 +6502,10 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 1,
           "assists": 1,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 3
         },
         {
@@ -6513,16 +6513,16 @@
           "player_id": 385,
           "team": "LEE",
           "position": 12,
-          "raw_points": 6,
+          "raw_points": 2,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 0
         },
         {
@@ -6773,8 +6773,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 1042,
-      "overall_rank": 3161974,
+      "total_points": 1033,
+      "overall_rank": 3370116,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 4,
@@ -6805,9 +6805,9 @@
             "opponent": "EVE",
             "home": true,
             "kickoff_time": "2027-01-01T20:00:00Z",
-            "minutes": 78,
-            "points": 7,
-            "counted_points": 7
+            "minutes": 83,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Elvedi",
@@ -6819,9 +6819,9 @@
             "opponent": "EVE",
             "home": true,
             "kickoff_time": "2027-01-01T20:00:00Z",
-            "minutes": 78,
-            "points": 6,
-            "counted_points": 6
+            "minutes": 83,
+            "points": 2,
+            "counted_points": 2
           }
         ],
         "still_to_play": [
@@ -7035,13 +7035,13 @@
           "chip": "bboost",
           "in": "Elvedi",
           "in_id": 598,
-          "in_points": 6,
-          "in_minutes": 78,
+          "in_points": 2,
+          "in_minutes": 83,
           "out": "Van Hecke",
           "out_id": 112,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 6,
+          "gross_pl": 2,
           "time": "2027-01-01T07:43:01.395658Z"
         },
         {
@@ -7597,13 +7597,13 @@
           "chip": "bboost",
           "in": "Elvedi",
           "in_id": 598,
-          "in_points": 6,
-          "in_minutes": 78,
+          "in_points": 2,
+          "in_minutes": 83,
           "out": "Van Hecke",
           "out_id": 112,
           "out_points": 0,
           "out_minutes": 0,
-          "gross_pl": 6,
+          "gross_pl": 2,
           "time": "2027-01-01T07:43:01.395658Z"
         },
         {
@@ -7639,10 +7639,10 @@
         "total_transfers": 40,
         "normal_transfers": 19,
         "hit_cost": 12,
-        "gross_player_points_all": 47,
-        "gross_player_points_normal": 63,
-        "net_pl_all": 35,
-        "net_pl_normal": 51
+        "gross_player_points_all": 43,
+        "gross_player_points_normal": 59,
+        "net_pl_all": 31,
+        "net_pl_normal": 47
       },
       "captain_history": [
         {
@@ -7869,8 +7869,8 @@
           "vice_captain": "Haaland",
           "vice_points": 0,
           "best_starting_player": "Muharemović",
-          "best_starting_points": 7,
-          "captain_points_missed_vs_best_starter": 7,
+          "best_starting_points": 2,
+          "captain_points_missed_vs_best_starter": 2,
           "chip": "bboost"
         }
       ],
@@ -7892,8 +7892,8 @@
         "total_bench_points": 238,
         "average_bench_points": 12.5,
         "captain_raw_points": 94,
-        "captain_efficiency_pct_vs_best_starter": 42.5,
-        "captain_points_missed_vs_best_starter": 127,
+        "captain_efficiency_pct_vs_best_starter": 43.5,
+        "captain_points_missed_vs_best_starter": 122,
         "chips_used": [
           {
             "name": "3xc",
@@ -8027,17 +8027,17 @@
           "player_id": 334,
           "team": "LEE",
           "position": 3,
-          "raw_points": 7,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 7,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
-          "bonus": 1
+          "clean_sheets": 0,
+          "bonus": 0
         },
         {
           "player": "Jacquet",
@@ -8078,16 +8078,16 @@
           "player_id": 598,
           "team": "LEE",
           "position": 6,
-          "raw_points": 6,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 6,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 0
         },
         {
@@ -8450,8 +8450,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 998,
-      "overall_rank": 4606487,
+      "total_points": 993,
+      "overall_rank": 4701903,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -8482,9 +8482,9 @@
             "opponent": "EVE",
             "home": true,
             "kickoff_time": "2027-01-01T20:00:00Z",
-            "minutes": 78,
-            "points": 7,
-            "counted_points": 7
+            "minutes": 83,
+            "points": 2,
+            "counted_points": 2
           },
           {
             "player": "Calvert-Lewin",
@@ -8496,7 +8496,7 @@
             "opponent": "EVE",
             "home": true,
             "kickoff_time": "2027-01-01T20:00:00Z",
-            "minutes": 78,
+            "minutes": 83,
             "points": 12,
             "counted_points": 12
           }
@@ -9721,17 +9721,17 @@
           "player_id": 334,
           "team": "LEE",
           "position": 4,
-          "raw_points": 7,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 7,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
-          "bonus": 1
+          "clean_sheets": 0,
+          "bonus": 0
         },
         {
           "player": "Groß",
@@ -9829,10 +9829,10 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 1,
           "assists": 1,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 3
         },
         {

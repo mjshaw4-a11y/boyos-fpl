@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2027-01-01T21:40:24.120Z",
+  "generated_at": "2027-01-01T21:45:25.106Z",
   "latest_gameweek": 19,
   "events": [
     {
@@ -284,7 +284,7 @@
       "finished": false,
       "finished_provisional": false,
       "team_h_score": 3,
-      "team_a_score": 0
+      "team_a_score": 1
     },
     {
       "id": 184,
@@ -526,8 +526,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 1169,
-      "overall_rank": 352394,
+      "total_points": 1165,
+      "overall_rank": 350200,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 1129,
-      "overall_rank": 891116,
+      "overall_rank": 825109,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 998,
-      "overall_rank": 4606487,
+      "total_points": 993,
+      "overall_rank": 4701903,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -1022,8 +1022,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 1169,
-      "overall_rank": 352394,
+      "total_points": 1165,
+      "overall_rank": 350200,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2436,7 +2436,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2449,16 +2449,16 @@
           "team": "LEE",
           "player_id": 385,
           "position": 1,
-          "raw_points": 6,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 6,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 0
         },
         {
@@ -2591,10 +2591,10 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 1,
           "assists": 1,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 3
         },
         {
@@ -2693,7 +2693,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2907,7 +2907,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1129,
-      "overall_rank": 891116,
+      "overall_rank": 825109,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4390,8 +4390,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 998,
-      "overall_rank": 4606487,
+      "total_points": 993,
+      "overall_rank": 4701903,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5937,17 +5937,17 @@
           "team": "LEE",
           "player_id": 334,
           "position": 4,
-          "raw_points": 7,
+          "raw_points": 2,
           "multiplier": 1,
-          "counted_points": 7,
+          "counted_points": 2,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 0,
           "assists": 0,
-          "clean_sheets": 1,
-          "bonus": 1
+          "clean_sheets": 0,
+          "bonus": 0
         },
         {
           "player": "Groß",
@@ -6045,10 +6045,10 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 78,
+          "minutes": 83,
           "goals": 1,
           "assists": 1,
-          "clean_sheets": 1,
+          "clean_sheets": 0,
           "bonus": 3
         },
         {
