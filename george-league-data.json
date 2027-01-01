@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2027-01-01T20:05:17.686Z",
+  "generated_at": "2027-01-01T20:10:20.667Z",
   "latest_gameweek": 19,
   "events": [
     {
@@ -283,8 +283,8 @@
       "started": true,
       "finished": false,
       "finished_provisional": false,
-      "team_h_score": null,
-      "team_a_score": null
+      "team_h_score": 0,
+      "team_a_score": 0
     },
     {
       "id": 184,
@@ -526,8 +526,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 1151,
-      "overall_rank": 403738,
+      "total_points": 1153,
+      "overall_rank": 396883,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 1129,
-      "overall_rank": 689073,
+      "overall_rank": 709709,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 979,
-      "overall_rank": 4977557,
+      "total_points": 981,
+      "overall_rank": 4941181,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -636,21 +636,21 @@
       },
       {
         "name": "Joe",
-        "value": 51.3
+        "value": 51.1
       },
       {
         "name": "Curlo",
-        "value": 44.4
+        "value": 44.2
       }
     ],
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 115
+        "value": 116
       },
       {
         "name": "Curlo",
-        "value": 115
+        "value": 116
       },
       {
         "name": "George",
@@ -1022,8 +1022,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 1151,
-      "overall_rank": 403738,
+      "total_points": 1153,
+      "overall_rank": 396883,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2325,8 +2325,8 @@
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Trafford",
-          "best_starting_points": 0,
-          "captain_points_missed_vs_best_starter": 0,
+          "best_starting_points": 1,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": null
         }
       ],
@@ -2348,8 +2348,8 @@
         "total_bench_points": 167,
         "average_bench_points": 8.8,
         "captain_raw_points": 121,
-        "captain_efficiency_pct_vs_best_starter": 51.3,
-        "captain_points_missed_vs_best_starter": 115,
+        "captain_efficiency_pct_vs_best_starter": 51.1,
+        "captain_points_missed_vs_best_starter": 116,
         "chips_used": [
           {
             "name": "3xc",
@@ -2430,13 +2430,13 @@
           "team": "EVE",
           "player_id": 233,
           "position": 15,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2449,13 +2449,13 @@
           "team": "LEE",
           "player_id": 385,
           "position": 1,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2585,13 +2585,13 @@
           "team": "LEE",
           "player_id": 346,
           "position": 9,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2687,13 +2687,13 @@
           "team": "EVE",
           "player_id": 233,
           "position": 15,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2907,7 +2907,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1129,
-      "overall_rank": 689073,
+      "overall_rank": 709709,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4390,8 +4390,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 979,
-      "overall_rank": 4977557,
+      "total_points": 981,
+      "overall_rank": 4941181,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5761,9 +5761,9 @@
           "vice_captain": "Rogers",
           "vice_points": 0,
           "vice_minutes": 0,
-          "best_starting_player": "Kinsky",
-          "best_starting_points": 0,
-          "captain_points_missed_vs_best_starter": 0,
+          "best_starting_player": "Muharemović",
+          "best_starting_points": 1,
+          "captain_points_missed_vs_best_starter": 1,
           "chip": "bboost"
         }
       ],
@@ -5785,8 +5785,8 @@
         "total_bench_points": 180,
         "average_bench_points": 9.5,
         "captain_raw_points": 92,
-        "captain_efficiency_pct_vs_best_starter": 44.4,
-        "captain_points_missed_vs_best_starter": 115,
+        "captain_efficiency_pct_vs_best_starter": 44.2,
+        "captain_points_missed_vs_best_starter": 116,
         "chips_used": [
           {
             "name": "wildcard",
@@ -5937,13 +5937,13 @@
           "team": "LEE",
           "player_id": 334,
           "position": 4,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6039,13 +6039,13 @@
           "team": "LEE",
           "player_id": 346,
           "position": 10,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 8,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
