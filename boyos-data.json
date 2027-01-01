@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2027-01-01T23:45:21.576Z",
+  "generated_at": "2027-01-01T23:50:22.023Z",
   "latest_gameweek": 19,
   "events": [
     {
@@ -549,9 +549,9 @@
       "name": "Ben",
       "manager": "Ben Burt",
       "team_name": "20 packs of ciggosss",
-      "gameweek_points": 0,
+      "gameweek_points": 12,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 12,
       "total_points": 1066,
       "overall_rank": 2324701,
       "previous_boyos_rank": 3,
@@ -566,7 +566,7 @@
       "transfer_cost": 4,
       "net_gameweek_points": 0,
       "total_points": 1033,
-      "overall_rank": 3370125,
+      "overall_rank": 3370126,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -579,7 +579,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 14,
       "total_points": 993,
-      "overall_rank": 4701898,
+      "overall_rank": 4701899,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -1248,8 +1248,8 @@
         }
       ],
       "captain": "Wirtz",
-      "gameweek_points": 0,
-      "bench_points": 0,
+      "gameweek_points": 12,
+      "bench_points": 3,
       "starters_played": 0,
       "starters_playing_now": 1,
       "starters_still_to_play": 10
@@ -1809,7 +1809,7 @@
       },
       {
         "name": "Ben",
-        "value": 139
+        "value": 142
       }
     ],
     "captain_efficiency": [
@@ -2361,7 +2361,7 @@
           },
           {
             "name": "Ben",
-            "net_points": 0
+            "net_points": 12
           },
           {
             "name": "Dave",
@@ -5481,10 +5481,10 @@
       "total_points": 1066,
       "overall_rank": 2324701,
       "latest_gameweek": 19,
-      "gameweek_points": 0,
+      "gameweek_points": 12,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
-      "points_on_bench": 0,
+      "net_gameweek_points": 12,
+      "points_on_bench": 3,
       "captain": {
         "player": "Wirtz",
         "raw_points": 0,
@@ -5714,8 +5714,8 @@
           }
         ],
         "captain": "Wirtz",
-        "gameweek_points": 0,
-        "bench_points": 0,
+        "gameweek_points": 12,
+        "bench_points": 3,
         "starters_played": 0,
         "starters_playing_now": 1,
         "starters_still_to_play": 10
@@ -6219,7 +6219,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 18,
-        "average_net_gw_score": 58.6,
+        "average_net_gw_score": 59.2,
         "best_gameweek": {
           "gameweek": 15,
           "points": 93,
@@ -6228,12 +6228,12 @@
         },
         "worst_gameweek": {
           "gameweek": 19,
-          "points": 0,
+          "points": 12,
           "hit": 0,
-          "net_points": 0
+          "net_points": 12
         },
-        "total_bench_points": 139,
-        "average_bench_points": 7.7,
+        "total_bench_points": 142,
+        "average_bench_points": 7.9,
         "captain_raw_points": 99,
         "captain_efficiency_pct_vs_best_starter": 41.8,
         "captain_points_missed_vs_best_starter": 138,
@@ -6758,12 +6758,12 @@
         },
         {
           "gameweek": 19,
-          "points": 0,
-          "net_points": 0,
+          "points": 12,
+          "net_points": 12,
           "total_points": 1054,
           "overall_rank": 2471429,
           "transfer_cost": 0,
-          "points_on_bench": 0,
+          "points_on_bench": 3,
           "chip": "3xc"
         }
       ]
@@ -6774,7 +6774,7 @@
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
       "total_points": 1033,
-      "overall_rank": 3370125,
+      "overall_rank": 3370126,
       "latest_gameweek": 19,
       "gameweek_points": 4,
       "transfer_cost": 4,
@@ -8451,7 +8451,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 993,
-      "overall_rank": 4701898,
+      "overall_rank": 4701899,
       "latest_gameweek": 19,
       "gameweek_points": 14,
       "transfer_cost": 0,
