@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2027-01-01T20:20:25.930Z",
+  "generated_at": "2027-01-01T20:25:28.655Z",
   "latest_gameweek": 19,
   "events": [
     {
@@ -526,8 +526,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 1156,
-      "overall_rank": 382523,
+      "total_points": 1158,
+      "overall_rank": 373982,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 1129,
-      "overall_rank": 735011,
+      "overall_rank": 753055,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 0,
       "transfer_cost": 0,
       "net_gameweek_points": 0,
-      "total_points": 984,
-      "overall_rank": 4877742,
+      "total_points": 986,
+      "overall_rank": 4836848,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -636,21 +636,21 @@
       },
       {
         "name": "Joe",
-        "value": 50.4
+        "value": 50
       },
       {
         "name": "Curlo",
-        "value": 43.6
+        "value": 43.2
       }
     ],
     "captain_regret": [
       {
         "name": "Joe",
-        "value": 119
+        "value": 121
       },
       {
         "name": "Curlo",
-        "value": 119
+        "value": 121
       },
       {
         "name": "George",
@@ -1022,8 +1022,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 1156,
-      "overall_rank": 382523,
+      "total_points": 1158,
+      "overall_rank": 373982,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -2325,8 +2325,8 @@
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Calvert-Lewin",
-          "best_starting_points": 4,
-          "captain_points_missed_vs_best_starter": 4,
+          "best_starting_points": 6,
+          "captain_points_missed_vs_best_starter": 6,
           "chip": null
         }
       ],
@@ -2348,8 +2348,8 @@
         "total_bench_points": 167,
         "average_bench_points": 8.8,
         "captain_raw_points": 121,
-        "captain_efficiency_pct_vs_best_starter": 50.4,
-        "captain_points_missed_vs_best_starter": 119,
+        "captain_efficiency_pct_vs_best_starter": 50,
+        "captain_points_missed_vs_best_starter": 121,
         "chips_used": [
           {
             "name": "3xc",
@@ -2436,7 +2436,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 16,
+          "minutes": 23,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2455,7 +2455,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 16,
+          "minutes": 23,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2585,17 +2585,17 @@
           "team": "LEE",
           "player_id": 346,
           "position": 9,
-          "raw_points": 4,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 4,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 16,
+          "minutes": 23,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 2
         },
         {
           "player": "João Pedro",
@@ -2693,7 +2693,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 16,
+          "minutes": 23,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2907,7 +2907,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1129,
-      "overall_rank": 735011,
+      "overall_rank": 753055,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -4390,8 +4390,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 984,
-      "overall_rank": 4877742,
+      "total_points": 986,
+      "overall_rank": 4836848,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -5762,8 +5762,8 @@
           "vice_points": 0,
           "vice_minutes": 0,
           "best_starting_player": "Calvert-Lewin",
-          "best_starting_points": 4,
-          "captain_points_missed_vs_best_starter": 4,
+          "best_starting_points": 6,
+          "captain_points_missed_vs_best_starter": 6,
           "chip": "bboost"
         }
       ],
@@ -5785,8 +5785,8 @@
         "total_bench_points": 180,
         "average_bench_points": 9.5,
         "captain_raw_points": 92,
-        "captain_efficiency_pct_vs_best_starter": 43.6,
-        "captain_points_missed_vs_best_starter": 119,
+        "captain_efficiency_pct_vs_best_starter": 43.2,
+        "captain_points_missed_vs_best_starter": 121,
         "chips_used": [
           {
             "name": "wildcard",
@@ -5943,7 +5943,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 16,
+          "minutes": 23,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6039,17 +6039,17 @@
           "team": "LEE",
           "player_id": 346,
           "position": 10,
-          "raw_points": 4,
+          "raw_points": 6,
           "multiplier": 1,
-          "counted_points": 4,
+          "counted_points": 6,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 16,
+          "minutes": 23,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
-          "bonus": 0
+          "bonus": 2
         },
         {
           "player": "Delap",
