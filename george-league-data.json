@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2027-01-01T23:00:36.689Z",
+  "generated_at": "2027-01-01T23:05:20.273Z",
   "latest_gameweek": 19,
   "events": [
     {
@@ -523,9 +523,9 @@
       "name": "Joe",
       "manager": "Joe Burke",
       "team_name": "Roper To Beat",
-      "gameweek_points": 0,
+      "gameweek_points": 14,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 14,
       "total_points": 1165,
       "overall_rank": 350200,
       "previous_league_rank": 1,
@@ -549,11 +549,11 @@
       "name": "Curlo",
       "manager": "Matthew Shaw",
       "team_name": "Victor Moses Lawn",
-      "gameweek_points": 0,
+      "gameweek_points": 14,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 14,
       "total_points": 993,
-      "overall_rank": 4701898,
+      "overall_rank": 4701897,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -998,18 +998,18 @@
       },
       "19": {
         "winner": "Joe",
-        "score": 0,
+        "score": 14,
         "rankings": [
           {
             "name": "Joe",
-            "net_points": 0
-          },
-          {
-            "name": "George",
-            "net_points": 0
+            "net_points": 14
           },
           {
             "name": "Curlo",
+            "net_points": 14
+          },
+          {
+            "name": "George",
             "net_points": 0
           }
         ]
@@ -1025,9 +1025,9 @@
       "total_points": 1165,
       "overall_rank": 350200,
       "latest_gameweek": 19,
-      "gameweek_points": 0,
+      "gameweek_points": 14,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 14,
       "points_on_bench": 0,
       "captain": {
         "player": "Wirtz",
@@ -2332,7 +2332,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 19,
-        "average_net_gw_score": 60.6,
+        "average_net_gw_score": 61.3,
         "best_gameweek": {
           "gameweek": 6,
           "points": 100,
@@ -2341,9 +2341,9 @@
         },
         "worst_gameweek": {
           "gameweek": 19,
-          "points": 0,
+          "points": 14,
           "hit": 0,
-          "net_points": 0
+          "net_points": 14
         },
         "total_bench_points": 167,
         "average_bench_points": 8.8,
@@ -2891,8 +2891,8 @@
         },
         {
           "gameweek": 19,
-          "points": 0,
-          "net_points": 0,
+          "points": 14,
+          "net_points": 14,
           "total_points": 1151,
           "overall_rank": 405705,
           "transfer_cost": 0,
@@ -4391,11 +4391,11 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 993,
-      "overall_rank": 4701898,
+      "overall_rank": 4701897,
       "latest_gameweek": 19,
-      "gameweek_points": 0,
+      "gameweek_points": 14,
       "transfer_cost": 0,
-      "net_gameweek_points": 0,
+      "net_gameweek_points": 14,
       "points_on_bench": 0,
       "captain": {
         "player": "Wirtz",
@@ -5769,7 +5769,7 @@
       ],
       "season_insights": {
         "gameweeks_played": 19,
-        "average_net_gw_score": 51.5,
+        "average_net_gw_score": 52.3,
         "best_gameweek": {
           "gameweek": 16,
           "points": 86,
@@ -5778,9 +5778,9 @@
         },
         "worst_gameweek": {
           "gameweek": 19,
-          "points": 0,
+          "points": 14,
           "hit": 0,
-          "net_points": 0
+          "net_points": 14
         },
         "total_bench_points": 180,
         "average_bench_points": 9.5,
@@ -6328,8 +6328,8 @@
         },
         {
           "gameweek": 19,
-          "points": 0,
-          "net_points": 0,
+          "points": 14,
+          "net_points": 14,
           "total_points": 979,
           "overall_rank": 4987826,
           "transfer_cost": 0,
