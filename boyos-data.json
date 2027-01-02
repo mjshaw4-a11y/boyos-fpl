@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2027-01-02T12:30:31.382Z",
+  "generated_at": "2027-01-02T12:35:19.451Z",
   "latest_gameweek": 19,
   "events": [
     {
@@ -295,8 +295,8 @@
       "started": true,
       "finished": false,
       "finished_provisional": false,
-      "team_h_score": null,
-      "team_a_score": null
+      "team_h_score": 0,
+      "team_a_score": 0
     },
     {
       "id": 181,
@@ -526,8 +526,8 @@
       "gameweek_points": 14,
       "transfer_cost": 0,
       "net_gameweek_points": 14,
-      "total_points": 1165,
-      "overall_rank": 350200,
+      "total_points": 1166,
+      "overall_rank": 361291,
       "previous_boyos_rank": 1,
       "rank_change": 0
     },
@@ -539,8 +539,8 @@
       "gameweek_points": 14,
       "transfer_cost": 0,
       "net_gameweek_points": 14,
-      "total_points": 1082,
-      "overall_rank": 1867733,
+      "total_points": 1084,
+      "overall_rank": 1874297,
       "previous_boyos_rank": 2,
       "rank_change": 0
     },
@@ -552,8 +552,8 @@
       "gameweek_points": 12,
       "transfer_cost": 0,
       "net_gameweek_points": 12,
-      "total_points": 1066,
-      "overall_rank": 2324696,
+      "total_points": 1068,
+      "overall_rank": 2331995,
       "previous_boyos_rank": 3,
       "rank_change": 0
     },
@@ -565,8 +565,8 @@
       "gameweek_points": 4,
       "transfer_cost": 4,
       "net_gameweek_points": 0,
-      "total_points": 1033,
-      "overall_rank": 3370116,
+      "total_points": 1036,
+      "overall_rank": 3344772,
       "previous_boyos_rank": 4,
       "rank_change": 0
     },
@@ -578,8 +578,8 @@
       "gameweek_points": 14,
       "transfer_cost": 0,
       "net_gameweek_points": 14,
-      "total_points": 993,
-      "overall_rank": 4701889,
+      "total_points": 995,
+      "overall_rank": 4705719,
       "previous_boyos_rank": 5,
       "rank_change": 0
     }
@@ -612,9 +612,9 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 5,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Calvert-Lewin",
@@ -640,8 +640,8 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
+          "minutes": 5,
+          "points": 1,
           "counted_points": 0
         },
         {
@@ -821,9 +821,9 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 5,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Muharemović",
@@ -849,9 +849,9 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 5,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Calvert-Lewin",
@@ -877,8 +877,8 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
+          "minutes": 5,
+          "points": 1,
           "counted_points": 0
         }
       ],
@@ -1044,9 +1044,9 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 5,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Groß",
@@ -1058,9 +1058,9 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 5,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Calvert-Lewin",
@@ -1267,9 +1267,9 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 5,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Muharemović",
@@ -1309,9 +1309,9 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 5,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Groß",
@@ -1323,9 +1323,9 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 5,
+          "points": 1,
+          "counted_points": 1
         }
       ],
       "still_to_play": [
@@ -1504,9 +1504,9 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 5,
+          "points": 1,
+          "counted_points": 1
         },
         {
           "player": "Calvert-Lewin",
@@ -1532,9 +1532,9 @@
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
+          "minutes": 5,
+          "points": 1,
+          "counted_points": 1
         }
       ],
       "still_to_play": [
@@ -1749,7 +1749,7 @@
     "transfer_pnl_normal": [
       {
         "name": "Joe",
-        "value": 59
+        "value": 58
       },
       {
         "name": "Ben",
@@ -2377,8 +2377,8 @@
       "manager": "Joe Burke",
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
-      "total_points": 1165,
-      "overall_rank": 350200,
+      "total_points": 1166,
+      "overall_rank": 361291,
       "latest_gameweek": 19,
       "gameweek_points": 14,
       "transfer_cost": 0,
@@ -2423,9 +2423,9 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 5,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Calvert-Lewin",
@@ -2451,8 +2451,8 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
+            "minutes": 5,
+            "points": 1,
             "counted_points": 0
           },
           {
@@ -2629,9 +2629,9 @@
           "in_minutes": 0,
           "out": "Rashford",
           "out_id": 429,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 0,
+          "out_points": 1,
+          "out_minutes": 5,
+          "gross_pl": -1,
           "time": "2027-01-01T02:02:54.533335Z"
         }
       ],
@@ -3191,9 +3191,9 @@
           "in_minutes": 0,
           "out": "Rashford",
           "out_id": 429,
-          "out_points": 0,
-          "out_minutes": 0,
-          "gross_pl": 0,
+          "out_points": 1,
+          "out_minutes": 5,
+          "gross_pl": -1,
           "time": "2027-01-01T02:02:54.533335Z"
         }
       ],
@@ -3201,10 +3201,10 @@
         "total_transfers": 40,
         "normal_transfers": 16,
         "hit_cost": 0,
-        "gross_player_points_all": 86,
-        "gross_player_points_normal": 59,
-        "net_pl_all": 86,
-        "net_pl_normal": 59
+        "gross_player_points_all": 85,
+        "gross_player_points_normal": 58,
+        "net_pl_all": 85,
+        "net_pl_normal": 58
       },
       "captain_history": [
         {
@@ -3485,13 +3485,13 @@
           "player_id": 109,
           "team": "BHA",
           "position": 12,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3589,13 +3589,13 @@
           "player_id": 115,
           "team": "BHA",
           "position": 3,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3742,13 +3742,13 @@
           "player_id": 109,
           "team": "BHA",
           "position": 12,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4012,8 +4012,8 @@
       "manager": "Manny Jandu",
       "entry_id": 2368930,
       "team_name": "The Regent",
-      "total_points": 1082,
-      "overall_rank": 1867733,
+      "total_points": 1084,
+      "overall_rank": 1874297,
       "latest_gameweek": 19,
       "gameweek_points": 14,
       "transfer_cost": 0,
@@ -4044,9 +4044,9 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 5,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Muharemović",
@@ -4072,9 +4072,9 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 5,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Calvert-Lewin",
@@ -4100,8 +4100,8 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
+            "minutes": 5,
+            "points": 1,
             "counted_points": 0
           }
         ],
@@ -4968,13 +4968,13 @@
           "player_id": 113,
           "team": "BHA",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5021,13 +5021,13 @@
           "player_id": 109,
           "team": "BHA",
           "position": 1,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5089,13 +5089,13 @@
           "player_id": 124,
           "team": "BHA",
           "position": 5,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5225,13 +5225,13 @@
           "player_id": 113,
           "team": "BHA",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 0,
           "counted_points": 0,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5478,8 +5478,8 @@
       "manager": "Ben Burt",
       "entry_id": 9314745,
       "team_name": "20 packs of ciggosss",
-      "total_points": 1066,
-      "overall_rank": 2324696,
+      "total_points": 1068,
+      "overall_rank": 2331995,
       "latest_gameweek": 19,
       "gameweek_points": 12,
       "transfer_cost": 0,
@@ -5510,9 +5510,9 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 5,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Groß",
@@ -5524,9 +5524,9 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 5,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Calvert-Lewin",
@@ -6343,13 +6343,13 @@
           "player_id": 115,
           "team": "BHA",
           "position": 2,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6428,13 +6428,13 @@
           "player_id": 124,
           "team": "BHA",
           "position": 7,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6773,8 +6773,8 @@
       "manager": "David Eyre",
       "entry_id": 5568090,
       "team_name": "Insufferable FC",
-      "total_points": 1033,
-      "overall_rank": 3370116,
+      "total_points": 1036,
+      "overall_rank": 3344772,
       "latest_gameweek": 19,
       "gameweek_points": 4,
       "transfer_cost": 4,
@@ -6805,9 +6805,9 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 5,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Muharemović",
@@ -6847,9 +6847,9 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 5,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Groß",
@@ -6861,9 +6861,9 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 5,
+            "points": 1,
+            "counted_points": 1
           }
         ],
         "still_to_play": [
@@ -7923,13 +7923,13 @@
           "player_id": 109,
           "team": "BHA",
           "position": 12,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -7940,13 +7940,13 @@
           "player_id": 124,
           "team": "BHA",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8010,13 +8010,13 @@
           "player_id": 115,
           "team": "BHA",
           "position": 2,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8180,13 +8180,13 @@
           "player_id": 109,
           "team": "BHA",
           "position": 12,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8197,13 +8197,13 @@
           "player_id": 124,
           "team": "BHA",
           "position": 13,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -8450,8 +8450,8 @@
       "manager": "Matthew Shaw",
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
-      "total_points": 993,
-      "overall_rank": 4701889,
+      "total_points": 995,
+      "overall_rank": 4705719,
       "latest_gameweek": 19,
       "gameweek_points": 14,
       "transfer_cost": 0,
@@ -8496,9 +8496,9 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 5,
+            "points": 1,
+            "counted_points": 1
           },
           {
             "player": "Calvert-Lewin",
@@ -8524,9 +8524,9 @@
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
+            "minutes": 5,
+            "points": 1,
+            "counted_points": 1
           }
         ],
         "still_to_play": [
@@ -9600,13 +9600,13 @@
           "player_id": 109,
           "team": "BHA",
           "position": 12,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -9738,13 +9738,13 @@
           "player_id": 124,
           "team": "BHA",
           "position": 5,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -9857,13 +9857,13 @@
           "player_id": 109,
           "team": "BHA",
           "position": 12,
-          "raw_points": 0,
+          "raw_points": 1,
           "multiplier": 1,
-          "counted_points": 0,
+          "counted_points": 1,
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 0,
+          "minutes": 5,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
