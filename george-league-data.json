@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2027-01-02T13:55:17.808Z",
+  "generated_at": "2027-01-02T14:00:34.459Z",
   "latest_gameweek": 19,
   "events": [
     {
@@ -295,7 +295,7 @@
       "started": true,
       "finished": false,
       "finished_provisional": false,
-      "team_h_score": 2,
+      "team_h_score": 3,
       "team_a_score": 2
     },
     {
@@ -527,7 +527,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 14,
       "total_points": 1172,
-      "overall_rank": 364343,
+      "overall_rank": 368980,
       "previous_league_rank": 1,
       "rank_change": 0
     },
@@ -540,7 +540,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 0,
       "total_points": 1129,
-      "overall_rank": 979124,
+      "overall_rank": 989091,
       "previous_league_rank": 2,
       "rank_change": 0
     },
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 14,
       "total_points": 997,
-      "overall_rank": 4834748,
+      "overall_rank": 4850018,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -1023,7 +1023,7 @@
       "entry_id": 3926846,
       "team_name": "Roper To Beat",
       "total_points": 1172,
-      "overall_rank": 364343,
+      "overall_rank": 368980,
       "latest_gameweek": 19,
       "gameweek_points": 14,
       "transfer_cost": 0,
@@ -1052,7 +1052,7 @@
           "out": "Rashford",
           "out_id": 429,
           "out_points": 2,
-          "out_minutes": 66,
+          "out_minutes": 71,
           "gross_pl": -2,
           "time": "2027-01-01T02:02:54.533335Z"
         }
@@ -1614,7 +1614,7 @@
           "out": "Rashford",
           "out_id": 429,
           "out_points": 2,
-          "out_minutes": 66,
+          "out_minutes": 71,
           "gross_pl": -2,
           "time": "2027-01-01T02:02:54.533335Z"
         }
@@ -2070,7 +2070,7 @@
             "out": "Rashford",
             "out_id": 429,
             "out_points": 2,
-            "out_minutes": 66,
+            "out_minutes": 71,
             "gross_pl": -2,
             "time": "2027-01-01T02:02:54.533335Z"
           }
@@ -2385,7 +2385,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2489,7 +2489,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 1,
           "assists": 0,
           "clean_sheets": 0,
@@ -2642,7 +2642,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2907,7 +2907,7 @@
       "entry_id": 8848218,
       "team_name": "TheRoseGardeb",
       "total_points": 1129,
-      "overall_rank": 979124,
+      "overall_rank": 989091,
       "latest_gameweek": 19,
       "gameweek_points": 0,
       "transfer_cost": 0,
@@ -3920,7 +3920,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
@@ -4177,7 +4177,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 1,
           "clean_sheets": 0,
@@ -4391,7 +4391,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 997,
-      "overall_rank": 4834748,
+      "overall_rank": 4850018,
       "latest_gameweek": 19,
       "gameweek_points": 14,
       "transfer_cost": 0,
@@ -5822,7 +5822,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5960,7 +5960,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6079,7 +6079,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 66,
+          "minutes": 71,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
