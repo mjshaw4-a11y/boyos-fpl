@@ -3,7 +3,7 @@
     "id": 1104421,
     "name": "Boyos FPL"
   },
-  "generated_at": "2027-01-02T12:25:20.786Z",
+  "generated_at": "2027-01-02T12:30:31.382Z",
   "latest_gameweek": 19,
   "events": [
     {
@@ -292,7 +292,7 @@
       "team_h": 5,
       "team_a": 16,
       "kickoff_time": "2027-01-02T12:30:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "finished_provisional": false,
       "team_h_score": null,
@@ -603,6 +603,20 @@
           "counted_points": 2
         },
         {
+          "player": "De Cuyper",
+          "team": "BHA",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": true,
+          "kickoff_time": "2027-01-02T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Calvert-Lewin",
           "team": "LEE",
           "bench": false,
@@ -615,6 +629,20 @@
           "minutes": 90,
           "points": 12,
           "counted_points": 12
+        },
+        {
+          "player": "Verbruggen",
+          "team": "BHA",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": true,
+          "kickoff_time": "2027-01-02T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         },
         {
           "player": "Mykolenko",
@@ -642,20 +670,6 @@
           "opponent": "TOT",
           "home": true,
           "kickoff_time": "2027-01-03T16:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "De Cuyper",
-          "team": "BHA",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": true,
-          "kickoff_time": "2027-01-02T12:30:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -759,20 +773,6 @@
           "counted_points": 0
         },
         {
-          "player": "Verbruggen",
-          "team": "BHA",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": true,
-          "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Konsa",
           "team": "ARS",
           "bench": true,
@@ -805,12 +805,26 @@
       "gameweek_points": 14,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 2,
-      "starters_still_to_play": 9
+      "starters_playing_now": 3,
+      "starters_still_to_play": 8
     },
     "Manny": {
       "played": [],
       "playing_now": [
+        {
+          "player": "Verbruggen",
+          "team": "BHA",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": true,
+          "kickoff_time": "2027-01-02T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
         {
           "player": "Muharemović",
           "team": "LEE",
@@ -826,6 +840,20 @@
           "counted_points": 2
         },
         {
+          "player": "Groß",
+          "team": "BHA",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": true,
+          "kickoff_time": "2027-01-02T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Calvert-Lewin",
           "team": "LEE",
           "bench": false,
@@ -838,23 +866,23 @@
           "minutes": 90,
           "points": 12,
           "counted_points": 12
-        }
-      ],
-      "still_to_play": [
+        },
         {
-          "player": "Verbruggen",
+          "player": "F.Kadıoğlu",
           "team": "BHA",
-          "bench": false,
+          "bench": true,
           "captain": false,
           "vice_captain": false,
-          "status": "to_play",
+          "status": "playing",
           "opponent": "MUN",
           "home": true,
           "kickoff_time": "2027-01-02T12:30:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
-        },
+        }
+      ],
+      "still_to_play": [
         {
           "player": "Gabriel",
           "team": "ARS",
@@ -879,20 +907,6 @@
           "opponent": "CRY",
           "home": true,
           "kickoff_time": "2027-01-02T15:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Groß",
-          "team": "BHA",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": true,
-          "kickoff_time": "2027-01-02T12:30:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -982,20 +996,6 @@
           "counted_points": 0
         },
         {
-          "player": "F.Kadıoğlu",
-          "team": "BHA",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": true,
-          "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Neto",
           "team": "CHE",
           "bench": true,
@@ -1028,12 +1028,40 @@
       "gameweek_points": 14,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 2,
-      "starters_still_to_play": 9
+      "starters_playing_now": 4,
+      "starters_still_to_play": 7
     },
     "Ben": {
       "played": [],
       "playing_now": [
+        {
+          "player": "De Cuyper",
+          "team": "BHA",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": true,
+          "kickoff_time": "2027-01-02T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "Groß",
+          "team": "BHA",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": true,
+          "kickoff_time": "2027-01-02T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
         {
           "player": "Calvert-Lewin",
           "team": "LEE",
@@ -1093,20 +1121,6 @@
           "counted_points": 0
         },
         {
-          "player": "De Cuyper",
-          "team": "BHA",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": true,
-          "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "O'Nien",
           "team": "SUN",
           "bench": false,
@@ -1158,20 +1172,6 @@
           "opponent": "IPS",
           "home": true,
           "kickoff_time": "2027-01-02T15:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Groß",
-          "team": "BHA",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": true,
-          "kickoff_time": "2027-01-02T12:30:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -1251,12 +1251,26 @@
       "gameweek_points": 12,
       "bench_points": 3,
       "starters_played": 0,
-      "starters_playing_now": 1,
-      "starters_still_to_play": 10
+      "starters_playing_now": 3,
+      "starters_still_to_play": 8
     },
     "Dave": {
       "played": [],
       "playing_now": [
+        {
+          "player": "De Cuyper",
+          "team": "BHA",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": true,
+          "kickoff_time": "2027-01-02T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
         {
           "player": "Muharemović",
           "team": "LEE",
@@ -1284,6 +1298,34 @@
           "minutes": 90,
           "points": 2,
           "counted_points": 2
+        },
+        {
+          "player": "Verbruggen",
+          "team": "BHA",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": true,
+          "kickoff_time": "2027-01-02T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
+          "player": "Groß",
+          "team": "BHA",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": true,
+          "kickoff_time": "2027-01-02T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         }
       ],
       "still_to_play": [
@@ -1297,20 +1339,6 @@
           "opponent": "IPS",
           "home": true,
           "kickoff_time": "2027-01-02T15:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "De Cuyper",
-          "team": "BHA",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": true,
-          "kickoff_time": "2027-01-02T12:30:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -1414,34 +1442,6 @@
           "counted_points": 0
         },
         {
-          "player": "Verbruggen",
-          "team": "BHA",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": true,
-          "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Groß",
-          "team": "BHA",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": true,
-          "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Tavernier",
           "team": "BOU",
           "bench": true,
@@ -1474,8 +1474,8 @@
       "gameweek_points": 4,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 2,
-      "starters_still_to_play": 9
+      "starters_playing_now": 3,
+      "starters_still_to_play": 8
     },
     "Curlo": {
       "played": [],
@@ -1495,6 +1495,20 @@
           "counted_points": 2
         },
         {
+          "player": "Groß",
+          "team": "BHA",
+          "bench": false,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": true,
+          "kickoff_time": "2027-01-02T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
+        },
+        {
           "player": "Calvert-Lewin",
           "team": "LEE",
           "bench": false,
@@ -1507,6 +1521,20 @@
           "minutes": 90,
           "points": 12,
           "counted_points": 12
+        },
+        {
+          "player": "Verbruggen",
+          "team": "BHA",
+          "bench": true,
+          "captain": false,
+          "vice_captain": false,
+          "status": "playing",
+          "opponent": "MUN",
+          "home": true,
+          "kickoff_time": "2027-01-02T12:30:00Z",
+          "minutes": 0,
+          "points": 0,
+          "counted_points": 0
         }
       ],
       "still_to_play": [
@@ -1548,20 +1576,6 @@
           "opponent": "IPS",
           "home": true,
           "kickoff_time": "2027-01-02T15:00:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
-          "player": "Groß",
-          "team": "BHA",
-          "bench": false,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": true,
-          "kickoff_time": "2027-01-02T12:30:00Z",
           "minutes": 0,
           "points": 0,
           "counted_points": 0
@@ -1637,20 +1651,6 @@
           "counted_points": 0
         },
         {
-          "player": "Verbruggen",
-          "team": "BHA",
-          "bench": true,
-          "captain": false,
-          "vice_captain": false,
-          "status": "to_play",
-          "opponent": "MUN",
-          "home": true,
-          "kickoff_time": "2027-01-02T12:30:00Z",
-          "minutes": 0,
-          "points": 0,
-          "counted_points": 0
-        },
-        {
           "player": "Alysson",
           "team": "AVL",
           "bench": true,
@@ -1697,8 +1697,8 @@
       "gameweek_points": 14,
       "bench_points": 0,
       "starters_played": 0,
-      "starters_playing_now": 2,
-      "starters_still_to_play": 9
+      "starters_playing_now": 3,
+      "starters_still_to_play": 8
     }
   },
   "league_insights": {
@@ -2414,6 +2414,20 @@
             "counted_points": 2
           },
           {
+            "player": "De Cuyper",
+            "team": "BHA",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": true,
+            "kickoff_time": "2027-01-02T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Calvert-Lewin",
             "team": "LEE",
             "bench": false,
@@ -2426,6 +2440,20 @@
             "minutes": 90,
             "points": 12,
             "counted_points": 12
+          },
+          {
+            "player": "Verbruggen",
+            "team": "BHA",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": true,
+            "kickoff_time": "2027-01-02T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           },
           {
             "player": "Mykolenko",
@@ -2453,20 +2481,6 @@
             "opponent": "TOT",
             "home": true,
             "kickoff_time": "2027-01-03T16:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "De Cuyper",
-            "team": "BHA",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": true,
-            "kickoff_time": "2027-01-02T12:30:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -2570,20 +2584,6 @@
             "counted_points": 0
           },
           {
-            "player": "Verbruggen",
-            "team": "BHA",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": true,
-            "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Konsa",
             "team": "ARS",
             "bench": true,
@@ -2616,8 +2616,8 @@
         "gameweek_points": 14,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 2,
-        "starters_still_to_play": 9
+        "starters_playing_now": 3,
+        "starters_still_to_play": 8
       },
       "transfers": [
         {
@@ -4035,6 +4035,20 @@
         "played": [],
         "playing_now": [
           {
+            "player": "Verbruggen",
+            "team": "BHA",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": true,
+            "kickoff_time": "2027-01-02T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Muharemović",
             "team": "LEE",
             "bench": false,
@@ -4049,6 +4063,20 @@
             "counted_points": 2
           },
           {
+            "player": "Groß",
+            "team": "BHA",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": true,
+            "kickoff_time": "2027-01-02T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Calvert-Lewin",
             "team": "LEE",
             "bench": false,
@@ -4061,23 +4089,23 @@
             "minutes": 90,
             "points": 12,
             "counted_points": 12
-          }
-        ],
-        "still_to_play": [
+          },
           {
-            "player": "Verbruggen",
+            "player": "F.Kadıoğlu",
             "team": "BHA",
-            "bench": false,
+            "bench": true,
             "captain": false,
             "vice_captain": false,
-            "status": "to_play",
+            "status": "playing",
             "opponent": "MUN",
             "home": true,
             "kickoff_time": "2027-01-02T12:30:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
-          },
+          }
+        ],
+        "still_to_play": [
           {
             "player": "Gabriel",
             "team": "ARS",
@@ -4102,20 +4130,6 @@
             "opponent": "CRY",
             "home": true,
             "kickoff_time": "2027-01-02T15:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Groß",
-            "team": "BHA",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": true,
-            "kickoff_time": "2027-01-02T12:30:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -4205,20 +4219,6 @@
             "counted_points": 0
           },
           {
-            "player": "F.Kadıoğlu",
-            "team": "BHA",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": true,
-            "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Neto",
             "team": "CHE",
             "bench": true,
@@ -4251,8 +4251,8 @@
         "gameweek_points": 14,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 2,
-        "starters_still_to_play": 9
+        "starters_playing_now": 4,
+        "starters_still_to_play": 7
       },
       "transfers": [],
       "transfer_history": [
@@ -5501,6 +5501,34 @@
         "played": [],
         "playing_now": [
           {
+            "player": "De Cuyper",
+            "team": "BHA",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": true,
+            "kickoff_time": "2027-01-02T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "Groß",
+            "team": "BHA",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": true,
+            "kickoff_time": "2027-01-02T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Calvert-Lewin",
             "team": "LEE",
             "bench": false,
@@ -5559,20 +5587,6 @@
             "counted_points": 0
           },
           {
-            "player": "De Cuyper",
-            "team": "BHA",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": true,
-            "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "O'Nien",
             "team": "SUN",
             "bench": false,
@@ -5624,20 +5638,6 @@
             "opponent": "IPS",
             "home": true,
             "kickoff_time": "2027-01-02T15:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Groß",
-            "team": "BHA",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": true,
-            "kickoff_time": "2027-01-02T12:30:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -5717,8 +5717,8 @@
         "gameweek_points": 12,
         "bench_points": 3,
         "starters_played": 0,
-        "starters_playing_now": 1,
-        "starters_still_to_play": 10
+        "starters_playing_now": 3,
+        "starters_still_to_play": 8
       },
       "transfers": [
         {
@@ -6796,6 +6796,20 @@
         "played": [],
         "playing_now": [
           {
+            "player": "De Cuyper",
+            "team": "BHA",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": true,
+            "kickoff_time": "2027-01-02T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Muharemović",
             "team": "LEE",
             "bench": false,
@@ -6822,6 +6836,34 @@
             "minutes": 90,
             "points": 2,
             "counted_points": 2
+          },
+          {
+            "player": "Verbruggen",
+            "team": "BHA",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": true,
+            "kickoff_time": "2027-01-02T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
+            "player": "Groß",
+            "team": "BHA",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": true,
+            "kickoff_time": "2027-01-02T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           }
         ],
         "still_to_play": [
@@ -6835,20 +6877,6 @@
             "opponent": "IPS",
             "home": true,
             "kickoff_time": "2027-01-02T15:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "De Cuyper",
-            "team": "BHA",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": true,
-            "kickoff_time": "2027-01-02T12:30:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -6952,34 +6980,6 @@
             "counted_points": 0
           },
           {
-            "player": "Verbruggen",
-            "team": "BHA",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": true,
-            "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Groß",
-            "team": "BHA",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": true,
-            "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Tavernier",
             "team": "BOU",
             "bench": true,
@@ -7012,8 +7012,8 @@
         "gameweek_points": 4,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 2,
-        "starters_still_to_play": 9
+        "starters_playing_now": 3,
+        "starters_still_to_play": 8
       },
       "transfers": [
         {
@@ -8487,6 +8487,20 @@
             "counted_points": 2
           },
           {
+            "player": "Groß",
+            "team": "BHA",
+            "bench": false,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": true,
+            "kickoff_time": "2027-01-02T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
+          },
+          {
             "player": "Calvert-Lewin",
             "team": "LEE",
             "bench": false,
@@ -8499,6 +8513,20 @@
             "minutes": 90,
             "points": 12,
             "counted_points": 12
+          },
+          {
+            "player": "Verbruggen",
+            "team": "BHA",
+            "bench": true,
+            "captain": false,
+            "vice_captain": false,
+            "status": "playing",
+            "opponent": "MUN",
+            "home": true,
+            "kickoff_time": "2027-01-02T12:30:00Z",
+            "minutes": 0,
+            "points": 0,
+            "counted_points": 0
           }
         ],
         "still_to_play": [
@@ -8540,20 +8568,6 @@
             "opponent": "IPS",
             "home": true,
             "kickoff_time": "2027-01-02T15:00:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
-            "player": "Groß",
-            "team": "BHA",
-            "bench": false,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": true,
-            "kickoff_time": "2027-01-02T12:30:00Z",
             "minutes": 0,
             "points": 0,
             "counted_points": 0
@@ -8629,20 +8643,6 @@
             "counted_points": 0
           },
           {
-            "player": "Verbruggen",
-            "team": "BHA",
-            "bench": true,
-            "captain": false,
-            "vice_captain": false,
-            "status": "to_play",
-            "opponent": "MUN",
-            "home": true,
-            "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
-            "points": 0,
-            "counted_points": 0
-          },
-          {
             "player": "Alysson",
             "team": "AVL",
             "bench": true,
@@ -8689,8 +8689,8 @@
         "gameweek_points": 14,
         "bench_points": 0,
         "starters_played": 0,
-        "starters_playing_now": 2,
-        "starters_still_to_play": 9
+        "starters_playing_now": 3,
+        "starters_still_to_play": 8
       },
       "transfers": [
         {
