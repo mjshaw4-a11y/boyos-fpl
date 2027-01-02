@@ -3,7 +3,7 @@
     "id": 1104419,
     "name": "George / Joe / Curlo League"
   },
-  "generated_at": "2027-01-02T12:35:20.008Z",
+  "generated_at": "2027-01-02T12:40:23.021Z",
   "latest_gameweek": 19,
   "events": [
     {
@@ -295,7 +295,7 @@
       "started": true,
       "finished": false,
       "finished_provisional": false,
-      "team_h_score": 0,
+      "team_h_score": 1,
       "team_a_score": 0
     },
     {
@@ -553,7 +553,7 @@
       "transfer_cost": 0,
       "net_gameweek_points": 14,
       "total_points": 995,
-      "overall_rank": 4705719,
+      "overall_rank": 4705718,
       "previous_league_rank": 3,
       "rank_change": 0
     }
@@ -1052,7 +1052,7 @@
           "out": "Rashford",
           "out_id": 429,
           "out_points": 1,
-          "out_minutes": 5,
+          "out_minutes": 7,
           "gross_pl": -1,
           "time": "2027-01-01T02:02:54.533335Z"
         }
@@ -1614,7 +1614,7 @@
           "out": "Rashford",
           "out_id": 429,
           "out_points": 1,
-          "out_minutes": 5,
+          "out_minutes": 7,
           "gross_pl": -1,
           "time": "2027-01-01T02:02:54.533335Z"
         }
@@ -2070,7 +2070,7 @@
             "out": "Rashford",
             "out_id": 429,
             "out_points": 1,
-            "out_minutes": 5,
+            "out_minutes": 7,
             "gross_pl": -1,
             "time": "2027-01-01T02:02:54.533335Z"
           }
@@ -2385,7 +2385,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 5,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2489,7 +2489,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 5,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -2642,7 +2642,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 5,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -3920,7 +3920,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 5,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4177,7 +4177,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 5,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -4391,7 +4391,7 @@
       "entry_id": 4909963,
       "team_name": "Victor Moses Lawn",
       "total_points": 995,
-      "overall_rank": 4705719,
+      "overall_rank": 4705718,
       "latest_gameweek": 19,
       "gameweek_points": 14,
       "transfer_cost": 0,
@@ -5822,7 +5822,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 5,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -5960,7 +5960,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": false,
-          "minutes": 5,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
@@ -6079,7 +6079,7 @@
           "captain": false,
           "vice_captain": false,
           "bench": true,
-          "minutes": 5,
+          "minutes": 7,
           "goals": 0,
           "assists": 0,
           "clean_sheets": 0,
